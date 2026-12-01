@@ -1,0 +1,31 @@
+@font-face { font-family: "Young Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/young-serif-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Young Serif"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/young-serif-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Young Serif"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/young-serif-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Young Serif"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/young-serif-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/instrument-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/instrument-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/instrument-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/instrument-sans-latin-700-normal.woff2") format("woff2"); }
+:root {
+  --ink: #1f2a20;
+  --brown: #2f4a34;
+  --brown-hover: #223a27;
+  --deep: #1d3022;
+  --story: #1a2a1e;
+  --night: #121e16;
+  --panel-deep: #162419;
+  --cream: #f4efe2;
+  --paper: #fbf9f2;
+  --sand: #eee9d9;
+  --wheat: #e4dec8;
+  --ochre: #e0a24a;
+  --ochre-soft: #ecc27f;
+  --on-ochre: #1f2a20;
+  --muted: #55604f;
+  --muted-soft: #7a8574;
+  --line: rgba(31, 42, 32, 0.16);
+  --line-light: rgba(244, 239, 226, 0.2);
+  --rule: #b8803a;
+  --font-display: "Young Serif", Georgia, serif;
+  --font-body: "Instrument Sans", Arial, sans-serif;
+}

@@ -1,0 +1,28 @@
+@font-face { font-family: "Cormorant"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/cormorant-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/cormorant-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/cormorant-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/cormorant-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Inter Tight"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/inter-tight-latin-wght-normal.woff2") format("woff2"); }
+:root {
+  --ink: #2b1c18;
+  --brown: #8a2f24;
+  --brown-hover: #6f241b;
+  --deep: #3a1d18;
+  --story: #321813;
+  --night: #22110e;
+  --panel-deep: #2a1511;
+  --cream: #f6ece0;
+  --paper: #fbf6ef;
+  --sand: #f2e6d8;
+  --wheat: #eadbc7;
+  --ochre: #d9a066;
+  --ochre-soft: #e7be8c;
+  --on-ochre: #2b1c18;
+  --muted: #6b5750;
+  --muted-soft: #8d766c;
+  --line: rgba(43, 28, 24, 0.16);
+  --line-light: rgba(246, 236, 224, 0.18);
+  --rule: #b5654f;
+  --font-display: "Cormorant", Georgia, serif;
+  --font-body: "Inter Tight", Arial, sans-serif;
+}

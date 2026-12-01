@@ -1,0 +1,30 @@
+@font-face { font-family: "DM Serif Display"; font-style: normal; font-weight: 400 500; font-display: swap; src: url("fonts/dm-serif-display-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Serif Display"; font-style: italic; font-weight: 400 500; font-display: swap; src: url("fonts/dm-serif-display-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/plus-jakarta-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/plus-jakarta-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/plus-jakarta-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2"); }
+:root {
+  --ink: #1f2a22;
+  --brown: #2f4a3a;
+  --brown-hover: #243b2e;
+  --deep: #1c2b22;
+  --story: #17231c;
+  --night: #101a14;
+  --panel-deep: #142019;
+  --cream: #f4efe3;
+  --paper: #fbf8f1;
+  --sand: #efe9da;
+  --wheat: #e4ddc8;
+  --ochre: #d98e5a;
+  --ochre-soft: #ebb487;
+  --on-ochre: #1f2a22;
+  --muted: #5d6659;
+  --muted-soft: #7d8776;
+  --line: rgba(31, 42, 34, 0.16);
+  --line-light: rgba(244, 239, 227, 0.18);
+  --rule: #a9703f;
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", Arial, sans-serif;
+}
+.nb-hero__shade { background: linear-gradient(180deg, rgba(16,26,20,.78) 0%, rgba(16,26,20,.35) 22%, rgba(16,26,20,.12) 40%, rgba(16,26,20,.45) 62%, rgba(16,26,20,.88) 100%); }

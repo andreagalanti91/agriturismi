@@ -1,0 +1,126 @@
+{
+  "seo_title": "La Vecchia Cartiera | Hotel a Colle di Val d'Elsa",
+  "seo_description": "Hotel nell'antica cartiera Lo Spedale, nel cuore di Colle di Val d'Elsa. Camere con parquet, colazione a buffet, a 20 km da Siena.",
+  "brand": { "prefix": "Hotel", "name": "La Vecchia Cartiera", "short": "Cartiera", "vat": "00511120529" },
+  "contact": {
+    "phone": "+390577921107", "phone_display": "+39 0577 92 11 07",
+    "email": "info@lavecchiacartiera.it",
+    "address": ["Via Oberdan, 5/7/9", "53034 Colle di Val d'Elsa (SI)", "Toscana, Italia"],
+    "lat": 43.4221, "lng": 11.1236,
+    "social": [{ "label": "Facebook", "href": "https://www.facebook.com/la.v.cartiera/" }]
+  },
+  "booking": { "url": "https://booking.passepartout.cloud/booking?oidPortale=9089&lingua=it", "label": "Prenota", "cta": "Verifica disponibilità" },
+  "nav": [
+    { "label": "Home" },
+    { "label": "La Cartiera" },
+    { "label": "Camere", "children": [{ "label": "Per chi viaggia da solo" }, { "label": "Per chi viaggia in coppia" }, { "label": "In compagnia o in famiglia" }] },
+    { "label": "Servizi" },
+    { "label": "Dintorni" },
+    { "label": "Offerte" },
+    { "label": "Contatti", "href": "#contatti" }
+  ],
+  "hero": {
+    "image": "img/hero.webp",
+    "label": ["Hotel", "Colle di Val d'Elsa"],
+    "title": "Dormire dove\nsi faceva la carta.",
+    "intro": "Un'antica cartiera, oggi un hotel con le volte a crociera e gli ottantotto finestroni d'epoca. Nel centro di Colle di Val d'Elsa, a 20 km da Siena.",
+    "cta": { "label": "Scopri le camere", "href": "#alloggi" },
+    "pillars": ["Colazione a buffet", "Wi-Fi gratuito", "Siena 20 km"]
+  },
+  "story": {
+    "ghost": "CARTIERA", "number": "01", "kicker": "La storia",
+    "title": "Una cartiera,\nun lazzaretto,\n*un albergo.*",
+    "main": { "src": "img/story-main.webp", "alt": "La hall dell'hotel con le grandi vetrate", "caption": "La hall" },
+    "aerial": { "src": "img/story-detail.webp", "alt": "Ingranaggio in ferro della vecchia chiusa, ancora visibile all'ingresso", "caption": "Gli ingranaggi della chiusa" },
+    "subkicker": "Cartiera Lo Spedale",
+    "text": [
+      "L'edificio nasce intorno al 1100 dall'unione di due fabbricati, uno dei quali era un lazzaretto detto «Spedale». Nel 1427 è già registrato come «edificio da carta» ed è stata la cartiera più importante di Colle. Ha lavorato fino al 1978, come tipografia.",
+      "Dopo l'alluvione di Firenze del 1966, i piani alti ospitarono i libri bagnati delle biblioteche fiorentine: gli ottantotto finestroni servivano ad asciugarli. Oggi nel vecchio reparto della pasta di carta c'è il ristorante, con le volte a crociera. Al posto degli spanditoi, le camere."
+    ]
+  },
+  "stays": {
+    "kicker": "Dormire alla Cartiera", "title": "Una camera per ogni modo di viaggiare.",
+    "lead": "Tutte con parquet, minibar, scrivania, TV digitale, Wi-Fi gratuito, aria condizionata e riscaldamento. Cambiano metri quadri e dotazioni.",
+    "tabs": [
+      { "label": "Da solo", "intro": "Dalle più raccolte alle singole con letto matrimoniale.",
+        "items": [
+          { "image": "img/stay-singola-small.webp", "alt": "Camera singola con letto e armadio", "meta": "9–10 mq", "guests": "1 ospite", "name": "Singola Small" },
+          { "image": "img/stay-singola-classic.webp", "alt": "Camera singola con letto alla francese e scrivania", "meta": "10–14 mq", "guests": "1 ospite", "name": "Singola Classic" },
+          { "image": "img/stay-singola-comfort.webp", "alt": "Camera singola comfort con letto matrimoniale", "meta": "10–14 mq", "guests": "1 ospite", "name": "Singola Comfort" }
+        ] },
+      { "label": "In coppia", "intro": "Letto matrimoniale 160 × 190, bagno con doccia e/o vasca.",
+        "items": [
+          { "image": "img/stay-matr-small.webp", "alt": "Camera matrimoniale Small con coperta rossa", "meta": "14 mq", "guests": "2 ospiti", "name": "Matrimoniale Small" },
+          { "image": "img/stay-matr-classic.webp", "alt": "Camera Doppia Classic con tende arancioni", "meta": "14–18 mq", "guests": "2 ospiti", "name": "Doppia Classic" },
+          { "image": "img/stay-matr-comfort.webp", "alt": "Camera Doppia Comfort con angolo soggiorno", "meta": "20–22 mq", "guests": "2 ospiti", "name": "Doppia Comfort" }
+        ] },
+      { "label": "In famiglia", "intro": "Per tre, o per due coppie con due camere comunicanti.",
+        "items": [
+          { "image": "img/stay-tripla.webp", "alt": "Camera tripla con letto matrimoniale e singolo", "meta": "20–22 mq", "guests": "3 ospiti", "name": "Camera Tripla" },
+          { "image": "img/stay-family.webp", "alt": "Camera family con testata in legno e cuscini arancioni", "meta": "2 camere da 20–22 mq", "guests": "Camere comunicanti", "name": "Camera Family" }
+        ] }
+    ]
+  },
+  "features": [
+    { "id": "colazione", "side": "left", "image": "img/feature-colazione.webp", "alt": "Buffet della colazione con crostata, torta di mele e frutta fresca",
+      "kicker": "Ogni mattina, dalle 7 alle 10", "title": "La colazione, fatta in casa.",
+      "text": "Torte di Luisa, cornetti appena sfornati, pane fresco con le confetture artigianali. Poi salumi e formaggi toscani, yogurt, frutta e il creme caramel della casa. Su richiesta, prodotti senza glutine o senza lattosio." },
+    { "id": "ristorante", "side": "right", "image": "img/feature-ristorante.webp", "alt": "Tavolo apparecchiato nel ristorante con le volte a mattoni",
+      "kicker": "Al piano terra", "title": "Il ristorante sotto le volte.",
+      "text": "Dove un tempo si lavorava la pasta di carta, oggi si mangia cucina toscana, semplice e di gusto. Nella bella stagione i tavoli esterni guardano il centro storico. Aperto tutti i giorni, anche a pranzo." }
+  ],
+  "services": {
+    "script": "Servizi", "kicker": "Ospitalità alla Cartiera", "title": "Tutto quello che serve,\nsenza complicazioni.",
+    "text": "Un hotel piccolo, con il personale di sempre e la comodità di stare in centro.",
+    "slides": [
+      { "image": "img/slide-bar.webp", "alt": "Aperitivo con bruschette e tagliere sul tavolino del bar", "kicker": "Dalle 6 alle 23", "title": "Il bar", "text": "Caffè al mattino, tisane d'inverno, aperitivi d'estate. E un bicchiere di Chianti con i taglieri toscani.", "details": ["Aperto dalle 6:00 alle 23:00"] },
+      { "image": "img/slide-piscina.webp", "alt": "La grande vasca olimpionica della Piscina Olimpia", "kicker": "A 500 metri", "title": "Piscina Olimpia", "text": "Una vasca olimpionica da 50 × 18 metri e una coperta più piccola. L'ingresso in convenzione costa un piccolo extra.", "details": ["Convenzione con l'hotel"] },
+      { "image": "img/slide-parcheggio.webp", "alt": "La piazza davanti all'hotel con le auto parcheggiate", "kicker": "Parcheggio e garage", "title": "Arrivare in auto", "text": "Parcheggi blu accanto all'hotel (primi 15 minuti gratuiti) e parcheggio gratuito di Fontibuona a 100 metri. Il garage ha l'ascensore per la reception.", "details": ["Garage su prenotazione", "Incluso nelle camere Comfort"] },
+      { "image": "img/slide-pulizia.webp", "alt": "Letto rifatto con cuscini arancioni", "kicker": "Ogni giorno", "title": "Pulizia e riassetto", "text": "Il personale ai piani è con l'hotel da moltissimi anni. Ogni giorno la camera viene riordinata e rinfrescata.", "details": ["Servizio concierge a disposizione"] }
+    ],
+    "info": { "title": "Info e dettagli", "text": "Quello che serve sapere prima di arrivare.", "link_label": "Tutti i servizi",
+      "items": [
+        { "label": "Check-in", "value": "15:00 – 23:00", "text": "" },
+        { "label": "Check-out", "value": "Entro le 11:00", "text": "Orari diversi su richiesta." },
+        { "label": "Colazione", "value": "7:00 – 10:00", "text": "A buffet. Su richiesta, da portar via." },
+        { "label": "Wi-Fi", "value": "Gratuito", "text": "In tutto l'hotel." },
+        { "label": "Bar", "value": "6:00 – 23:00", "text": "" },
+        { "label": "Ristorante", "value": "12:30–15:00 · 19:00–22:30", "text": "Tutti i giorni." },
+        { "label": "Garage", "value": "Su prenotazione", "text": "Incluso nelle camere Comfort." }
+      ] }
+  },
+  "trail": {
+    "id": "storia", "number": "1100", "unit": "circa", "kicker": "Le origini dell edificio", "title": "Carta per i Medici,\nvenduta in tutta Europa.",
+    "text": "Qui si produceva la carta bianca dei più antichi documenti degli archivi toscani e dei libri a stampa fiorentini. Per due secoli Colle di Val d'Elsa ha vissuto di carta. Le cartiere arrivarono a esportarla fino al Nord Africa.",
+    "main": "img/trail-main.webp", "main_alt": "Colle Alto, il borgo medievale sopra il fiume Elsa", "detail": "img/trail-detail.webp", "detail_alt": "Porta Nova a Colle di Val d'Elsa"
+  },
+  "around": {
+    "kicker": "Nei dintorni", "title": "Nel cuore della Toscana.",
+    "text": "In meno di mezz'ora si raggiungono Siena, il Chianti, San Gimignano, Monteriggioni e Volterra. Firenze è a meno di un'ora. Le distanze sono indicative, in auto.",
+    "panel_kicker": "A poca distanza", "panel_title": "Sette tappe da non perdere",
+    "rings": [10, 25, 50],
+    "stops": [
+      { "name": "Colle Alto", "short": "Colle Alto", "distance": "1 km", "type": "Borgo medievale", "text": "Via del Castello, torri e palazzi. Qui nacque l'architetto Arnolfo di Cambio. Colle è anche la «Boemia d'Italia» del cristallo.", "lat": 43.4237, "lng": 11.1244 },
+      { "name": "San Gimignano", "short": "San Gimignano", "distance": "15 km", "type": "Patrimonio Unesco", "text": "Il centro storico con le sue torri è Patrimonio dell'umanità. Qui nasce la Vernaccia.", "lat": 43.4677, "lng": 11.0432 },
+      { "name": "Chianti", "short": "Chianti", "distance": "20 km", "type": "Colline e vino", "text": "La terra del Chianti Classico, tra Firenze e Siena. Paesaggio e borghi, prima ancora del vino.", "lat": 43.4655, "lng": 11.2870 },
+      { "name": "Siena", "short": "Siena", "distance": "20 km", "type": "Città d'arte", "text": "Piazza del Campo, i musei, il Palio il 2 luglio e il 16 agosto.", "lat": 43.3186, "lng": 11.3306 },
+      { "name": "Volterra", "short": "Volterra", "distance": "30 km", "type": "Città etrusca", "text": "Etruschi, musei e alabastro, in cima a un colle.", "lat": 43.4023, "lng": 10.8608 },
+      { "name": "Abbazia di San Galgano", "short": "San Galgano", "distance": "45 km", "type": "Rovine cistercensi", "text": "Le grandi rovine della chiesa, ideali per bici e trekking.", "lat": 43.1511, "lng": 11.1536 },
+      { "name": "Firenze", "short": "Firenze", "distance": "55 km", "type": "Città d'arte", "text": "Uffizi, Accademia, Bargello. Un museo a cielo aperto.", "lat": 43.7696, "lng": 11.2558 }
+    ]
+  },
+  "cards": {
+    "kicker": "Oltre il soggiorno", "title": "Tre idee per le vostre giornate.",
+    "items": [
+      { "image": "img/card-colle.webp", "alt": "Colle di Val d'Elsa vista dall'alto", "meta": "A piedi", "title": "Colle Alto e Via del Castello", "text": "Il borgo medievale sopra l'Elsa, con la casa-torre di Arnolfo di Cambio." },
+      { "image": "img/card-siena.webp", "alt": "Piazza del Campo a Siena", "meta": "Mezza giornata", "title": "Siena e Piazza del Campo", "text": "Musei, vicoli e una sosta in una delle piazze più belle d'Italia." },
+      { "image": "img/card-sangalgano.webp", "alt": "Le rovine dell'Abbazia di San Galgano viste dall'alto", "meta": "In bici o in auto", "title": "Abbazia di San Galgano", "text": "Una delle abbazie più suggestive della Toscana, senza tetto e sotto il cielo." }
+    ]
+  },
+  "contact_section": {
+    "image": "img/contact.webp", "alt": "Camera matrimoniale con tende color arancio",
+    "kicker": "Il vostro soggiorno", "title": "Vi aspettiamo alla Cartiera.",
+    "text": "Scrivete o telefonate alla reception. Per le date libere potete prenotare direttamente online.",
+    "dock_title": "Vi rispondiamo di persona."
+  }
+}

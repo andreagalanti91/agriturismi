@@ -902,3 +902,9 @@ body:not(.has-hero) .nb-main { padding-top: var(--header-h); }
 	*, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 	.js .nb-reveal { opacity: 1; transform: none; }
 }
+
+/* Più di due schede, o nomi lunghi: su telefono restano su una riga. */
+@media (max-width: 600px) {
+	.nb-tabs { gap: 18px; }
+	.nb-tabs__tab { font-size: 19px; white-space: nowrap; }
+}

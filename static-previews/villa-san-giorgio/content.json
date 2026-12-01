@@ -1,0 +1,121 @@
+{
+  "seo_title": "Hotel Villa San Giorgio | Hotel con piscina a Poggibonsi, Chianti",
+  "seo_description": "Un casolare toscano ristrutturato sulle colline di Poggibonsi, tra Siena e Firenze: camere con vista sul Chianti, piscina, colazione a buffet e Osteria Ristolio.",
+  "brand": { "prefix": "Hotel", "name": "Villa San Giorgio", "short": "San Giorgio", "vat": "01498770526", "legal_name": "San Giorgio Immobiliare Srl" },
+  "contact": {
+    "phone": "+390577989190", "phone_display": "+39 0577 989190",
+    "phone2": "+393465335915", "phone2_display": "+39 346 533 5915",
+    "whatsapp": "+390577989190", "whatsapp_message": "Buongiorno, vorrei informazioni sulla disponibilità",
+    "email": "info@hotelvillasangiorgio.it",
+    "address": ["Località Cinciano, 5", "53036 Poggibonsi (SI)", "Toscana, Italia"],
+    "lat": 43.5046, "lng": 11.1763,
+    "social": [
+      { "label": "Instagram", "href": "https://www.instagram.com/villasangiorgiohotel/" },
+      { "label": "Facebook", "href": "https://www.facebook.com/HotelVillaSanGiorgio" }
+    ]
+  },
+  "booking": { "url": "https://www.simplebooking.it/ibe/hotelbooking/search?hid=2104&lang=IT&cur=EUR", "label": "Prenota", "cta": "Verifica disponibilità" },
+  "nav": [
+    { "label": "Camere" }, { "label": "Ristorante" }, { "label": "Piscina & Servizi" }, { "label": "Location" },
+    { "label": "Contatti", "href": "#contatti" }
+  ],
+  "hero": {
+    "image": "img/hero.webp",
+    "label": ["Hotel", "Poggibonsi · Chianti"],
+    "title": "Sulla collina,\ntra Siena e Firenze.",
+    "intro": "Un casolare toscano ristrutturato, con piscina, colazione a buffet e camere che guardano la valle del Chianti.",
+    "cta": { "label": "Scopri le camere", "href": "#alloggi" },
+    "pillars": ["Piscina con idromassaggio", "Osteria Ristolio", "Siena 30 minuti"]
+  },
+  "story": {
+    "ghost": "CHIANTI", "number": "01", "kicker": "La casa",
+    "title": "Un casolare\ndi inizio Novecento,\n*gestito come casa nostra.*",
+    "main": { "src": "img/story-main.webp", "alt": "Veduta aerea di Villa San Giorgio con la piscina, circondata da uliveti e colline", "caption": "Villa San Giorgio dall'alto" },
+    "aerial": { "src": "img/story-detail.webp", "alt": "La sala del ristorante con pareti in pietra e tavoli apparecchiati", "caption": "La sala del ristorante" },
+    "subkicker": "Un piccolo hotel di famiglia",
+    "text": [
+      "Villa San Giorgio nasce dalla ristrutturazione di un tipico casolare toscano e ne conserva il carattere, con i comfort di un piccolo hotel moderno.",
+      "Sta in cima a una collina, in provincia di Siena, al limitare delle terre del Chianti. Qui si cerca quiete: l'ombra dei pini, la piscina, le passeggiate tra i borghi medievali e la buona tavola."
+    ]
+  },
+  "stays": {
+    "kicker": "Dormire a Villa San Giorgio", "title": "Tre tipi di camera, la stessa vista.",
+    "lead": "Tutte le camere hanno aria condizionata e wi-fi gratuito. Ognuna ha anche cassaforte, frigobar, TV satellitare e set di cortesia.",
+    "tabs": [
+      { "label": "Camere",
+        "items": [
+          { "image": "img/stay-comfort.webp", "alt": "Camera Comfort con letto matrimoniale e porta-finestra aperta sul paesaggio", "meta": "Stile classico, con vista", "guests": "Piano terra, ingresso privato", "name": "Camere Comfort" },
+          { "image": "img/stay-standard.webp", "alt": "Camera Standard con letto matrimoniale, travi a vista e finestra ad arco", "meta": "Stile moderno, con vista", "guests": "Primo piano, edificio principale", "name": "Camere Standard" },
+          { "image": "img/stay-economy.webp", "alt": "Camera Economy con letto matrimoniale e porta-finestra", "meta": "Stile moderno, miglior prezzo", "guests": "Primo piano, sul retro", "name": "Camere Economy" }
+        ] }
+    ]
+  },
+  "features": [
+    { "id": "piscina", "side": "left", "image": "img/feature-piscina.webp", "alt": "La piscina all'aperto con lettini, ombrelloni e gazebo bianco",
+      "kicker": "La piscina", "title": "Un tuffo nel Chianti.",
+      "text": "Una piscina per gli adulti e una per i bambini, perché giochino in sicurezza. Il bordo è attrezzato con lettini, sdraio, ombrelloni e gazebo. E c'è la vasca idromassaggio." },
+    { "id": "colazione", "side": "right", "image": "img/feature-colazione.webp", "alt": "Il buffet della colazione con brioche e dolci",
+      "kicker": "La colazione", "title": "Si comincia bene.",
+      "text": "Colazione continentale a buffet, abbondante. La servono nella sala del ristorante o nel giardino davanti all'hotel." }
+  ],
+  "services": {
+    "script": "Servizi", "kicker": "Ospitalità a Villa San Giorgio", "title": "Il necessario per riposare,\nun po' di Chianti in più.",
+    "text": "Piscina, buffet del mattino, cena in osteria. E una bici elettrica se avete voglia di esplorare.",
+    "slides": [
+      { "image": "img/slide-colazione.webp", "alt": "Piatto di frutta fresca a fette", "kicker": "Ogni mattina", "title": "Colazione a buffet", "text": "Dolce e salata, nella sala del ristorante o in giardino.", "details": ["Continentale", "Sala o giardino"] },
+      { "image": "img/slide-piscina.webp", "alt": "La piscina con lettini e ombrelloni", "kicker": "All'aperto", "title": "Piscina e solarium", "text": "Una vasca per gli adulti, una per i bambini, e l'idromassaggio.", "details": ["Lettini e ombrelloni", "Gazebo", "Idromassaggio"] },
+      { "image": "img/slide-ristorante.webp", "alt": "Insegna Bon appétit con fiori sul buffet", "kicker": "Ogni sera, domenica esclusa", "title": "Osteria Ristolio", "text": "Cucina toscana rivisitata e una vasta cantina, aperta a cena dalle 19:30 alle 21:30.", "details": ["Dalle 19:30 alle 21:30", "Chiuso la domenica"] },
+      { "image": "img/slide-camere.webp", "alt": "Bottiglia di vino rosso e candela sul tavolo di una camera", "kicker": "In camera", "title": "Piccoli comfort", "text": "Aria condizionata, cassaforte, frigobar, TV satellitare e set di cortesia.", "details": ["Aria condizionata", "Wi-fi gratuito"] }
+    ],
+    "info": { "title": "Info e dettagli", "text": "Quello che serve sapere prima di partire.", "link_label": "Tutti i servizi",
+      "items": [
+        { "label": "Wi-fi", "value": "Gratuito", "text": "In tutto l'hotel." },
+        { "label": "Parcheggio", "value": "Per gli ospiti", "text": "" },
+        { "label": "Animali", "value": "Ammessi", "text": "" },
+        { "label": "Camere per disabili", "value": "Disponibili", "text": "" },
+        { "label": "e-Bike", "value": "Noleggio", "text": "Giornaliero o mezza giornata, al ricevimento." },
+        { "label": "Cena", "value": "19:30 - 21:30", "text": "Osteria Ristolio, chiuso la domenica." }
+      ] }
+  },
+  "trail": {
+    "id": "posizione", "number": "30", "unit": "minuti", "kicker": "La posizione",
+    "title": "A 30 minuti da Siena, nel mezzo del Chianti.",
+    "text": "Siena è a 30 minuti, Firenze a 45. Poggibonsi a 8. Da qui si va a San Gimignano, Monteriggioni e Castellina e si torna per cena.",
+    "main": "img/trail-main.webp", "main_alt": "Veduta aerea dell'hotel tra gli uliveti", "detail": "img/trail-detail.webp", "detail_alt": "Il giardino con i pini e le colline del Chianti sullo sfondo",
+    "from": "Poggibonsi", "to": "Firenze"
+  },
+  "around": {
+    "kicker": "Nei dintorni", "title": "Borghi, torri e vigne a pochi minuti.",
+    "text": "Tempi di percorrenza in auto, come indicati dall'hotel.",
+    "panel_kicker": "A poca distanza", "panel_title": "Sei tappe da non perdere",
+    "rings": [10, 25, 50],
+    "stops": [
+      { "name": "Poggibonsi", "short": "Poggibonsi", "distance": "8 minuti", "type": "Il paese", "text": "Il centro più vicino, per fare la spesa o una passeggiata.", "lat": 43.4693, "lng": 11.1478 },
+      { "name": "Monteriggioni", "short": "Monteriggioni", "distance": "22 minuti", "type": "Borgo fortificato", "text": "Il borgo cinto da mura e torri, a due passi dalla Via Francigena.", "lat": 43.3908, "lng": 11.2220 },
+      { "name": "San Gimignano", "short": "San Gimignano", "distance": "27 minuti", "type": "Città delle torri", "text": "Le torri medievali sopra le colline di vigne.", "lat": 43.4677, "lng": 11.0432 },
+      { "name": "Castellina in Chianti", "short": "Castellina", "distance": "28 minuti", "type": "Chianti Classico", "text": "Tra le cantine, il cuore del Chianti Classico.", "lat": 43.4725, "lng": 11.2886 },
+      { "name": "Siena", "short": "Siena", "distance": "30 minuti", "type": "Città d'arte", "text": "Piazza del Campo, il Duomo, i vicoli di mattoni.", "lat": 43.3188, "lng": 11.3308 },
+      { "name": "Firenze", "short": "Firenze", "distance": "45 minuti", "type": "Città d'arte", "text": "Musei e rinascimento, raggiungibili in giornata.", "lat": 43.7696, "lng": 11.2558 }
+    ]
+  },
+  "cards": {
+    "kicker": "Oltre il soggiorno", "title": "Tavola, colazione e riposo.",
+    "items": [
+      { "image": "img/card-1.webp", "alt": "Macinapepe in legno d'ulivo", "meta": "Il ristorante", "title": "Osteria Ristolio", "text": "L'olio come simbolo di un progetto fondato sull'amore per la Toscana autentica e le sue materie prime. Aperta ogni sera, tranne la domenica." },
+      { "image": "img/card-2.webp", "alt": "Cornetti e dolci del buffet della colazione", "meta": "Al mattino", "title": "Una colazione abbondante", "text": "Buffet continentale, per cominciare la giornata in Toscana senza fretta." },
+      { "image": "img/card-3.webp", "alt": "Camera con finestre ad arco sul verde", "meta": "Convenzione", "title": "Per i pazienti di Siena Eye Laser", "text": "L'hotel è convenzionato con la Clinica Leccisotti di Poggibonsi, con tariffe dedicate e camere silenziose per riposare." }
+    ]
+  },
+  "reviews": {
+    "kicker": "Dicono di noi", "title": "Chi viene, di solito torna.",
+    "items": [
+      { "source": "Tripadvisor", "text": "Il posto favorisce il relax, immerso nella campagna Toscana, con ampi spazi curati e la piscina all'aperto. Personale molto cortese. La cucina è ottima. Ho mangiato piatti indimenticabili al giusto prezzo. Ci tornerei volentieri.", "author": "Mario" },
+      { "source": "Tripadvisor", "text": "Un posto da sogno, posizione con vista fantastica, ottima per raggiungere posti incantevoli. Camera spaziosa, bellissima. Ambiente pulito e personale gentilissimo. È stato un week end rigenerante. Super consigliato.", "author": "Angiola" },
+      { "source": "Tripadvisor", "text": "Personale gentilissimo, posto a dir poco incantevole! La cortesia e la disponibilità di tutto lo staff è davvero eccellente. [...] La colazione é molto abbondante, le camere sono spaziose e pulitissime! Lo consiglio al 100%.", "author": "Oriana" }
+    ]
+  },
+  "contact_section": {
+    "image": "img/contact.webp", "alt": "Lettini e ombrelloni a bordo piscina", "kicker": "Il vostro soggiorno",
+    "title": "Vi aspettiamo a Villa San Giorgio.", "text": "Scriveteci o chiamateci per date e disponibilità. Vi rispondiamo di persona.", "dock_title": "Vi rispondiamo di persona."
+  }
+}

@@ -1,0 +1,28 @@
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/playfair-display-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/playfair-display-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/playfair-display-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/playfair-display-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap; src: url("fonts/figtree-latin-wght-normal.woff2") format("woff2"); }
+:root {
+  --ink: #26281c;
+  --brown: #4d5a2e;
+  --brown-hover: #3d4924;
+  --deep: #2a3320;
+  --story: #1f261a;
+  --night: #161b12;
+  --panel-deep: #1b2216;
+  --cream: #f4eddf;
+  --paper: #fbf8f1;
+  --sand: #f0eadb;
+  --wheat: #e6dfc8;
+  --ochre: #d9825b;
+  --ochre-soft: #ebb08f;
+  --on-ochre: #2b1710;
+  --muted: #5e604d;
+  --muted-soft: #85866f;
+  --line: rgba(38, 40, 28, 0.16);
+  --line-light: rgba(244, 237, 223, 0.18);
+  --rule: #b36a48;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Figtree", Arial, sans-serif;
+}
