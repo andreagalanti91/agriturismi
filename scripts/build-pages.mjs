@@ -40,6 +40,27 @@ for (const siteId of tenants) {
   if (result.status !== 0) failed.push(siteId);
 }
 
+/* Anteprime statiche della sola homepage (static-previews/): la cartella
+   comune _assets e ogni cliente che ha già la sua index.html generata. */
+const staticRoot = "static-previews";
+if (fs.existsSync(staticRoot)) {
+  fs.cpSync(`${staticRoot}/_assets`, "dist/demo/_assets", { recursive: true });
+  for (const entry of fs.readdirSync(staticRoot, { withFileTypes: true })) {
+    if (!entry.isDirectory() || entry.name.startsWith("_")) continue;
+    const from = `${staticRoot}/${entry.name}`;
+    if (!fs.existsSync(`${from}/index.html`)) continue;
+    if (fs.existsSync(`dist/demo/${entry.name}`)) {
+      console.error(`static-previews/${entry.name}: esiste già un cliente con lo stesso nome`);
+      failed.push(entry.name);
+      continue;
+    }
+    fs.cpSync(from, `dist/demo/${entry.name}`, {
+      recursive: true,
+      filter: (src) => !src.endsWith("content.json"),
+    });
+  }
+}
+
 /* Al posto dell'elenco dei clienti, una pagina vuota e non indicizzata. */
 fs.writeFileSync(
   "dist/demo/index.html",

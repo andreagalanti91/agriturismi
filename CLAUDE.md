@@ -64,6 +64,16 @@ Prima di andare online su un dominio vero, per ogni cliente: CIN (manca a
 Piccolo Castello, Casone e Lornano), prezzi e orari, informative, originali
 delle foto ad alta risoluzione.
 
+## Anteprime statiche della sola homepage
+
+`static-previews/` contiene proposte veloci: solo la homepage, con il design
+del tema WordPress di Nerbona (andreagalanti.it/nerbona). Ogni cliente è una
+cartella con `content.json`, `theme.css`, `logo.svg`, `img/`, `fonts/`;
+`python3 static-previews/build.py` genera le `index.html`. Le voci di menu
+verso pagine non realizzate sono disabilitate. Schema in
+`static-previews/README.md`. `build:pages` le pubblica accanto agli altri
+clienti, a `/agriturismi/<id>/`.
+
 ## Comandi
 
 ```bash

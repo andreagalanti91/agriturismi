@@ -17,3 +17,6 @@ prospects/*/foto/
 # Cache di TypeScript
 *.tsbuildinfo
 *.validate.mjs
+
+# Cache di Python
+__pycache__/
