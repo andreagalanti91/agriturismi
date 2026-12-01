@@ -151,6 +151,18 @@ def map_svg(home, stops, rings, label):
 # Sezioni
 # --------------------------------------------------------------------------
 
+def brand_html(b, cls):
+    """Logo del cliente. "wordmark": il logo contiene già il nome, quindi si
+    mostra da solo (il nome resta per i lettori di schermo). "icon": logo
+    quadrato accanto al nome."""
+    logo = b.get("logo", "logo.svg")
+    name = "<small>%s</small><em>%s</em>" % (e(b.get("prefix")), e(b["name"]))
+    if b.get("logo_mode") == "wordmark":
+        return '<img class="%s__wordmark" src="%s" alt="%s %s">' % (cls, e(logo), e(b.get("prefix")), e(b["name"]))
+    tag = "span" if cls == "nb-brand" else "p"
+    return '<img src="%s" alt="" width="44" height="44"><%s>%s</%s>' % (e(logo), tag, name, tag)
+
+
 def header(c):
     b = c["brand"]
     items = []
@@ -181,7 +193,7 @@ def header(c):
     return f"""<a class="nb-skip" href="#contenuto">Vai al contenuto</a>
 <header class="nb-header" data-header>
 <div class="nb-header__bar">
-<a class="nb-brand" href="./" rel="home"><img src="logo.svg" alt="" width="44" height="44"><span><small>{e(b.get('prefix'))}</small><em>{e(b['name'])}</em></span></a>
+<a class="nb-brand{' nb-brand--wordmark' if b.get('logo_mode') == 'wordmark' else ''}" href="./" rel="home">{brand_html(b, 'nb-brand')}</a>
 <nav class="nb-nav" id="nb-nav" aria-label="Menu principale">
 <ul class="nb-nav__list">{''.join(items)}</ul>
 <div class="nb-nav__extra">{extra}</div>
@@ -483,7 +495,7 @@ def footer(c):
     cin = '<p class="nb-footer__cin">%s</p>' % " · ".join(ids) if ids else ""
     return f"""<footer class="nb-footer nb-dark">
 <div class="nb-wrap nb-footer__grid">
-<div class="nb-footer__brand"><img src="logo.svg" alt=""><p><small>{e(b.get('prefix'))}</small><em>{e(b['name'])}</em></p></div>
+<div class="nb-footer__brand{' nb-footer__brand--wordmark' if b.get('logo_mode') == 'wordmark' else ''}">{brand_html(b, 'nb-footer__brand')}</div>
 <div><p class="nb-kicker nb-kicker--plain">Dove siamo</p><address>{addr}</address>
 <a class="nb-link" href="{e(maps)}" target="_blank" rel="noopener">Indicazioni stradali {ICON['arrow']}</a></div>
 <div><p class="nb-kicker nb-kicker--plain">Contatti</p><ul class="nb-footer__list">{''.join(lst)}</ul></div>
@@ -526,7 +538,7 @@ def page(c):
 <meta name="robots" content="noindex, nofollow">
 <title>{e(c['seo_title'])}</title>
 <meta name="description" content="{e(c.get('seo_description'))}">
-<link rel="icon" href="logo.svg">
+<link rel="icon" href="{e(c['brand'].get('favicon') or c['brand'].get('logo', 'logo.svg'))}">
 <link rel="stylesheet" href="../_assets/preview.css">
 <link rel="stylesheet" href="theme.css">
 </head>

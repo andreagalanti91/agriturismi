@@ -26,3 +26,7 @@
   --font-display: "Playfair Display", Georgia, serif;
   --font-body: "Figtree", Arial, sans-serif;
 }
+
+/* Il logo originale è una scritta sottile: un po' più grande. */
+.nb-brand__wordmark { height: 56px !important; max-width: 210px; }
+@media (max-width: 600px) { .nb-brand__wordmark { height: 44px !important; } }

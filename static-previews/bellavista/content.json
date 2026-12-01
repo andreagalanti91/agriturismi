@@ -1,102 +1,378 @@
 {
-  "seo_title": "Podere Bellavista | Appartamenti e camere a San Gimignano",
-  "seo_description": "Camere, junior suite e suite tra vigneti e uliveti, con vista sulle torri di San Gimignano. Piscina, bistrot e ristorante in campagna.",
-  "brand": { "prefix": "Podere", "name": "Bellavista", "short": "Bellavista", "vat": "01574080527", "legal_name": "Podere Bellavista S.R.L." },
-  "contact": {
-    "phone": "+393496713651", "phone_display": "+39 349 671 3651",
-    "whatsapp": "+393496713651", "whatsapp_message": "Buongiorno, vorrei informazioni sulla disponibilità",
-    "email": "info@poderebellavista.net",
-    "address": ["Loc. Racciano, 43", "53037 San Gimignano (SI)", "Toscana, Italia"],
-    "lat": 43.4597, "lng": 11.025
-  },
-  "booking": { "url": "https://booking.slope.it/90802f9d-eafb-4ffb-b5c0-8988baeab28e", "label": "Prenota", "cta": "Verifica disponibilità" },
-  "nav": [
-    { "label": "Camere", "children": [{ "label": "Camere con terrazza" }, { "label": "Junior suite" }, { "label": "Suite" }, { "label": "Pool Side Suite" }] },
-    { "label": "Ristorante" }, { "label": "Photogallery" }, { "label": "Servizi" },
-    { "label": "Contatti", "href": "#contatti" }, { "label": "Offerte" }
+ "seo_title": "Podere Bellavista | Appartamenti e camere a San Gimignano",
+ "seo_description": "Camere, junior suite e suite tra vigneti e uliveti, con vista sulle torri di San Gimignano. Piscina, bistrot e ristorante in campagna.",
+ "brand": {
+  "prefix": "Podere",
+  "name": "Bellavista",
+  "short": "Bellavista",
+  "vat": "01574080527",
+  "legal_name": "Podere Bellavista S.R.L.",
+  "logo": "logo-wordmark.png",
+  "logo_mode": "wordmark",
+  "favicon": "logo.svg"
+ },
+ "contact": {
+  "phone": "+393496713651",
+  "phone_display": "+39 349 671 3651",
+  "whatsapp": "+393496713651",
+  "whatsapp_message": "Buongiorno, vorrei informazioni sulla disponibilità",
+  "email": "info@poderebellavista.net",
+  "address": [
+   "Loc. Racciano, 43",
+   "53037 San Gimignano (SI)",
+   "Toscana, Italia"
   ],
-  "hero": {
-    "image": "img/hero.webp",
-    "label": ["Agriturismo", "San Gimignano"],
-    "title": "Il tempo, qui,\ncammina piano.",
-    "intro": "Vigneti, uliveti e dolci colline, con le torri di San Gimignano all'orizzonte. Un podere per rallentare.",
-    "cta": { "label": "Scopri gli alloggi", "href": "#alloggi" },
-    "pillars": ["Piscina", "Ristorante La Scarpetta", "Vista su San Gimignano"]
+  "lat": 43.4597,
+  "lng": 11.025
+ },
+ "booking": {
+  "url": "https://booking.slope.it/90802f9d-eafb-4ffb-b5c0-8988baeab28e",
+  "label": "Prenota",
+  "cta": "Verifica disponibilità"
+ },
+ "nav": [
+  {
+   "label": "Camere",
+   "children": [
+    {
+     "label": "Camere con terrazza"
+    },
+    {
+     "label": "Junior suite"
+    },
+    {
+     "label": "Suite"
+    },
+    {
+     "label": "Pool Side Suite"
+    }
+   ]
   },
-  "story": {
-    "ghost": "BELLAVISTA", "number": "01", "kicker": "La storia",
-    "title": "Un sogno\ndel 1985,\n*oggi di Virginia e Andrea.*",
-    "main": { "src": "img/story-main.webp", "alt": "La piscina del podere, con la grande lumaca rosa nel prato", "caption": "La piscina e la nostra lumaca" },
-    "aerial": { "src": "img/story-detail.webp", "alt": "Una terrazza del podere di sera, con le luci accese", "caption": "San Gimignano (SI)" },
-    "subkicker": "Rallentare, come le nostre lumachine",
-    "text": ["Podere Bellavista nasce nel 1985 dal desiderio di creare un posto speciale in campagna. Oggi lo portano avanti Virginia e Andrea, insieme al loro team.",
-             "Qui il ritmo lo dà la natura. Dall'accoglienza alla cucina, dalla piscina ai sapori della nostra terra, ogni dettaglio racconta una Toscana vissuta senza fretta.",
-             "Usiamo pannelli solari per l'acqua calda e prodotti ecologici e biologici."]
+  {
+   "label": "Ristorante"
   },
-  "stays": {
-    "kicker": "Dormire a Bellavista", "title": "Quattro modi di stare\nin campagna.", "lead": "Ogni alloggio porta un nome di persona e ha il suo carattere. Tutti hanno uno spazio privato all'aperto.",
-    "tabs": [
-      { "label": "Alloggi",
-        "items": [
-          { "image": "img/stay-camere.webp", "alt": "Terrazza di una camera con divanetto e persiane rosse", "meta": "Vittoria, Cecilia, Amelia, Iole", "guests": "Bagno privato", "name": "Camere con terrazza" },
-          { "image": "img/stay-junior.webp", "alt": "Soggiorno con angolo cottura di una junior suite", "meta": "Maria, Rita, Alice", "guests": "Camera e soggiorno", "name": "Junior suite" },
-          { "image": "img/stay-aurora.webp", "alt": "Terrazza della suite Aurora all'ombra di una grande quercia", "meta": "Suite indipendente", "guests": "Vista su San Gimignano", "name": "Suite Aurora" },
-          { "image": "img/stay-pool.webp", "alt": "Zona giorno della Pool Side Suite con divano e pareti in pietra", "meta": "Vicino alla piscina", "guests": "Doccia walk-in", "name": "Pool Side Suite Virginia" }
-        ] }
-    ]
+  {
+   "label": "Photogallery"
   },
-  "features": [
-    { "id": "piscina", "side": "left", "image": "img/feature-piscina.webp", "alt": "La piscina con vista sulle colline", "kicker": "La piscina", "title": "Un tuffo\ncon vista sulle colline.", "text": "La piscina è a disposizione degli ospiti, con gli asciugamani. Dal bistrot arrivano pranzi e spuntini anche al lettino." },
-    { "id": "ristorante", "side": "right", "image": "img/feature-cena.webp", "alt": "Tavolata a cena sulla terrazza all'aperto al tramonto", "kicker": "La Scarpetta", "title": "Cena sulla terrazza,\ncol tramonto.", "text": "Piatti toscani con una leggera rivisitazione moderna, preparati al momento. In estate si cena all'aperto, guardando San Gimignano." }
-  ],
-  "services": {
-    "script": "Servizi", "kicker": "Ospitalità a Bellavista", "title": "Tutto quello che serve,\nnient'altro.", "text": "Dalla colazione alla cena, senza muoversi dal podere.",
-    "slides": [
-      { "image": "img/slide-bistrot.webp", "alt": "Piatto di riso con pomodori al forno", "kicker": "Tutto il giorno", "title": "Bistrot", "text": "Aperto dalle 11:00, con servizio anche in camera o al lettino in piscina.", "details": ["Colazione dalle 8:00 alle 10:30", "Piatti alla carta"] },
-      { "image": "img/slide-cena.webp", "alt": "Piatto del menu degustazione", "kicker": "La sera", "title": "Menu degustazione", "text": "Quattro portate, dall'antipasto al dolce. Cena su conferma entro le 15:00.", "details": ["56 euro a persona", "6 sere su 7"] },
-      { "image": "img/slide-piscina.webp", "alt": "Aperitivo a bordo piscina", "kicker": "A bordo vasca", "title": "Piscina", "text": "Relax tra le colline, con asciugamani a disposizione." },
-      { "image": "img/slide-terrazza.webp", "alt": "Casa del podere con terrazza e vista su San Gimignano", "kicker": "Spazi all'aperto", "title": "Terrazza e barbecue", "text": "Ogni alloggio ha il suo spazio privato, con tavolino e sedie. Nelle camere c'è un'area comune con barbecue." }
-    ],
-    "info": { "title": "Info e dettagli", "text": "Quello che trovate in tutti gli alloggi e nel podere.", "link_label": "Tutti i servizi",
-      "items": [
-        { "label": "Piscina", "value": "Inclusa", "text": "Con asciugamani" },
-        { "label": "Wifi", "value": "Gratuito", "text": "Per gli ospiti" },
-        { "label": "Parcheggio", "value": "Gratuito", "text": "Al podere" },
-        { "label": "Aria condizionata", "value": "Sì", "text": "In ogni alloggio" },
-        { "label": "Pulizie", "value": "Giornaliere", "text": "Riassetto incluso" },
-        { "label": "Su richiesta", "value": "Per i bimbi", "text": "Seggiolone, vasino, vaschetta" },
-        { "label": "Massaggi e yoga", "value": "A pagamento", "text": "Su prenotazione" }
-      ] }
+  {
+   "label": "Servizi"
   },
-  "trail": {
-    "id": "podere", "number": "1985", "unit": "dal", "kicker": "Vigneti e uliveti", "title": "Olio e vino\nnati qui intorno.",
-    "text": "Il podere è circondato da vigneti e uliveti. Dal nostro olio extravergine alle degustazioni di vino e prodotti locali, la tavola racconta il paesaggio.",
-    "main": "img/trail-main.webp", "main_alt": "Colline coltivate a vigneto con cipressi", "detail": "img/trail-detail.webp", "detail_alt": "Olive appena raccolte"
+  {
+   "label": "Contatti",
+   "href": "#contatti"
   },
-  "around": {
-    "kicker": "Nei dintorni", "title": "Le torri, le colline,\npoi Siena e Firenze.", "text": "San Gimignano è a pochi minuti. Le altre città d'arte si raggiungono in macchina.",
-    "panel_kicker": "A poca distanza", "panel_title": "Sette tappe da non perdere",
-    "rings": [5, 20, 60],
-    "stops": [
-      { "name": "San Gimignano", "short": "S. Gimignano", "distance": "3 km", "type": "Borgo delle torri", "text": "Il centro medievale con le sue torri, a pochi minuti dal podere.", "lat": 43.4677, "lng": 11.0432 },
-      { "name": "Certaldo", "short": "Certaldo", "distance": "15 km", "type": "Borgo medievale", "text": "Il borgo alto, patria del Boccaccio.", "lat": 43.5486, "lng": 11.0405 },
-      { "name": "Colle di Val d'Elsa", "short": "Colle", "distance": "17 km", "type": "Città del cristallo", "text": "La parte alta e la parte bassa, tra cristallo e vicoli.", "lat": 43.4228, "lng": 11.1203 },
-      { "name": "Volterra", "short": "Volterra", "distance": "30 km", "type": "Città etrusca", "text": "Mura etrusche, alabastro e piazze di pietra.", "lat": 43.4006, "lng": 10.86 },
-      { "name": "Monteriggioni", "short": "Monteriggioni", "distance": "30 km", "type": "Borgo fortificato", "text": "Un anello di mura con quattordici torri.", "lat": 43.3913, "lng": 11.2229 },
-      { "name": "Siena", "short": "Siena", "distance": "45 km", "type": "Città d'arte", "text": "Piazza del Campo, il Duomo e i vicoli del centro.", "lat": 43.3188, "lng": 11.3308 },
-      { "name": "Firenze", "short": "Firenze", "distance": "60 km", "type": "Città d'arte", "text": "Musei, chiese e botteghe, a un'ora di strada.", "lat": 43.7696, "lng": 11.2558 }
-    ]
-  },
-  "cards": {
-    "kicker": "Oltre il soggiorno", "title": "Cosa fare\nal podere.",
-    "items": [
-      { "image": "img/card-1.webp", "alt": "Spaghetti al pomodoro con basilico", "meta": "Ristorante", "title": "La Scarpetta", "text": "Cucina toscana con un tocco moderno." },
-      { "image": "img/card-2.webp", "alt": "Filetto di maiale con crema di piselli", "meta": "Degustazione", "title": "Prodotti locali", "text": "Vino e olio di produzione locale, con degustazioni." },
-      { "image": "img/card-3.webp", "alt": "Rose e colline coltivate", "meta": "Benessere", "title": "Massaggi e yoga", "text": "Su prenotazione, tra giardino e colline." }
-    ]
-  },
-  "contact_section": {
-    "image": "img/contact.webp", "alt": "Terrazza con divanetti e vista sul giardino", "kicker": "Il vostro soggiorno",
-    "title": "Vi aspettiamo a Bellavista.", "text": "Scriveteci per le date e per un preventivo su misura.", "dock_title": "Vi rispondiamo di persona."
+  {
+   "label": "Offerte"
   }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Agriturismo",
+   "San Gimignano"
+  ],
+  "title": "Il tempo, qui,\ncammina piano.",
+  "intro": "Vigneti, uliveti e dolci colline, con le torri di San Gimignano all'orizzonte. Un podere per rallentare.",
+  "cta": {
+   "label": "Scopri gli alloggi",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Piscina",
+   "Ristorante La Scarpetta",
+   "Vista su San Gimignano"
+  ]
+ },
+ "story": {
+  "ghost": "BELLAVISTA",
+  "number": "01",
+  "kicker": "La storia",
+  "title": "Un sogno\ndel 1985,\n*oggi di Virginia e Andrea.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "La piscina del podere, con la grande lumaca rosa nel prato",
+   "caption": "La piscina e la nostra lumaca"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "Una terrazza del podere di sera, con le luci accese",
+   "caption": "San Gimignano (SI)"
+  },
+  "subkicker": "Rallentare, come le nostre lumachine",
+  "text": [
+   "Podere Bellavista nasce nel 1985 dal desiderio di creare un posto speciale in campagna. Oggi lo portano avanti Virginia e Andrea, insieme al loro team.",
+   "Qui il ritmo lo dà la natura. Dall'accoglienza alla cucina, dalla piscina ai sapori della nostra terra, ogni dettaglio racconta una Toscana vissuta senza fretta.",
+   "Usiamo pannelli solari per l'acqua calda e prodotti ecologici e biologici."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire a Bellavista",
+  "title": "Quattro modi di stare\nin campagna.",
+  "lead": "Ogni alloggio porta un nome di persona e ha il suo carattere. Tutti hanno uno spazio privato all'aperto.",
+  "tabs": [
+   {
+    "label": "Alloggi",
+    "items": [
+     {
+      "image": "img/stay-camere.webp",
+      "alt": "Terrazza di una camera con divanetto e persiane rosse",
+      "meta": "Vittoria, Cecilia, Amelia, Iole",
+      "guests": "Bagno privato",
+      "name": "Camere con terrazza"
+     },
+     {
+      "image": "img/stay-junior.webp",
+      "alt": "Soggiorno con angolo cottura di una junior suite",
+      "meta": "Maria, Rita, Alice",
+      "guests": "Camera e soggiorno",
+      "name": "Junior suite"
+     },
+     {
+      "image": "img/stay-aurora.webp",
+      "alt": "Terrazza della suite Aurora all'ombra di una grande quercia",
+      "meta": "Suite indipendente",
+      "guests": "Vista su San Gimignano",
+      "name": "Suite Aurora"
+     },
+     {
+      "image": "img/stay-pool.webp",
+      "alt": "Zona giorno della Pool Side Suite con divano e pareti in pietra",
+      "meta": "Vicino alla piscina",
+      "guests": "Doccia walk-in",
+      "name": "Pool Side Suite Virginia"
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina con vista sulle colline",
+   "kicker": "La piscina",
+   "title": "Un tuffo\ncon vista sulle colline.",
+   "text": "La piscina è a disposizione degli ospiti, con gli asciugamani. Dal bistrot arrivano pranzi e spuntini anche al lettino."
+  },
+  {
+   "id": "ristorante",
+   "side": "right",
+   "image": "img/feature-cena.webp",
+   "alt": "Tavolata a cena sulla terrazza all'aperto al tramonto",
+   "kicker": "La Scarpetta",
+   "title": "Cena sulla terrazza,\ncol tramonto.",
+   "text": "Piatti toscani con una leggera rivisitazione moderna, preparati al momento. In estate si cena all'aperto, guardando San Gimignano."
+  }
+ ],
+ "services": {
+  "script": "Servizi",
+  "kicker": "Ospitalità a Bellavista",
+  "title": "Tutto quello che serve,\nnient'altro.",
+  "text": "Dalla colazione alla cena, senza muoversi dal podere.",
+  "slides": [
+   {
+    "image": "img/slide-bistrot.webp",
+    "alt": "Piatto di riso con pomodori al forno",
+    "kicker": "Tutto il giorno",
+    "title": "Bistrot",
+    "text": "Aperto dalle 11:00, con servizio anche in camera o al lettino in piscina.",
+    "details": [
+     "Colazione dalle 8:00 alle 10:30",
+     "Piatti alla carta"
+    ]
+   },
+   {
+    "image": "img/slide-cena.webp",
+    "alt": "Piatto del menu degustazione",
+    "kicker": "La sera",
+    "title": "Menu degustazione",
+    "text": "Quattro portate, dall'antipasto al dolce. Cena su conferma entro le 15:00.",
+    "details": [
+     "56 euro a persona",
+     "6 sere su 7"
+    ]
+   },
+   {
+    "image": "img/slide-piscina.webp",
+    "alt": "Aperitivo a bordo piscina",
+    "kicker": "A bordo vasca",
+    "title": "Piscina",
+    "text": "Relax tra le colline, con asciugamani a disposizione."
+   },
+   {
+    "image": "img/slide-terrazza.webp",
+    "alt": "Casa del podere con terrazza e vista su San Gimignano",
+    "kicker": "Spazi all'aperto",
+    "title": "Terrazza e barbecue",
+    "text": "Ogni alloggio ha il suo spazio privato, con tavolino e sedie. Nelle camere c'è un'area comune con barbecue."
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che trovate in tutti gli alloggi e nel podere.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Piscina",
+     "value": "Inclusa",
+     "text": "Con asciugamani"
+    },
+    {
+     "label": "Wifi",
+     "value": "Gratuito",
+     "text": "Per gli ospiti"
+    },
+    {
+     "label": "Parcheggio",
+     "value": "Gratuito",
+     "text": "Al podere"
+    },
+    {
+     "label": "Aria condizionata",
+     "value": "Sì",
+     "text": "In ogni alloggio"
+    },
+    {
+     "label": "Pulizie",
+     "value": "Giornaliere",
+     "text": "Riassetto incluso"
+    },
+    {
+     "label": "Su richiesta",
+     "value": "Per i bimbi",
+     "text": "Seggiolone, vasino, vaschetta"
+    },
+    {
+     "label": "Massaggi e yoga",
+     "value": "A pagamento",
+     "text": "Su prenotazione"
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "podere",
+  "number": "1985",
+  "unit": "dal",
+  "kicker": "Vigneti e uliveti",
+  "title": "Olio e vino\nnati qui intorno.",
+  "text": "Il podere è circondato da vigneti e uliveti. Dal nostro olio extravergine alle degustazioni di vino e prodotti locali, la tavola racconta il paesaggio.",
+  "main": "img/trail-main.webp",
+  "main_alt": "Colline coltivate a vigneto con cipressi",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "Olive appena raccolte"
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Le torri, le colline,\npoi Siena e Firenze.",
+  "text": "San Gimignano è a pochi minuti. Le altre città d'arte si raggiungono in macchina.",
+  "panel_kicker": "A poca distanza",
+  "panel_title": "Sette tappe da non perdere",
+  "rings": [
+   5,
+   20,
+   60
+  ],
+  "stops": [
+   {
+    "name": "San Gimignano",
+    "short": "S. Gimignano",
+    "distance": "3 km",
+    "type": "Borgo delle torri",
+    "text": "Il centro medievale con le sue torri, a pochi minuti dal podere.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Certaldo",
+    "short": "Certaldo",
+    "distance": "15 km",
+    "type": "Borgo medievale",
+    "text": "Il borgo alto, patria del Boccaccio.",
+    "lat": 43.5486,
+    "lng": 11.0405
+   },
+   {
+    "name": "Colle di Val d'Elsa",
+    "short": "Colle",
+    "distance": "17 km",
+    "type": "Città del cristallo",
+    "text": "La parte alta e la parte bassa, tra cristallo e vicoli.",
+    "lat": 43.4228,
+    "lng": 11.1203
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "30 km",
+    "type": "Città etrusca",
+    "text": "Mura etrusche, alabastro e piazze di pietra.",
+    "lat": 43.4006,
+    "lng": 10.86
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "30 km",
+    "type": "Borgo fortificato",
+    "text": "Un anello di mura con quattordici torri.",
+    "lat": 43.3913,
+    "lng": 11.2229
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "45 km",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e i vicoli del centro.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "60 km",
+    "type": "Città d'arte",
+    "text": "Musei, chiese e botteghe, a un'ora di strada.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "cards": {
+  "kicker": "Oltre il soggiorno",
+  "title": "Cosa fare\nal podere.",
+  "items": [
+   {
+    "image": "img/card-1.webp",
+    "alt": "Spaghetti al pomodoro con basilico",
+    "meta": "Ristorante",
+    "title": "La Scarpetta",
+    "text": "Cucina toscana con un tocco moderno."
+   },
+   {
+    "image": "img/card-2.webp",
+    "alt": "Filetto di maiale con crema di piselli",
+    "meta": "Degustazione",
+    "title": "Prodotti locali",
+    "text": "Vino e olio di produzione locale, con degustazioni."
+   },
+   {
+    "image": "img/card-3.webp",
+    "alt": "Rose e colline coltivate",
+    "meta": "Benessere",
+    "title": "Massaggi e yoga",
+    "text": "Su prenotazione, tra giardino e colline."
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Terrazza con divanetti e vista sul giardino",
+  "kicker": "Il vostro soggiorno",
+  "title": "Vi aspettiamo a Bellavista.",
+  "text": "Scriveteci per le date e per un preventivo su misura.",
+  "dock_title": "Vi rispondiamo di persona."
+ }
 }

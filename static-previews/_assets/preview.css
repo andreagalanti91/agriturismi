@@ -919,3 +919,37 @@ body:not(.has-hero) .nb-main { padding-top: var(--header-h); }
 	.nb-stays--carousel .nb-slide { height: 540px; }
 	.nb-slide__cta { margin-top: 16px; }
 }
+
+/* ==========================================================================
+   Contrasto testo su foto
+   Velature più decise del tema originale: le foto dei clienti sono spesso
+   chiare (cielo, muri bianchi) e il testo crema non si leggeva.
+   ========================================================================== */
+.nb-hero__shade {
+	background:
+		linear-gradient(180deg,
+			color-mix(in srgb, var(--night) 62%, transparent) 0%,
+			color-mix(in srgb, var(--night) 30%, transparent) 24%,
+			color-mix(in srgb, var(--night) 38%, transparent) 50%,
+			color-mix(in srgb, var(--night) 88%, transparent) 100%);
+}
+.nb-feature::before { background: linear-gradient(90deg, color-mix(in srgb, var(--night) 86%, transparent) 0%, color-mix(in srgb, var(--night) 58%, transparent) 48%, color-mix(in srgb, var(--night) 22%, transparent) 80%); }
+.nb-feature--right::before { background: linear-gradient(270deg, color-mix(in srgb, var(--night) 86%, transparent) 0%, color-mix(in srgb, var(--night) 58%, transparent) 48%, color-mix(in srgb, var(--night) 22%, transparent) 80%); }
+.nb-slide::after { background: linear-gradient(180deg, color-mix(in srgb, var(--night) 18%, transparent) 0%, color-mix(in srgb, var(--night) 30%, transparent) 40%, color-mix(in srgb, var(--night) 92%, transparent) 100%); }
+.nb-contact::before { background: linear-gradient(90deg, color-mix(in srgb, var(--night) 92%, transparent) 0%, color-mix(in srgb, var(--night) 74%, transparent) 50%, color-mix(in srgb, var(--night) 45%, transparent) 100%); }
+.nb-hero__title, .nb-hero__intro, .nb-hero__label, .nb-hero__pillars,
+.nb-feature__box, .nb-slide__body, .nb-contact__box {
+	text-shadow: 0 1px 2px color-mix(in srgb, var(--night) 45%, transparent), 0 2px 24px color-mix(in srgb, var(--night) 40%, transparent);
+}
+.nb-btn, .nb-slide__details li { text-shadow: none; }
+@media (max-width: 900px) {
+	.nb-feature::before, .nb-feature--right::before { background: linear-gradient(0deg, color-mix(in srgb, var(--night) 94%, transparent) 0%, color-mix(in srgb, var(--night) 62%, transparent) 55%, color-mix(in srgb, var(--night) 30%, transparent) 100%); }
+	.nb-slide::after { background: linear-gradient(180deg, color-mix(in srgb, var(--night) 15%, transparent) 0%, color-mix(in srgb, var(--night) 55%, transparent) 50%, color-mix(in srgb, var(--night) 95%, transparent) 100%); }
+	.nb-contact::before { background: color-mix(in srgb, var(--night) 82%, transparent); }
+}
+
+/* Logo originale del cliente: con il nome dentro (wordmark) o come icona. */
+.nb-brand img[src$=".png"], .nb-brand img[src$=".webp"], .nb-footer__brand img[src$=".png"], .nb-footer__brand img[src$=".webp"] { object-fit: contain; }
+.nb-brand__wordmark { width: auto !important; height: 46px !important; max-width: 190px; }
+.nb-footer__brand__wordmark { width: auto !important; height: 72px !important; max-width: 240px; }
+@media (max-width: 600px) { .nb-brand__wordmark { height: 38px !important; max-width: 150px; } }

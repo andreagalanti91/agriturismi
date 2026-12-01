@@ -26,3 +26,7 @@
   --font-display: "Cormorant", Georgia, serif;
   --font-body: "Inter Tight", Arial, sans-serif;
 }
+
+/* Il logo originale è alto e stretto: un po' più grande per leggerlo. */
+.nb-brand__wordmark { height: 58px !important; }
+@media (max-width: 600px) { .nb-brand__wordmark { height: 46px !important; } }

@@ -1,121 +1,442 @@
 {
-  "seo_title": "Camping Boschetto di Piemma | Campeggio a San Gimignano",
-  "seo_description": "Case mobili e piazzole in un bosco di lecci e querce, a 2,5 km da San Gimignano, sulla Via Francigena.",
-  "brand": { "prefix": "Camping", "name": "Boschetto di Piemma", "short": "Piemma", "cin": "IT052028B1S7B6VTG5", "vat": "11099751007", "legal_name": "San Gimignano Camping S.r.l." },
-  "contact": {
-    "phone": "+390577907134", "phone_display": "+39 0577 907134",
-    "email": "info@boschettodipiemma.it",
-    "address": ["Località Santa Lucia 38/c", "53037 San Gimignano (SI)", "Toscana, Italia"],
-    "lat": 43.4510, "lng": 11.0618,
-    "social": [
-      { "label": "Facebook", "href": "https://www.facebook.com/camping.boschettodipiemma" },
-      { "label": "Instagram", "href": "https://www.instagram.com/campingboschettodipiemma/" },
-      { "label": "Tripadvisor", "href": "https://www.tripadvisor.it/Hotel_Review-g187901-d2193655-Reviews-Camping_Boschetto_Di_Piemma-San_Gimignano_Tuscany.html" }
-    ]
-  },
-  "booking": { "url": "https://be.bookingexpert.it/book/home/index?layout=15595&lang=it&currency=EUR", "label": "Prenota", "cta": "Verifica disponibilità" },
-  "nav": [
-    { "label": "Home", "href": "#" },
-    { "label": "Sistemazioni", "children": [{ "label": "Piazzola" }, { "label": "Casa mobile" }] },
-    { "label": "Servizi" },
-    { "label": "Offerte" },
-    { "label": "Il territorio", "children": [{ "label": "Il Villaggio del Pellegrino" }, { "label": "San Gimignano" }, { "label": "Itinerari" }] },
-    { "label": "Media" },
-    { "label": "Dove siamo" },
-    { "label": "Contatti", "href": "#contatti" }
+ "seo_title": "Camping Boschetto di Piemma | Campeggio a San Gimignano",
+ "seo_description": "Case mobili e piazzole in un bosco di lecci e querce, a 2,5 km da San Gimignano, sulla Via Francigena.",
+ "brand": {
+  "prefix": "Camping",
+  "name": "Boschetto di Piemma",
+  "short": "Piemma",
+  "cin": "IT052028B1S7B6VTG5",
+  "vat": "11099751007",
+  "legal_name": "San Gimignano Camping S.r.l.",
+  "logo": "logo-originale.png",
+  "favicon": "logo-originale.png"
+ },
+ "contact": {
+  "phone": "+390577907134",
+  "phone_display": "+39 0577 907134",
+  "email": "info@boschettodipiemma.it",
+  "address": [
+   "Località Santa Lucia 38/c",
+   "53037 San Gimignano (SI)",
+   "Toscana, Italia"
   ],
-  "hero": {
-    "image": "img/hero.webp",
-    "label": ["Campeggio", "San Gimignano"],
-    "title": "Un bosco di lecci,\na due passi dalle torri.",
-    "intro": "Case mobili e piazzole all'ombra di un boschetto secolare. San Gimignano è a 2,5 chilometri, lungo una strada panoramica.",
-    "cta": { "label": "Scopri le sistemazioni", "href": "#alloggi" },
-    "pillars": ["San Gimignano a 2,5 km", "Sulla Via Francigena", "Piscina a 100 m", "Pizzeria con forno a legna"]
+  "lat": 43.451,
+  "lng": 11.0618,
+  "social": [
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/camping.boschettodipiemma"
+   },
+   {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/campingboschettodipiemma/"
+   },
+   {
+    "label": "Tripadvisor",
+    "href": "https://www.tripadvisor.it/Hotel_Review-g187901-d2193655-Reviews-Camping_Boschetto_Di_Piemma-San_Gimignano_Tuscany.html"
+   }
+  ]
+ },
+ "booking": {
+  "url": "https://be.bookingexpert.it/book/home/index?layout=15595&lang=it&currency=EUR",
+  "label": "Prenota",
+  "cta": "Verifica disponibilità"
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "href": "#"
   },
-  "story": {
-    "ghost": "PIEMMA", "number": "01", "kicker": "Il campeggio",
-    "title": "Sul crinale\ndi una collina,\n*tra le querce.*",
-    "main": { "src": "img/story-main.webp", "alt": "Veduta dall'alto del campeggio tra gli alberi, con le case mobili", "caption": "Il campeggio visto dall'alto" },
-    "aerial": { "src": "img/story-detail.webp", "alt": "San Gimignano e le sue torri viste dall'alto", "caption": "San Gimignano, a 2,5 km" },
-    "subkicker": "Un punto di partenza",
-    "text": [
-      "Il campeggio è immerso in un boschetto secolare di lecci e querce. Dalla collina una strada panoramica porta a San Gimignano, la Città dalle Belle Torri.",
-      "Da qui è facile raggiungere Siena, Volterra, Firenze, Pisa, Lucca e tanti borghi toscani. Siamo anche sulla Via Francigena: ottimo per chi cammina e per chi viaggia in bicicletta."
-    ]
+  {
+   "label": "Sistemazioni",
+   "children": [
+    {
+     "label": "Piazzola"
+    },
+    {
+     "label": "Casa mobile"
+    }
+   ]
   },
-  "stays": {
-    "kicker": "Dormire a Piemma", "title": "Case mobili e piazzole,\nscegliete voi.", "lead": "Le case mobili con cucina sono nella parte a valle del campeggio. Le piazzole accolgono camper, caravan, tende e carrelli tenda.",
-    "tabs": [
-      { "label": "Case mobili", "intro": "Sei tipologie, da 2 a 7 persone.",
-        "items": [
-          { "image": "img/stay-green-room.webp", "alt": "Casa mobile Green Room vista da fuori, con scala e terrazzino", "meta": "Casa mobile, senza cucina", "guests": "3 persone", "name": "Green Room" },
-          { "image": "img/stay-grand-charme.webp", "alt": "Interno di una casa mobile con letto matrimoniale", "meta": "Casa mobile", "guests": "6-7 persone", "name": "Grand Charme" },
-          { "image": "img/stay-tuscan-35.webp", "alt": "Cucina e zona pranzo di una casa mobile", "meta": "Casa mobile", "guests": "3-5 persone", "name": "Tuscan Sun" },
-          { "image": "img/stay-tuscan-12.webp", "alt": "Camera con letto matrimoniale in una casa mobile", "meta": "Casa mobile", "guests": "1-2 persone", "name": "Tuscan Sun" },
-          { "image": "img/stay-charmeur-35.webp", "alt": "Casa mobile con veranda in legno tra gli alberi", "meta": "Casa mobile", "guests": "3-5 persone", "name": "Charmeur" },
-          { "image": "img/stay-charmeur-12.webp", "alt": "Casa mobile bianca e blu sotto gli alberi", "meta": "Casa mobile", "guests": "1-2 persone", "name": "Charmeur" }
-        ] },
-      { "label": "Piazzole", "intro": "Quattro tipi di piazzola, fino a 8 persone. In tutte c'è la corrente a 6 A, gratuita.",
-        "items": [
-          { "image": "img/stay-carrello.webp", "alt": "Carrello tenda con veranda arancione nel bosco", "meta": "Piazzola", "guests": "1-8 persone", "name": "Carrello tenda" },
-          { "image": "img/stay-caravan.webp", "alt": "Caravan con veranda arancione sotto le querce", "meta": "Piazzola", "guests": "1-8 persone", "name": "Caravan" },
-          { "image": "img/stay-camper.webp", "alt": "Camper parcheggiato tra gli alberi con tavolo e sedie", "meta": "Piazzola", "guests": "1-8 persone", "name": "Camper" },
-          { "image": "img/stay-tenda.webp", "alt": "Due persone sedute davanti a una tenda nel verde", "meta": "Piazzola", "guests": "1-8 persone", "name": "Tenda" }
-        ] }
-    ]
+  {
+   "label": "Servizi"
   },
-  "features": [
-    { "id": "francigena", "side": "left", "image": "img/feature-francigena.webp", "alt": "Antica mappa del percorso della Via Francigena da Canterbury a Roma",
-      "kicker": "Via Francigena", "title": "Il campeggio è una tappa del cammino.", "text": "La strada da Canterbury a Roma passa da qui. Per i pellegrini c'è il Villaggio del Pellegrino: 54 posti letto in camere triple con bagno e doccia privati, con tariffe agevolate per chi ha la Credenziale." },
-    { "id": "ristorante", "side": "right", "image": "img/feature-ristorante.webp", "alt": "Il bancone del bar-ristorante Selva delle Torri con le vetrine di dolci",
-      "kicker": "Selva delle Torri", "title": "Bar, ristorante e pizzeria.", "text": "Piatti toscani e cucina internazionale, in sala, sulla terrazza panoramica o in giardino. Le pizze sono cotte nel forno a legna, anche da asporto." }
-  ],
-  "services": {
-    "script": "Servizi", "kicker": "Ospitalità a Piemma", "title": "Mangiare, nuotare,\ngiocare a tennis.", "text": "Dentro e accanto al campeggio trovate quello che serve per una vacanza all'aria aperta.",
-    "slides": [
-      { "image": "img/slide-ristorante.webp", "alt": "La sala del ristorante con tavoli e grandi vetrate", "kicker": "Aperto tutti i giorni", "title": "Ristorante", "text": "Sale interne, terrazza panoramica e giardino. Le sale grandi vanno bene anche per compleanni, lauree e feste di gruppo.", "details": ["Forno a legna", "Pizza da asporto", "Mini-market"] },
-      { "image": "img/slide-piscina.webp", "alt": "La piscina con le lame d'acqua per la cervicale", "kicker": "Dal 1 giugno al 31 agosto", "title": "Piscina", "text": "La piscina pubblica è a 100 metri dal campeggio e per i campeggiatori l'ingresso è gratuito. Ha una vasca per adulti e una più piccola con idromassaggio e lame d'acqua.", "details": ["Cuffia obbligatoria", "Cani non ammessi", "Solarium e parco di 2.000 m²"] },
-      { "image": "img/slide-sport.webp", "alt": "Veduta dall'alto dei campi da tennis vicino al campeggio", "kicker": "Anche con la pioggia", "title": "Tennis e beach volley", "text": "Tre campi da tennis, uno coperto, con noleggio attrezzatura e possibilità di istruttore. Accanto c'è il campo da beach volley in sabbia.", "details": ["A pagamento", "Noleggio attrezzatura"] }
-    ],
-    "info": { "title": "Info e dettagli", "text": "Quello che è utile sapere prima di partire.", "link_label": "Tutti i servizi",
-      "items": [
-        { "label": "Wi-Fi", "value": "Nelle aree comuni" },
-        { "label": "Corrente", "value": "6 A gratuita", "text": "In tutte le piazzole." },
-        { "label": "Citybus", "value": "Per San Gimignano", "text": "La navetta parte ogni ora dal paese." },
-        { "label": "Wc chimico", "value": "Vicino all'area camper" },
-        { "label": "Camper service", "value": "Fuori dal campeggio", "text": "Con carico acqua." },
-        { "label": "Chiusura", "value": "1 novembre 2026" }
-      ] }
+  {
+   "label": "Offerte"
   },
-  "trail": {
-    "id": "torri", "number": "13", "unit": "torri", "kicker": "San Gimignano", "title": "La Città dalle Belle Torri.",
-    "text": "Nel Trecento erano settantadue, una per ogni famiglia ricca. Oggi se ne contano tredici. Il borgo è a 2,5 chilometri dal campeggio.",
-    "main": "img/trail-main.webp", "main_alt": "Il borgo di San Gimignano con le torri, visto dall'alto", "detail": "img/trail-detail.webp", "detail_alt": "Piazza della Cisterna a San Gimignano all'imbrunire"
+  {
+   "label": "Il territorio",
+   "children": [
+    {
+     "label": "Il Villaggio del Pellegrino"
+    },
+    {
+     "label": "San Gimignano"
+    },
+    {
+     "label": "Itinerari"
+    }
+   ]
   },
-  "around": {
-    "kicker": "Nei dintorni", "title": "Borghi e città d'arte\na portata di mano.", "text": "Distanze stradali indicative, partendo dal campeggio.",
-    "panel_kicker": "A poca distanza", "panel_title": "Sette tappe da non perdere",
-    "rings": [5, 15, 40],
-    "stops": [
-      { "name": "San Gimignano", "short": "San Gimignano", "distance": "2,5 km", "type": "Borgo medievale", "text": "Le torri, le piazze e le botteghe del centro. Si arriva con una strada panoramica.", "lat": 43.4677, "lng": 11.0432 },
-      { "name": "Gambassi Terme", "short": "Gambassi", "distance": "15 km", "type": "Via Francigena", "text": "Tappa del cammino verso nord.", "lat": 43.5360, "lng": 10.9570 },
-      { "name": "Colle di Val d'Elsa", "short": "Colle", "distance": "15 km", "type": "Borgo", "text": "Una città alta e una bassa, in Val d'Elsa.", "lat": 43.4230, "lng": 11.1260 },
-      { "name": "Monteriggioni", "short": "Monteriggioni", "distance": "25 km", "type": "Via Francigena", "text": "Il borgo con le mura, tappa del cammino verso sud.", "lat": 43.4010, "lng": 11.2230 },
-      { "name": "Volterra", "short": "Volterra", "distance": "30 km", "type": "Città etrusca", "text": "Una città di pietra sulle colline, a ovest.", "lat": 43.4010, "lng": 10.8600 },
-      { "name": "Siena", "short": "Siena", "distance": "40 km", "type": "Città d'arte", "text": "Piazza del Campo e il Duomo.", "lat": 43.3188, "lng": 11.3308 },
-      { "name": "Firenze", "short": "Firenze", "distance": "60 km", "type": "Città d'arte", "text": "Si raggiunge in auto o con i mezzi, passando da Poggibonsi.", "lat": 43.7696, "lng": 11.2558 }
-    ]
+  {
+   "label": "Media"
   },
-  "cards": {
-    "kicker": "Oltre il soggiorno", "title": "Vino, borghi e cammini.",
-    "items": [
-      { "image": "img/card-vino.webp", "alt": "Un'enoteca nel centro storico con la tenda rossa", "meta": "Il territorio", "title": "Le strade del vino", "text": "Itinerari tra cantine ed enoteche attorno a San Gimignano." },
-      { "image": "img/card-borghi.webp", "alt": "Colline coltivate a vigneto al tramonto", "meta": "Itinerari", "title": "Borghi e paesi", "text": "Val d'Elsa, Chianti, Val d'Orcia e Montalcino." },
-      { "image": "img/card-sangimignano.webp", "alt": "Una piazza di San Gimignano di sera", "meta": "Offerte", "title": "Sconti sulle case mobili", "text": "Il 30% in bassa stagione, il 15% in media stagione." }
-    ]
+  {
+   "label": "Dove siamo"
   },
-  "contact_section": {
-    "image": "img/contact.webp", "alt": "Case mobili con veranda in legno tra gli alberi del campeggio", "kicker": "Il vostro soggiorno",
-    "title": "Vi aspettiamo\nal Boschetto.", "text": "Scriveteci o chiamateci per un preventivo gratuito e personalizzato.", "dock_title": "Chiedete un preventivo."
+  {
+   "label": "Contatti",
+   "href": "#contatti"
   }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Campeggio",
+   "San Gimignano"
+  ],
+  "title": "Un bosco di lecci,\na due passi dalle torri.",
+  "intro": "Case mobili e piazzole all'ombra di un boschetto secolare. San Gimignano è a 2,5 chilometri, lungo una strada panoramica.",
+  "cta": {
+   "label": "Scopri le sistemazioni",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "San Gimignano a 2,5 km",
+   "Sulla Via Francigena",
+   "Piscina a 100 m",
+   "Pizzeria con forno a legna"
+  ]
+ },
+ "story": {
+  "ghost": "PIEMMA",
+  "number": "01",
+  "kicker": "Il campeggio",
+  "title": "Sul crinale\ndi una collina,\n*tra le querce.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "Veduta dall'alto del campeggio tra gli alberi, con le case mobili",
+   "caption": "Il campeggio visto dall'alto"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "San Gimignano e le sue torri viste dall'alto",
+   "caption": "San Gimignano, a 2,5 km"
+  },
+  "subkicker": "Un punto di partenza",
+  "text": [
+   "Il campeggio è immerso in un boschetto secolare di lecci e querce. Dalla collina una strada panoramica porta a San Gimignano, la Città dalle Belle Torri.",
+   "Da qui è facile raggiungere Siena, Volterra, Firenze, Pisa, Lucca e tanti borghi toscani. Siamo anche sulla Via Francigena: ottimo per chi cammina e per chi viaggia in bicicletta."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire a Piemma",
+  "title": "Case mobili e piazzole,\nscegliete voi.",
+  "lead": "Le case mobili con cucina sono nella parte a valle del campeggio. Le piazzole accolgono camper, caravan, tende e carrelli tenda.",
+  "tabs": [
+   {
+    "label": "Case mobili",
+    "intro": "Sei tipologie, da 2 a 7 persone.",
+    "items": [
+     {
+      "image": "img/stay-green-room.webp",
+      "alt": "Casa mobile Green Room vista da fuori, con scala e terrazzino",
+      "meta": "Casa mobile, senza cucina",
+      "guests": "3 persone",
+      "name": "Green Room"
+     },
+     {
+      "image": "img/stay-grand-charme.webp",
+      "alt": "Interno di una casa mobile con letto matrimoniale",
+      "meta": "Casa mobile",
+      "guests": "6-7 persone",
+      "name": "Grand Charme"
+     },
+     {
+      "image": "img/stay-tuscan-35.webp",
+      "alt": "Cucina e zona pranzo di una casa mobile",
+      "meta": "Casa mobile",
+      "guests": "3-5 persone",
+      "name": "Tuscan Sun"
+     },
+     {
+      "image": "img/stay-tuscan-12.webp",
+      "alt": "Camera con letto matrimoniale in una casa mobile",
+      "meta": "Casa mobile",
+      "guests": "1-2 persone",
+      "name": "Tuscan Sun"
+     },
+     {
+      "image": "img/stay-charmeur-35.webp",
+      "alt": "Casa mobile con veranda in legno tra gli alberi",
+      "meta": "Casa mobile",
+      "guests": "3-5 persone",
+      "name": "Charmeur"
+     },
+     {
+      "image": "img/stay-charmeur-12.webp",
+      "alt": "Casa mobile bianca e blu sotto gli alberi",
+      "meta": "Casa mobile",
+      "guests": "1-2 persone",
+      "name": "Charmeur"
+     }
+    ]
+   },
+   {
+    "label": "Piazzole",
+    "intro": "Quattro tipi di piazzola, fino a 8 persone. In tutte c'è la corrente a 6 A, gratuita.",
+    "items": [
+     {
+      "image": "img/stay-carrello.webp",
+      "alt": "Carrello tenda con veranda arancione nel bosco",
+      "meta": "Piazzola",
+      "guests": "1-8 persone",
+      "name": "Carrello tenda"
+     },
+     {
+      "image": "img/stay-caravan.webp",
+      "alt": "Caravan con veranda arancione sotto le querce",
+      "meta": "Piazzola",
+      "guests": "1-8 persone",
+      "name": "Caravan"
+     },
+     {
+      "image": "img/stay-camper.webp",
+      "alt": "Camper parcheggiato tra gli alberi con tavolo e sedie",
+      "meta": "Piazzola",
+      "guests": "1-8 persone",
+      "name": "Camper"
+     },
+     {
+      "image": "img/stay-tenda.webp",
+      "alt": "Due persone sedute davanti a una tenda nel verde",
+      "meta": "Piazzola",
+      "guests": "1-8 persone",
+      "name": "Tenda"
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "francigena",
+   "side": "left",
+   "image": "img/feature-francigena.webp",
+   "alt": "Antica mappa del percorso della Via Francigena da Canterbury a Roma",
+   "kicker": "Via Francigena",
+   "title": "Il campeggio è una tappa del cammino.",
+   "text": "La strada da Canterbury a Roma passa da qui. Per i pellegrini c'è il Villaggio del Pellegrino: 54 posti letto in camere triple con bagno e doccia privati, con tariffe agevolate per chi ha la Credenziale."
+  },
+  {
+   "id": "ristorante",
+   "side": "right",
+   "image": "img/feature-ristorante.webp",
+   "alt": "Il bancone del bar-ristorante Selva delle Torri con le vetrine di dolci",
+   "kicker": "Selva delle Torri",
+   "title": "Bar, ristorante e pizzeria.",
+   "text": "Piatti toscani e cucina internazionale, in sala, sulla terrazza panoramica o in giardino. Le pizze sono cotte nel forno a legna, anche da asporto."
+  }
+ ],
+ "services": {
+  "script": "Servizi",
+  "kicker": "Ospitalità a Piemma",
+  "title": "Mangiare, nuotare,\ngiocare a tennis.",
+  "text": "Dentro e accanto al campeggio trovate quello che serve per una vacanza all'aria aperta.",
+  "slides": [
+   {
+    "image": "img/slide-ristorante.webp",
+    "alt": "La sala del ristorante con tavoli e grandi vetrate",
+    "kicker": "Aperto tutti i giorni",
+    "title": "Ristorante",
+    "text": "Sale interne, terrazza panoramica e giardino. Le sale grandi vanno bene anche per compleanni, lauree e feste di gruppo.",
+    "details": [
+     "Forno a legna",
+     "Pizza da asporto",
+     "Mini-market"
+    ]
+   },
+   {
+    "image": "img/slide-piscina.webp",
+    "alt": "La piscina con le lame d'acqua per la cervicale",
+    "kicker": "Dal 1 giugno al 31 agosto",
+    "title": "Piscina",
+    "text": "La piscina pubblica è a 100 metri dal campeggio e per i campeggiatori l'ingresso è gratuito. Ha una vasca per adulti e una più piccola con idromassaggio e lame d'acqua.",
+    "details": [
+     "Cuffia obbligatoria",
+     "Cani non ammessi",
+     "Solarium e parco di 2.000 m²"
+    ]
+   },
+   {
+    "image": "img/slide-sport.webp",
+    "alt": "Veduta dall'alto dei campi da tennis vicino al campeggio",
+    "kicker": "Anche con la pioggia",
+    "title": "Tennis e beach volley",
+    "text": "Tre campi da tennis, uno coperto, con noleggio attrezzatura e possibilità di istruttore. Accanto c'è il campo da beach volley in sabbia.",
+    "details": [
+     "A pagamento",
+     "Noleggio attrezzatura"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che è utile sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Wi-Fi",
+     "value": "Nelle aree comuni"
+    },
+    {
+     "label": "Corrente",
+     "value": "6 A gratuita",
+     "text": "In tutte le piazzole."
+    },
+    {
+     "label": "Citybus",
+     "value": "Per San Gimignano",
+     "text": "La navetta parte ogni ora dal paese."
+    },
+    {
+     "label": "Wc chimico",
+     "value": "Vicino all'area camper"
+    },
+    {
+     "label": "Camper service",
+     "value": "Fuori dal campeggio",
+     "text": "Con carico acqua."
+    },
+    {
+     "label": "Chiusura",
+     "value": "1 novembre 2026"
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "torri",
+  "number": "13",
+  "unit": "torri",
+  "kicker": "San Gimignano",
+  "title": "La Città dalle Belle Torri.",
+  "text": "Nel Trecento erano settantadue, una per ogni famiglia ricca. Oggi se ne contano tredici. Il borgo è a 2,5 chilometri dal campeggio.",
+  "main": "img/trail-main.webp",
+  "main_alt": "Il borgo di San Gimignano con le torri, visto dall'alto",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "Piazza della Cisterna a San Gimignano all'imbrunire"
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Borghi e città d'arte\na portata di mano.",
+  "text": "Distanze stradali indicative, partendo dal campeggio.",
+  "panel_kicker": "A poca distanza",
+  "panel_title": "Sette tappe da non perdere",
+  "rings": [
+   5,
+   15,
+   40
+  ],
+  "stops": [
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "2,5 km",
+    "type": "Borgo medievale",
+    "text": "Le torri, le piazze e le botteghe del centro. Si arriva con una strada panoramica.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Gambassi Terme",
+    "short": "Gambassi",
+    "distance": "15 km",
+    "type": "Via Francigena",
+    "text": "Tappa del cammino verso nord.",
+    "lat": 43.536,
+    "lng": 10.957
+   },
+   {
+    "name": "Colle di Val d'Elsa",
+    "short": "Colle",
+    "distance": "15 km",
+    "type": "Borgo",
+    "text": "Una città alta e una bassa, in Val d'Elsa.",
+    "lat": 43.423,
+    "lng": 11.126
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "25 km",
+    "type": "Via Francigena",
+    "text": "Il borgo con le mura, tappa del cammino verso sud.",
+    "lat": 43.401,
+    "lng": 11.223
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "30 km",
+    "type": "Città etrusca",
+    "text": "Una città di pietra sulle colline, a ovest.",
+    "lat": 43.401,
+    "lng": 10.86
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "40 km",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo e il Duomo.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "60 km",
+    "type": "Città d'arte",
+    "text": "Si raggiunge in auto o con i mezzi, passando da Poggibonsi.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "cards": {
+  "kicker": "Oltre il soggiorno",
+  "title": "Vino, borghi e cammini.",
+  "items": [
+   {
+    "image": "img/card-vino.webp",
+    "alt": "Un'enoteca nel centro storico con la tenda rossa",
+    "meta": "Il territorio",
+    "title": "Le strade del vino",
+    "text": "Itinerari tra cantine ed enoteche attorno a San Gimignano."
+   },
+   {
+    "image": "img/card-borghi.webp",
+    "alt": "Colline coltivate a vigneto al tramonto",
+    "meta": "Itinerari",
+    "title": "Borghi e paesi",
+    "text": "Val d'Elsa, Chianti, Val d'Orcia e Montalcino."
+   },
+   {
+    "image": "img/card-sangimignano.webp",
+    "alt": "Una piazza di San Gimignano di sera",
+    "meta": "Offerte",
+    "title": "Sconti sulle case mobili",
+    "text": "Il 30% in bassa stagione, il 15% in media stagione."
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Case mobili con veranda in legno tra gli alberi del campeggio",
+  "kicker": "Il vostro soggiorno",
+  "title": "Vi aspettiamo\nal Boschetto.",
+  "text": "Scriveteci o chiamateci per un preventivo gratuito e personalizzato.",
+  "dock_title": "Chiedete un preventivo."
+ }
 }
