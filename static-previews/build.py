@@ -235,12 +235,17 @@ def story(c):
 
 
 def stays(c):
+    """Alloggi: lo stesso carosello dei servizi, uno per scheda. Ogni slide
+    ha un pulsante vero: prenotazione, oppure WhatsApp o email."""
     s = c.get("stays")
     if not s:
         return ""
     tabs = s["tabs"]
     multi = len(tabs) > 1
-    out = ['<section id="alloggi" class="nb-stays"%s><div class="nb-wrap">' % (" data-tabs" if multi else "")]
+    book = c.get("booking", {}).get("url") or wa_url(c) or ("mailto:" + c["contact"]["email"] if c["contact"].get("email") else "")
+    book_label = c.get("booking", {}).get("cta") or ("Verifica disponibilità" if c.get("booking", {}).get("url") else "Chiedi disponibilità")
+    ext = ' target="_blank" rel="noopener"' if book.startswith("http") else ""
+    out = ['<section id="alloggi" class="nb-stays nb-stays--carousel"%s><div class="nb-wrap">' % (" data-tabs" if multi else "")]
     out.append('<header class="nb-head nb-head--center nb-reveal">%s<h2 class="nb-title nb-title--caps">%s</h2>%s</header>' % (
         kicker(s.get("kicker"), " nb-kicker--center"), rich(s["title"]), '<p class="nb-lead">%s</p>' % e(s["lead"]) if s.get("lead") else ""))
     if multi:
@@ -249,21 +254,35 @@ def stays(c):
             out.append('<button type="button" role="tab" class="nb-tabs__tab" id="nb-tab-%d" aria-controls="nb-panel-%d" aria-selected="%s" tabindex="%d">%s</button>' % (
                 i, i, "true" if i == 0 else "false", 0 if i == 0 else -1, e(t["label"])))
         out.append("</div>")
+    out.append("</div>")
     for i, t in enumerate(tabs):
         role = ' role="tabpanel" id="nb-panel-%d" aria-labelledby="nb-tab-%d"%s' % (i, i, " hidden" if i else "") if multi else ""
         out.append('<div class="nb-stays__panel"%s>' % role)
         if t.get("intro"):
-            out.append('<p class="nb-stays__intro">%s</p>' % e(t["intro"]))
-        out.append('<ul class="nb-stays__grid">')
-        for it in t["items"]:
-            attrs, dis = link_attrs(it.get("href"))
-            out.append(
-                '<li class="nb-stay"><a class="nb-stay__link%s"%s><span class="nb-stay__img">%s</span>'
-                '<span class="nb-stay__meta">%s <em>%s</em></span><span class="nb-stay__name">%s</span>'
-                '<span class="nb-stay__more">Scopri %s</span></a></li>' % (
-                    dis, attrs, img(it["image"], it.get("alt")), e(it.get("meta")), e(it.get("guests")), e(it["name"]), ICON["arrow"]))
-        out.append("</ul></div>")
-    out.append("</div></section>")
+            out.append('<p class="nb-wrap nb-stays__intro">%s</p>' % e(t["intro"]))
+        items = t["items"]
+        n = len(items)
+        slides = []
+        for k, it in enumerate(items):
+            details = [d for d in (it.get("guests"),) if d] + list(it.get("details", []))
+            det = "".join("<li>%s</li>" % e(d) for d in details)
+            btn = '<a class="nb-btn nb-btn--ochre nb-slide__cta" href="%s"%s>%s%s</a>' % (e(book), ext, ICON["calendar"], e(book_label)) if book else ""
+            slides.append(
+                '<li class="nb-slide" aria-roledescription="slide" aria-label="%d / %d"><div class="nb-slide__img">%s</div>'
+                '<div class="nb-slide__body">%s<h3 class="nb-slide__title">%s</h3>%s%s%s</div></li>' % (
+                    k + 1, n, img(it["image"], it.get("alt")), kicker(it.get("meta"), " nb-kicker--center"), e(it["name"]),
+                    '<p class="nb-slide__text">%s</p>' % e(it["text"]) if it.get("text") else "",
+                    '<ul class="nb-slide__details">' + det + "</ul>" if det else "", btn))
+        nav = ""
+        if n > 1:
+            nav = ('<div class="nb-wrap nb-carousel__nav"><span class="nb-carousel__count"><b data-current>01</b> / %02d</span>'
+                   '<span class="nb-carousel__bar" aria-hidden="true"><i data-progress></i></span>'
+                   '<button type="button" class="nb-round" data-prev aria-label="Precedente">%s</button>'
+                   '<button type="button" class="nb-round" data-next aria-label="Successivo">%s</button></div>') % (n, ICON["back"], ICON["arrow"])
+        out.append('<div class="nb-carousel" data-carousel><ul class="nb-carousel__track" tabindex="0" aria-label="%s">%s</ul>%s</div>' % (
+            e(t.get("label") or s.get("kicker")), "".join(slides), nav))
+        out.append("</div>")
+    out.append("</section>")
     return "\n".join(out)
 
 

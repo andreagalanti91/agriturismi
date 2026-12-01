@@ -59,6 +59,9 @@ Ridefinisce le variabili di `_assets/preview.css` e dichiara i font:
 
 ## content.json
 
+Gli alloggi sono un carosello come quello dei servizi (uno per scheda); ogni
+slide ha il pulsante di prenotazione, o WhatsApp/email se manca `booking`.
+
 Tutte le sezioni tranne `hero`, `contact_section` sono facoltative: se manca la
 chiave, la sezione non compare. Nei titoli `\n` va a capo e `*parola*` è in
 corsivo colorato. Un oggetto con `"href"` è un link vero (usare solo ancore
@@ -105,7 +108,8 @@ interne come `#alloggi`, o indirizzi esterni come il motore di prenotazione);
     "kicker": "Dormire a Esempio", "title": "Sei camere, un solo paesaggio.", "lead": "...",
     "tabs": [
       { "label": "Camere", "intro": "(facoltativo)",
-        "items": [{ "image": "img/stay-doppia.webp", "alt": "...", "meta": "Camera doppia", "guests": "2 ospiti", "name": "Girasole" }] }
+        "items": [{ "image": "img/stay-doppia.webp", "alt": "...", "meta": "Camera doppia", "guests": "2 ospiti", "name": "Girasole",
+                   "text": "(facoltativo)", "details": ["(facoltativi)"] }] }
     ]
   },
   "features": [

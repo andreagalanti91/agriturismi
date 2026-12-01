@@ -908,3 +908,14 @@ body:not(.has-hero) .nb-main { padding-top: var(--header-h); }
 	.nb-tabs { gap: 18px; }
 	.nb-tabs__tab { font-size: 19px; white-space: nowrap; }
 }
+
+/* Alloggi in carosello, come i servizi. */
+.nb-stays--carousel .nb-carousel { margin-top: clamp(28px, 4vw, 56px); }
+.nb-stays--carousel .nb-stays__intro { max-width: calc(720px + 2 * var(--gutter)); margin-top: 0; text-align: center; }
+.nb-stays--carousel .nb-slide { height: clamp(480px, 68vh, 700px); }
+.nb-slide__cta { margin-top: 22px; }
+.nb-slide:not(.is-active) .nb-slide__cta { pointer-events: none; }
+@media (max-width: 600px) {
+	.nb-stays--carousel .nb-slide { height: 540px; }
+	.nb-slide__cta { margin-top: 16px; }
+}
