@@ -1,0 +1,477 @@
+{
+ "seo_title": "Borgo Santinovo | Agriturismo e cantina a Colle di Val d'Elsa",
+ "seo_description": "Un borgo medievale tra vigne e ulivi del Chianti Colli Senesi: dodici appartamenti, piscina, vino di proprietà e un salone in pietra per le feste.",
+ "brand": {
+  "prefix": "Borgo",
+  "name": "Santinovo",
+  "short": "Santinovo",
+  "cin": "IT05212B5W4GILBP",
+  "vat": "01227910526",
+  "legal_name": "Borgo Santinovo",
+  "logo": "logo.png",
+  "logo_mode": "wordmark",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+393391832414",
+  "phone_display": "+39 339 183 2414",
+  "email": "info@borgosantinovo.it",
+  "address": [
+   "Località Santinovo",
+   "53034 Colle di Val d'Elsa (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.378492,
+  "lng": 11.110698,
+  "social": [
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/BorgoSantinovo"
+   },
+   {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/borgo_santinovo/"
+   }
+  ]
+ },
+ "booking": {
+  "url": "https://wubook.net/neb/bk/?f=today&n=1&ep=42045b5e",
+  "label": "Prenota",
+  "cta": "Verifica disponibilità"
+ },
+ "nav": [
+  {
+   "label": "Appartamenti",
+   "href": "#alloggi"
+  },
+  {
+   "label": "La piscina",
+   "href": "#piscina"
+  },
+  {
+   "label": "La cantina",
+   "href": "#cantina"
+  },
+  {
+   "label": "Feste e matrimoni",
+   "href": "#eventi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Agriturismo e cantina",
+   "Chianti Colli Senesi"
+  ],
+  "title": "Un borgo del Medioevo,\nin fondo ai cipressi.",
+  "intro": "Dodici appartamenti in pietra, una piscina nel parco e il vino delle nostre vigne.",
+  "cta": {
+   "label": "Scopri gli appartamenti",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "12 appartamenti",
+   "Piscina nel parco",
+   "Vino e olio di proprietà"
+  ]
+ },
+ "story": {
+  "ghost": "1390",
+  "number": "01",
+  "kicker": "La storia",
+  "title": "Sei secoli\ndi pietra,\n*tra vigne e ulivi.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "Le case in pietra del borgo sotto i pini",
+   "caption": "Il cuore del borgo"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "Il viale di cipressi che porta al borgo",
+   "caption": "Il viale di cipressi"
+  },
+  "subkicker": "La famiglia Taddei",
+  "text": [
+   "Santinovo era ambito fin dal Medioevo, per la posizione che domina la Val d'Elsa e per la Via Francigena, che passa vicino. Dal 1989 è della famiglia Taddei, che lo ha restaurato con cura. Oggi nelle case del borgo ci sono gli appartamenti; intorno, le vigne, gli ulivi e una piccola cantina."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire al borgo",
+  "title": "Dodici appartamenti, uno diverso dall'altro.",
+  "lead": "Travi in legno, pavimenti in cotto e una cucina in muratura attrezzata in ogni appartamento.",
+  "tabs": [
+   {
+    "label": "Per due",
+    "items": [
+     {
+      "image": "img/stay-stalla.webp",
+      "alt": "La camera della Stalla con la parete in pietra",
+      "meta": "Piano terra · 40 mq",
+      "name": "La Stalla",
+      "guests": "2 persone + 1",
+      "text": "La parete in pietra viva dietro il letto e un pergolato davanti alla porta.",
+      "details": [
+       "Cucina",
+       "Spazio esterno"
+      ]
+     },
+     {
+      "image": "img/stay-loggiatino1.webp",
+      "alt": "La camera di Loggiatino 1 con il letto verde",
+      "meta": "Piano rialzato · 36 mq",
+      "name": "Loggiatino 1",
+      "guests": "2 persone + 1",
+      "text": "Una scala in pietra, la loggia, il soggiorno con cucina.",
+      "details": [
+       "Cucina",
+       "Doccia"
+      ]
+     },
+     {
+      "image": "img/stay-loggiatino2.webp",
+      "alt": "La camera di Loggiatino 2 con le travi in legno",
+      "meta": "Piano rialzato · 37 mq",
+      "name": "Loggiatino 2",
+      "guests": "2 persone + 1",
+      "text": "Accanto a Loggiatino 1: comodi insieme, per chi viaggia con amici.",
+      "details": [
+       "Cucina",
+       "Doccia"
+      ]
+     },
+     {
+      "image": "img/stay-caminetto.webp",
+      "alt": "Il letto a baldacchino del Caminetto",
+      "meta": "Primo piano · 34 mq",
+      "name": "Il Caminetto",
+      "guests": "2 persone",
+      "text": "Il letto a baldacchino, il camino in cucina e una loggia privata con vista piscina.",
+      "details": [
+       "Camino",
+       "Loggia privata"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Per la famiglia",
+    "items": [
+     {
+      "image": "img/stay-torrino.webp",
+      "alt": "La camera del Torrino con il copriletto rosso",
+      "meta": "67 mq + loggia",
+      "name": "Torrino",
+      "guests": "4 persone",
+      "text": "Soggiorno con camino e loggia coperta sul lato della piscina.",
+      "details": [
+       "Camino",
+       "Loggia"
+      ]
+     },
+     {
+      "image": "img/stay-soppalco.webp",
+      "alt": "La camera del Soppalco con le travi a vista",
+      "meta": "Due piani · 75 mq",
+      "name": "Soppalco",
+      "guests": "4 persone + 1",
+      "text": "L'ingresso è davanti alla piscina, le camere al piano di sopra.",
+      "details": [
+       "Due camere",
+       "Vasca"
+      ]
+     },
+     {
+      "image": "img/stay-belvedere.webp",
+      "alt": "La terrazza coperta del Belvedere affacciata sul parco",
+      "meta": "Primo piano · 55 mq",
+      "name": "Belvedere",
+      "guests": "4 persone + 1",
+      "text": "Una terrazza coperta affacciata sui pini del parco.",
+      "details": [
+       "Terrazza coperta",
+       "Doccia"
+      ]
+     },
+     {
+      "image": "img/stay-archi.webp",
+      "alt": "La camera di Archi con le finestre ad arco",
+      "meta": "Primo piano · 65 mq",
+      "name": "Archi",
+      "guests": "4 persone + 1",
+      "text": "Soggiorno con camino e una loggia tra i mattoni.",
+      "details": [
+       "Camino",
+       "Doccia"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Con giardino",
+    "items": [
+     {
+      "image": "img/stay-olivi.webp",
+      "alt": "Il pergolato di Olivi con le tende bianche",
+      "meta": "Piano terra · 54 mq",
+      "name": "Olivi",
+      "guests": "4 persone + 1",
+      "text": "Un pergolato tutto vostro, davanti alla piscina.",
+      "details": [
+       "Pergolato",
+       "Davanti alla piscina"
+      ]
+     },
+     {
+      "image": "img/stay-pergola.webp",
+      "alt": "La camera di Pergola con il letto a quadri",
+      "meta": "Piano terra · 46 mq",
+      "name": "Pergola",
+      "guests": "4 persone",
+      "text": "Si esce dalla camera e si è già sul prato.",
+      "details": [
+       "Spazio esterno",
+       "Davanti alla piscina"
+      ]
+     },
+     {
+      "image": "img/stay-granaio.webp",
+      "alt": "La camera del Granaio con il copriletto rosso",
+      "meta": "Piano terra · 75 mq",
+      "name": "Granaio",
+      "guests": "6 persone + 1",
+      "text": "Tre camere, due bagni e un portico verso la piscina.",
+      "details": [
+       "Tre camere",
+       "Due bagni"
+      ]
+     },
+     {
+      "image": "img/stay-fienile.webp",
+      "alt": "Il soggiorno della Casa Fienile con le finestre in cotto",
+      "meta": "Piano terra · 93 mq",
+      "name": "Casa Fienile",
+      "guests": "6 persone + 1",
+      "text": "La più grande, con un ampio soggiorno e tanto spazio fuori.",
+      "details": [
+       "Tre camere",
+       "Due bagni"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina del borgo tra gli alberi",
+   "kicker": "La piscina",
+   "title": "L'acqua, il prato, l'ombra dei gelsi.",
+   "text": "Undici metri per otto, aperta da fine maggio al 30 settembre. Intorno, il solarium e un parco di pini, querce e cipressi."
+  },
+  {
+   "id": "eventi",
+   "side": "right",
+   "image": "img/feature-eventi.webp",
+   "alt": "La tavola di un matrimonio nella corte del borgo",
+   "kicker": "Feste e matrimoni",
+   "title": "Una sola tavola, sotto le luci della corte.",
+   "text": "Matrimoni intimi, comunioni, compleanni e riunioni di famiglia. All'aperto o nel salone in pietra, con posto per dormire per circa 40 persone."
+  }
+ ],
+ "services": {
+  "script": "Ospitalità",
+  "kicker": "Le giornate al borgo",
+  "title": "Una settimana\ncosì passa\nin fretta.",
+  "text": "A completo contatto con la natura, a 5 km da Colle di Val d'Elsa.",
+  "slides": [
+   {
+    "image": "img/slide-salone.webp",
+    "alt": "Il salone in pietra con il caminetto e i tavoli apparecchiati",
+    "kicker": "A piano terra",
+    "title": "Il salone in pietra",
+    "text": "Un grande caminetto e antiche travi, vicino alla piscina e al parco.",
+    "details": [
+     "Feste ed eventi"
+    ]
+   },
+   {
+    "image": "img/slide-solarium.webp",
+    "alt": "Le sdraio del solarium sotto gli alberi",
+    "kicker": "Nel parco",
+    "title": "Sdraio e solarium",
+    "text": "Dieci metri per dieci di solarium, e prati ombreggiati tutto intorno.",
+    "details": [
+     "Per gli ospiti"
+    ]
+   },
+   {
+    "image": "img/slide-olio.webp",
+    "alt": "L'olio nuovo che esce dal frantoio",
+    "kicker": "In autunno",
+    "title": "L'olio nuovo",
+    "text": "Una piccola produzione, dagli ulivi che circondano le case.",
+    "details": [
+     "Olio di proprietà"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Appartamenti",
+     "value": "12",
+     "text": "Da 34 a 93 mq, con cucina attrezzata."
+    },
+    {
+     "label": "Piscina",
+     "value": "11 × 8 metri",
+     "text": "Da fine maggio al 30 settembre."
+    },
+    {
+     "label": "Gruppi",
+     "value": "Circa 40 posti letto",
+     "text": "Anche tutto il borgo."
+    },
+    {
+     "label": "Colazione e pasti",
+     "value": "Per i gruppi",
+     "text": "Su richiesta, da 20 adulti."
+    },
+    {
+     "label": "Eventi",
+     "value": "In corte o in salone",
+     "text": "Anche per la sola giornata."
+    },
+    {
+     "label": "In paese",
+     "value": "5 km",
+     "text": "Negozi e supermercato a Colle."
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "cantina",
+  "number": "4",
+  "unit": "ettari di vigna",
+  "kicker": "La cantina",
+  "title": "Vendemmia a mano, come una volta.",
+  "text": "Sangiovese, Merlot, Cabernet Franc, Cabernet Sauvignon e Chardonnay. In cantina usiamo tecniche moderne e una nostra centralina meteo; in vigna, dalla potatura alla raccolta, il lavoro resta fatto a mano.",
+  "main": "img/trail-main.webp",
+  "main_alt": "I filari del borgo con le colline sullo sfondo",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "Un grappolo di uva rossa in vigna"
+ },
+ "reviews": {
+  "kicker": "Dicono di noi",
+  "title": "C'è chi torna ogni anno.",
+  "items": [
+   {
+    "source": "Dal sito del borgo",
+    "text": "La prima volta che siamo stati a Borgo Santinovo ci è piaciuto molto, così tanto che da allora torniamo ogni anno.",
+    "author": "Chantal e Geert",
+    "date": "Aprile 2013"
+   },
+   {
+    "source": "Dal sito del borgo",
+    "text": "Borgo Santinovo is the epitome of Tuscany. Beautiful scenery, incredible staff, delicious wine.",
+    "author": "Rich e Rome L.",
+    "date": "Dicembre 2016"
+   },
+   {
+    "source": "Dal sito del borgo",
+    "text": "What a great place! The Villa was very nice and clean and the food was phenomenal.",
+    "author": "Rosario C.",
+    "date": "Ottobre 2016"
+   }
+  ]
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Un altopiano sopra la Val d'Elsa.",
+  "text": "In pochi minuti d'auto si è nei borghi più belli della provincia.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   8,
+   18,
+   42
+  ],
+  "stops": [
+   {
+    "name": "Colle di Val d'Elsa",
+    "short": "Colle",
+    "distance": "5 km",
+    "type": "Città del cristallo",
+    "text": "Il borgo medievale, i negozi, i servizi.",
+    "lat": 43.4237,
+    "lng": 11.1244
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "10 km",
+    "type": "Borgo fortificato",
+    "text": "Le mura dell'XI secolo e la festa di luglio.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "16 km",
+    "type": "Patrimonio Unesco",
+    "text": "Le torri e il Duomo romanico.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "25 km",
+    "type": "Città d'arte",
+    "text": "La piazza a conchiglia e il Palio.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "30 km",
+    "type": "Città etrusca",
+    "text": "Rovine romane, palazzi medievali e alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "50 km",
+    "type": "Città d'arte",
+    "text": "Anche in autobus, da Colle di Val d'Elsa.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Il borgo e la piscina visti dall'alto",
+  "title": "Vi aspettiamo al borgo.",
+  "text": "Scriveteci o chiamateci per gli appartamenti, una festa o i nostri vini.",
+  "dock_title": "Vi rispondiamo di persona."
+ }
+}

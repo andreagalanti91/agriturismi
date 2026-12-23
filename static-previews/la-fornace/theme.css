@@ -1,0 +1,32 @@
+@font-face { font-family: "Lora"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/lora-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/lora-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/lora-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Lora"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/lora-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/dm-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/dm-sans-latin-500-normal.woff2") format("woff2"); }
+:root {
+  --ink: #3d261e;
+  --brown: #674338;
+  --brown-hover: #5a3327;
+  --deep: #46281e;
+  --story: #3b221a;
+  --night: #281712;
+  --panel-deep: #341e17;
+  --cream: #f5eee2;
+  --paper: #fcf9f3;
+  --sand: #f0e8dc;
+  --wheat: #e7ddd1;
+  --ochre: #d9985a;
+  --ochre-soft: #e5b98f;
+  --on-ochre: #321c15;
+  --muted: #78665d;
+  --muted-soft: #908076;
+  --line: rgba(61, 38, 30, 0.16);
+  --line-light: rgba(245, 238, 226, 0.18);
+  --rule: #b57c4c;
+  --font-display: "Lora", Georgia, serif;
+  --font-body: "DM Sans", Arial, sans-serif;
+}
+
+/* nomi lunghi (Monteriggioni) dentro il pannello dei dintorni */
+.nb-around__name { font-size: clamp(30px, 3.1vw, 46px); }

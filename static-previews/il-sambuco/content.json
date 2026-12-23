@@ -1,0 +1,392 @@
+{
+ "seo_title": "Il Sambuco | Agriturismo, agrisosta e ristorante alle porte di Siena",
+ "seo_description": "Camere con colazione, piazzole per camper e tende tra gli ulivi, piscina panoramica e ristorante toscano, a 4 km dal centro storico di Siena.",
+ "brand": {
+  "prefix": "Agriturismo",
+  "name": "Il Sambuco",
+  "short": "Il Sambuco",
+  "vat": "00917720526",
+  "legal_name": "Agriturismo e Agrisosta Il Sambuco"
+ },
+ "contact": {
+  "phone": "+3905771653011",
+  "phone_display": "+39 0577 165 3011",
+  "phone2": "+393396896611",
+  "phone2_display": "+39 339 689 6611",
+  "email": "agriturismoilsambuco@gmail.com",
+  "address": [
+   "Via Maestri del Lavoro 12, Uopini",
+   "53035 Monteriggioni (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.352428,
+  "lng": 11.293926,
+  "social": [
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/Agriturismo-Il-Sambuco-149362491909888/"
+   },
+   {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/ristoranteilsambuco/"
+   }
+  ]
+ },
+ "nav": [
+  {
+   "label": "Le camere",
+   "href": "#alloggi"
+  },
+  {
+   "label": "Agrisosta",
+   "href": "#agrisosta"
+  },
+  {
+   "label": "La piscina",
+   "href": "#piscina"
+  },
+  {
+   "label": "Il ristorante",
+   "href": "#ristorante"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Agriturismo, agrisosta, ristorante",
+   "Uopini · Siena"
+  ],
+  "title": "Siena è a quattro\nchilometri. Qui,\ngli ulivi.",
+  "intro": "Camere, piazzole per camper e tende, una piscina panoramica e la cucina toscana, in aperta campagna.",
+  "cta": {
+   "label": "Scopri dove dormire",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Colazione inclusa in camera",
+   "Agrisosta tra gli ulivi",
+   "Animali benvenuti"
+  ]
+ },
+ "story": {
+  "ghost": "SAMBUCO",
+  "number": "01",
+  "kicker": "Il posto",
+  "title": "Una casa colonica,\n*un uliveto*\ne il tramonto.",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "Il prato del Sambuco con la casa colonica sullo sfondo",
+   "caption": "Il prato e la casa"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "Gli ulivi dell'azienda agricola",
+   "caption": "L'uliveto"
+  },
+  "subkicker": "L'azienda agricola",
+  "text": [
+   "Il Sambuco è una tipica casa colonica ristrutturata, tra Siena e Monteriggioni. Noi abitiamo qui e produciamo olio extravergine di oliva biologico. C'è chi dorme in camera, chi arriva in camper e chi pianta la tenda nell'oliveta: la piscina, il prato e il ristorante sono di tutti."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire al Sambuco",
+  "title": "In camera, in roulotte o sotto gli ulivi.",
+  "lead": "Quattro camere al piano terra, ognuna con il suo ingresso, il parcheggio e uno spazio all'aperto.",
+  "tabs": [
+   {
+    "label": "Le camere",
+    "items": [
+     {
+      "image": "img/stay-leccino.webp",
+      "alt": "La camera Leccino con il copriletto arancione",
+      "meta": "Camera matrimoniale",
+      "name": "Leccino",
+      "guests": "2 persone",
+      "text": "Letto in ferro battuto e uno spazio esterno con vista.",
+      "details": [
+       "Aria condizionata",
+       "Colazione inclusa"
+      ]
+     },
+     {
+      "image": "img/stay-frantoio.webp",
+      "alt": "La camera Frantoio con i mobili in legno",
+      "meta": "Camera matrimoniale",
+      "name": "Frantoio",
+      "guests": "2 o 3 persone",
+      "text": "La camera a cui si può aggiungere un terzo letto.",
+      "details": [
+       "Aria condizionata",
+       "Colazione inclusa"
+      ]
+     },
+     {
+      "image": "img/stay-moraiolo.webp",
+      "alt": "La camera Moraiolo con il copriletto a fiori",
+      "meta": "Camera matrimoniale",
+      "name": "Moraiolo",
+      "guests": "2 persone",
+      "text": "Toni caldi, frigorifero e un tavolino con due sedie.",
+      "details": [
+       "Aria condizionata",
+       "Colazione inclusa"
+      ]
+     },
+     {
+      "image": "img/stay-sisto.webp",
+      "alt": "La camera Sisto, bianca e luminosa",
+      "meta": "Camera matrimoniale",
+      "name": "Sisto",
+      "guests": "2 persone",
+      "text": "Luminosa, con un piccolo terrazzo privato e il tavolo fuori.",
+      "details": [
+       "Terrazzo",
+       "Colazione inclusa"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Le roulotte",
+    "items": [
+     {
+      "image": "img/stay-roulotte.webp",
+      "alt": "L'interno della roulotte con il tavolo della colazione",
+      "meta": "Interni spaziosi",
+      "name": "La roulotte",
+      "guests": "Fino a 4 persone",
+      "text": "Un letto matrimoniale e uno a castello, bagno e doccia. Le lenzuola le mettiamo noi.",
+      "details": [
+       "Aria condizionata",
+       "Colazione inclusa"
+      ]
+     },
+     {
+      "image": "img/stay-roulotte2.webp",
+      "alt": "Il letto matrimoniale della roulotte",
+      "meta": "In roulotte",
+      "name": "La zona notte",
+      "guests": "Fino a 4 persone",
+      "text": "Con riscaldamento, aria condizionata e pulizie giornaliere.",
+      "details": [
+       "Biancheria inclusa",
+       "Parcheggio"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina del Sambuco tra il verde",
+   "kicker": "La piscina",
+   "title": "Quattordici metri d'acqua, e la campagna davanti.",
+   "text": "Dal primo giugno al 30 settembre, dalle 9:30 alle 19. Lettini e ombrelloni ci sono già, e accanto trovate il barbecue."
+  },
+  {
+   "id": "ristorante",
+   "side": "right",
+   "image": "img/feature-ristorante.webp",
+   "alt": "Il ristorante all'aperto sotto gli alberi al tramonto",
+   "kicker": "Il ristorante",
+   "title": "Ribollita, pici e verdure del nostro orto.",
+   "text": "Bistecca alla fiorentina, salumi e pecorini del territorio, conditi con il nostro olio. Aperto tutti i giorni, anche a chi non dorme qui."
+  }
+ ],
+ "services": {
+  "script": "Ospitalità",
+  "kicker": "Le giornate al Sambuco",
+  "title": "Si parcheggia l'auto,\ne poi si sta fuori.",
+  "text": "Per Siena c'è la fermata dell'autobus a 300 metri, e la navetta su richiesta.",
+  "slides": [
+   {
+    "image": "img/slide-tavola.webp",
+    "alt": "Salumi e crostini sulla tavola apparecchiata",
+    "kicker": "A tavola",
+    "title": "Degustazioni",
+    "text": "I vini abbinati a salumi e formaggi della zona, su prenotazione.",
+    "details": [
+     "Su prenotazione"
+    ]
+   },
+   {
+    "image": "img/slide-prato.webp",
+    "alt": "Un libro aperto davanti al prato e agli ulivi",
+    "kicker": "Nel verde",
+    "title": "Prato, giochi e passeggiate",
+    "text": "Spazio per i bambini, per una partita a pallone e per la passeggiata tra gli ulivi.",
+    "details": [
+     "Per famiglie"
+    ]
+   },
+   {
+    "image": "img/slide-bici.webp",
+    "alt": "Due ciclisti su una strada tra le colline",
+    "kicker": "Fuori dalla corte",
+    "title": "A piedi e in bicicletta",
+    "text": "La Via Francigena è a 800 metri. In bici si arriva nel Chianti.",
+    "details": [
+     "Via Francigena"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Camere",
+     "value": "Da 75 a 140 € al giorno",
+     "text": "A camera, secondo la stagione. Con colazione e pulizia giornaliera."
+    },
+    {
+     "label": "Piazzole",
+     "value": "Da 28 a 38 € al giorno",
+     "text": "Tutto compreso, secondo la stagione e il numero di persone."
+    },
+    {
+     "label": "Arrivo e partenza",
+     "value": "Dalle 15 alle 19, entro le 10",
+     "text": "Per altri orari basta avvisare."
+    },
+    {
+     "label": "Animali",
+     "value": "Benvenuti",
+     "text": "Anche noi abbiamo un amico a quattro zampe."
+    },
+    {
+     "label": "Navetta",
+     "value": "Per Siena",
+     "text": "Su richiesta."
+    },
+    {
+     "label": "Lingue",
+     "value": "Italiano, inglese, francese",
+     "text": ""
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "agrisosta",
+  "number": "24",
+  "unit": "ore",
+  "kicker": "Agrisosta",
+  "title": "Camper e tende, tra gli ulivi.",
+  "text": "Piazzole su ghiaia o immerse nell'oliveta, per camper, minivan e tende. Nella tariffa ci sono elettricità, acqua, scarico, bagni e docce calde. Il ristorante e la piscina sono a due passi.",
+  "main": "img/trail-main.webp",
+  "main_alt": "Una tenda tra gli ulivi e le rose",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "Un camper parcheggiato nell'oliveta"
+ },
+ "reviews": {
+  "kicker": "Dicono di noi",
+  "title": "Chi è già passato di qui.",
+  "items": [
+   {
+    "source": "Dal sito del Sambuco",
+    "text": "Camera ampia e spaziosa come anche il bagno. Anche la piscina era tra le piante di ulivo. Personale sempre gentile.",
+    "author": "Giuseppe",
+    "date": "In camera"
+   },
+   {
+    "source": "Dal sito del Sambuco",
+    "text": "Ci ritorneremo sicuramente per trascorrere qualche giorno di relax.",
+    "author": "Nicola D.G.",
+    "date": "In camper"
+   },
+   {
+    "source": "Dal sito del Sambuco",
+    "text": "Beautiful view, good olive oil, wine and vino santo. The bus stop to Siena is close.",
+    "author": "Monique M."
+   }
+  ]
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Siena, e poi tutto il resto.",
+  "text": "Tra le crete, il Chianti e la Via Francigena.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   8,
+   25,
+   52
+  ],
+  "stops": [
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "4 km",
+    "type": "Città d'arte",
+    "text": "Il centro storico, anche in autobus o con la navetta.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "13 km",
+    "type": "Borgo fortificato",
+    "text": "Da qui parte il tratto di Francigena che ci sfiora.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "Crete senesi",
+    "short": "Crete senesi",
+    "distance": "22 km",
+    "type": "Paesaggio",
+    "text": "Colline d'argilla, cipressi e strade bianche.",
+    "lat": 43.2347,
+    "lng": 11.561
+   },
+   {
+    "name": "Montalcino",
+    "short": "Montalcino",
+    "distance": "37 km",
+    "type": "Città del vino",
+    "text": "La fortezza e il Brunello.",
+    "lat": 43.0577,
+    "lng": 11.4896
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "40 km",
+    "type": "Città delle torri",
+    "text": "Le torri medievali sopra le colline.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "64 km",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Il tramonto sulle colline davanti al Sambuco",
+  "title": "Vi aspettiamo al Sambuco.",
+  "text": "Scriveteci o chiamateci per una camera, una piazzola o un tavolo.",
+  "dock_title": "Vi rispondiamo di persona."
+ }
+}

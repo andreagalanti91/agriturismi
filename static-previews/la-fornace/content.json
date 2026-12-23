@@ -1,0 +1,346 @@
+{
+ "seo_title": "La Fornace | Agriturismo e allevamento di cinta senese a Colle di Val d'Elsa",
+ "seo_description": "Quattro camere e un appartamento in un'azienda agricola a 2 km dall'uscita Colle Sud. Salumi di cinta senese e cinghiale, marmellate fatte in casa.",
+ "brand": {
+  "prefix": "Azienda Agricola",
+  "name": "La Fornace",
+  "short": "La Fornace",
+  "vat": "00942370529",
+  "legal_name": "Azienda Agricola La Fornace",
+  "logo": "logo.png",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+390577922677",
+  "phone_display": "+39 0577 922677",
+  "phone2": "+393348823049",
+  "phone2_display": "+39 334 8823049",
+  "email": "info@fornace.com",
+  "address": [
+   "Località La Fornace",
+   "53034 Colle di Val d'Elsa (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.405,
+  "lng": 11.15,
+  "social": [
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/pages/Agriturismo-La-Fornace/530423557049447"
+   }
+  ]
+ },
+ "nav": [
+  {
+   "label": "Le camere",
+   "href": "#alloggi"
+  },
+  {
+   "label": "L'allevamento",
+   "href": "#allevamento"
+  },
+  {
+   "label": "I prodotti",
+   "href": "#prodotti"
+  },
+  {
+   "label": "Ospitalità",
+   "href": "#servizi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Agriturismo e azienda agricola",
+   "Colle di Val d'Elsa · Siena"
+  ],
+  "title": "Dove la campagna\nè ancora un mestiere.",
+  "intro": "Quattro camere, un appartamento e un allevamento di cinta senese e cinghiale, sulle colline di Colle di Val d'Elsa.",
+  "cta": {
+   "label": "Scopri le camere",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Quattro camere doppie",
+   "Un appartamento",
+   "Salumi e marmellate di casa"
+  ]
+ },
+ "story": {
+  "ghost": "FORNACE",
+  "number": "01",
+  "kicker": "Chi siamo",
+  "title": "Gabriella, Mino\ne Stefano,\n*in campagna\nda sempre.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "Il vecchio fienile in pietra con le gelosie in mattoni",
+   "caption": "Il vecchio fienile"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "La corte in cotto con i vasi di fiori",
+   "caption": "La corte"
+  },
+  "subkicker": "La nostra azienda",
+  "text": [
+   "La Fornace è immersa nelle campagne intorno a Colle di Val d'Elsa. Da moltissimi anni Gabriella, Mino e Stefano accolgono qui i loro ospiti, e da oltre un secolo l'azienda alleva animali con la cura e la passione di una volta. Dal vecchio fienile sono nate le camere, da un capanno per le olive l'appartamento."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire alla Fornace",
+  "title": "Nel vecchio fienile, tra pietra e cotto.",
+  "lead": "Quattro camere doppie e un appartamento, tutti con bagno privato, doccia e TV.",
+  "tabs": [
+   {
+    "label": "Le camere",
+    "items": [
+     {
+      "image": "img/stay-fienile.webp",
+      "alt": "La camera Il Fienile con il letto in ferro battuto",
+      "meta": "Camera doppia",
+      "name": "Il Fienile",
+      "guests": "2 persone",
+      "text": "Molto ampia, di fronte alla casa colonica.",
+      "details": [
+       "Letto aggiuntivo",
+       "Bagno privato"
+      ]
+     },
+     {
+      "image": "img/stay-granaio.webp",
+      "alt": "La camera Il Granaio con il copriletto giallo e arancio",
+      "meta": "Camera su due piani",
+      "name": "Il Granaio",
+      "guests": "2 persone",
+      "text": "Molto intima, quasi un piccolo appartamento, con due ingressi e una scala a chiocciola.",
+      "details": [
+       "Due piani",
+       "Bagno privato"
+      ]
+     },
+     {
+      "image": "img/stay-edera.webp",
+      "alt": "La camera Edera con il letto in ferro e i comodini in legno",
+      "meta": "Camera doppia",
+      "name": "Edera",
+      "guests": "2 persone",
+      "text": "Ingresso dal giardino e un'ampia finestra con i \"salti di gatto\" del vecchio fienile.",
+      "details": [
+       "Ingresso dal giardino",
+       "Bagno privato"
+      ]
+     },
+     {
+      "image": "img/stay-ginestra.webp",
+      "alt": "La camera Ginestra con le travi e l'armadio in legno",
+      "meta": "Camera doppia",
+      "name": "Ginestra",
+      "guests": "2 persone",
+      "text": "Speculare a Edera, con le travi a vista e l'ingresso dal giardino.",
+      "details": [
+       "Ingresso dal giardino",
+       "Bagno privato"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "L'appartamento",
+    "items": [
+     {
+      "image": "img/stay-frantoio.webp",
+      "alt": "La cucina del Frantoio dietro l'arco in mattoni",
+      "meta": "Appartamento",
+      "name": "Il Frantoio",
+      "guests": "Fino a 4 persone",
+      "text": "Nel vecchio capanno dove riposavano le olive prima della spremitura. Due camere, ciascuna con il suo bagno.",
+      "details": [
+       "Cucina",
+       "Due bagni"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "prodotti",
+   "side": "left",
+   "image": "img/feature-prodotti.webp",
+   "alt": "La loggia con il tavolo in legno e il cortile in cotto",
+   "kicker": "I prodotti",
+   "title": "La cinta senese, dal nostro allevamento.",
+   "text": "Salumi di cinta senese e di cinghiale, da assaggiare e da comprare direttamente in azienda. A colazione, le marmellate fatte in casa."
+  }
+ ],
+ "services": {
+  "script": "Ospitalità",
+  "kicker": "Le giornate alla Fornace",
+  "title": "Tutto parte\ndalla corte.",
+  "text": "Poche camere, un cortile fiorito e sentieri che cominciano a un chilometro da qui.",
+  "slides": [
+   {
+    "image": "img/slide-colazione.webp",
+    "alt": "Gerani rossi davanti ai tetti in cotto",
+    "kicker": "Al mattino",
+    "title": "La colazione",
+    "text": "In una piccola sala, che resta a disposizione degli ospiti per tutta la giornata.",
+    "details": [
+     "Marmellate di casa"
+    ]
+   },
+   {
+    "image": "img/slide-cortile.webp",
+    "alt": "Il cortile lastricato con la palma e la panchina",
+    "kicker": "In cortile",
+    "title": "All'ombra",
+    "text": "Panchine, piante e muri in pietra, per fermarsi quando si rientra.",
+    "details": [
+     "Corte in cotto"
+    ]
+   },
+   {
+    "image": "img/slide-sentieri.webp",
+    "alt": "Le colline viste dalla Fornace",
+    "kicker": "A piedi e in bici",
+    "title": "Sentierelsa e Via Francigena",
+    "text": "Il parco lungo il fiume Elsa è a un chilometro. La Francigena porta a Monteriggioni o a San Gimignano.",
+    "details": [
+     "Cartine CAI"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Colazione",
+     "value": "In sala",
+     "text": "Con le nostre marmellate."
+    },
+    {
+     "label": "Camere",
+     "value": "4 doppie",
+     "text": "Con bagno privato, doccia e TV."
+    },
+    {
+     "label": "Appartamento",
+     "value": "Fino a 4 persone",
+     "text": "Due camere, due bagni e cucina."
+    },
+    {
+     "label": "Degustazioni",
+     "value": "In azienda",
+     "text": "Cinta senese e cinghiale."
+    },
+    {
+     "label": "Come arrivare",
+     "value": "2 km dall'uscita Colle Sud",
+     "text": "Sul raccordo tra Siena e Firenze."
+    },
+    {
+     "label": "Sentieri",
+     "value": "Cartine CAI",
+     "text": "A disposizione degli ospiti."
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "allevamento",
+  "number": "100",
+  "unit": "anni",
+  "kicker": "L'allevamento",
+  "title": "Cinta senese e cinghiale.",
+  "text": "Alleviamo questi animali da oltre un secolo. La cinta si riconosce dalla fascia chiara sul mantello scuro: pascola all'aperto, tra il prato e il bosco.",
+  "main": "img/trail-main.webp",
+  "main_alt": "I maiali di cinta senese al pascolo nel prato",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "Una scrofa con i piccoli dal manto striato"
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Al centro della Toscana.",
+  "text": "Tra Siena e Firenze, a pochi minuti dalla superstrada.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   8,
+   20,
+   42
+  ],
+  "stops": [
+   {
+    "name": "Colle di Val d'Elsa",
+    "short": "Colle",
+    "distance": "3 km circa",
+    "type": "Città del cristallo",
+    "text": "La parte alta si raggiunge con un ascensore scavato nella collina.",
+    "lat": 43.4237,
+    "lng": 11.1244
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "7 km circa",
+    "type": "Borgo fortificato",
+    "text": "Le mura del castello e la festa medievale.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "12 km",
+    "type": "Patrimonio Unesco",
+    "text": "L'architettura medievale e le sue torri.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "15 km",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e il Palio.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "32 km",
+    "type": "Città etrusca",
+    "text": "Mura antiche e alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "42 km",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "La facciata in pietra con i vasi di gerani",
+  "title": "Vi aspettiamo alla Fornace.",
+  "text": "Scriveteci o chiamateci per le camere, l'appartamento e i nostri prodotti.",
+  "dock_title": "Vi rispondiamo di persona."
+ }
+}
