@@ -1,0 +1,299 @@
+{
+ "seo_title": "Agriturismo Sammonti | Due appartamenti con piscina a Monteriggioni",
+ "seo_description": "Un antico borgo nel bosco vicino a Monteriggioni: due appartamenti con camino e vetrata, piscina e una terrazza che guarda San Gimignano.",
+ "brand": {
+  "prefix": "Agriturismo",
+  "name": "Sammonti",
+  "short": "Sammonti",
+  "legal_name": "Agriturismo Sammonti"
+ },
+ "contact": {
+  "phone": "+390577301123",
+  "phone_display": "+39 0577 301123",
+  "phone2": "+393405927524",
+  "phone2_display": "+39 340 592 7524",
+  "email": "info@agriturismosammonti.it",
+  "address": [
+   "Strada di Sammonti 9",
+   "53035 Monteriggioni (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.3667,
+  "lng": 11.15,
+  "social": []
+ },
+ "nav": [
+  {
+   "label": "Appartamenti",
+   "href": "#alloggi"
+  },
+  {
+   "label": "La piscina",
+   "href": "#piscina"
+  },
+  {
+   "label": "Servizi",
+   "href": "#servizi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Agriturismo",
+   "Monteriggioni · Siena"
+  ],
+  "title": "Una terrazza sul bosco,\nle torri in lontananza.",
+  "intro": "Due appartamenti in un borgo del 1300, con giardino e piscina tra gli ulivi.",
+  "cta": {
+   "label": "Scopri gli appartamenti",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Solo due appartamenti",
+   "Piscina 9 × 5 m",
+   "Sentieri nel bosco"
+  ]
+ },
+ "story": {
+  "ghost": "SAMMONTI",
+  "number": "01",
+  "kicker": "Il borgo",
+  "title": "Nel 1300\nera un fortilizio.\n*Oggi è silenzio.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "La casa in pietra vista dalla piscina",
+   "caption": "La casa e la piscina"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "La facciata in pietra con la scala esterna",
+   "caption": "Il borgo"
+  },
+  "subkicker": "Il posto",
+  "text": [
+   "Sammonti esisteva già nel 1300, come fortilizio della contea di Scorgiano. Intorno c'è un bosco con sentieri mappati per camminare. Davanti, una terrazza da cui si vedono le colline senesi, le torri di San Gimignano e, sullo sfondo, le Alpi Apuane. Da lì si scende in giardino e in piscina."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire a Sammonti",
+  "title": "Il Sole e la Luna.",
+  "lead": "Due appartamenti restaurati nello stile dei poderi senesi. Entrambi hanno camera doppia, bagno con doccia, TV satellitare e riscaldamento autonomo.",
+  "tabs": [
+   {
+    "label": "Appartamenti",
+    "items": [
+     {
+      "image": "img/stay-sole.webp",
+      "alt": "Il soggiorno con il camino, i fiori e la luce della vetrata",
+      "meta": "L'antica rimessa",
+      "name": "Sole",
+      "guests": "2 persone",
+      "text": "Soggiorno con zona pranzo e una grande vetrata che si apre sulla terrazza.",
+      "details": [
+       "Cucinotto",
+       "Da 500 € a settimana"
+      ]
+     },
+     {
+      "image": "img/stay-luna.webp",
+      "alt": "Il grande camino acceso e l'arco in pietra",
+      "meta": "L'antica stalla",
+      "name": "Luna",
+      "guests": "2 persone",
+      "text": "Un arco divide il salone, con un grande camino. Si esce direttamente in giardino.",
+      "details": [
+       "Zona cucina",
+       "Da 500 € a settimana"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina di Sammonti tra gli ulivi",
+   "kicker": "La piscina",
+   "title": "Per quattro persone, non per quaranta.",
+   "text": "La piscina misura 9 metri per 5 ed è immersa tra gli ulivi. Con due soli appartamenti, spesso è tutta per voi."
+  }
+ ],
+ "services": {
+  "script": "Servizi",
+  "kicker": "Le giornate a Sammonti",
+  "title": "Il camino,\nil bosco, la terrazza.",
+  "text": "Un posto per rallentare, in ogni stagione.",
+  "slides": [
+   {
+    "image": "img/slide-terrazza.webp",
+    "alt": "La terrazza con il tavolo e la vista sulla piscina e le colline",
+    "kicker": "All'aperto",
+    "title": "La terrazza",
+    "text": "Per la colazione, un libro, o la luce della sera sulle colline.",
+    "details": [
+     "Vista su San Gimignano"
+    ]
+   },
+   {
+    "image": "img/slide-camino.webp",
+    "alt": "Il camino in pietra acceso",
+    "kicker": "D'inverno",
+    "title": "Il fuoco acceso",
+    "text": "Siamo aperti tutto l'anno, e il camino di Luna è fatto per le sere fredde.",
+    "details": [
+     "Appartamento Luna"
+    ]
+   },
+   {
+    "image": "img/slide-notte.webp",
+    "alt": "La piscina illuminata di notte",
+    "kicker": "La sera",
+    "title": "La notte, qui",
+    "text": "Le luci della piscina, il bosco e poco altro.",
+    "details": [
+     "Giardino e piscina"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Alta stagione",
+     "value": "750 € a settimana",
+     "text": "Giugno, luglio e agosto."
+    },
+    {
+     "label": "Media stagione",
+     "value": "550 € a settimana",
+     "text": "Maggio e settembre."
+    },
+    {
+     "label": "Bassa stagione",
+     "value": "500 € a settimana",
+     "text": "Da ottobre ad aprile."
+    },
+    {
+     "label": "Pulizie",
+     "value": "30 €",
+     "text": ""
+    },
+    {
+     "label": "Riscaldamento",
+     "value": "A consumo",
+     "text": "4 € al metro cubo."
+    },
+    {
+     "label": "Come arrivare",
+     "value": "Uscita Monteriggioni",
+     "text": "Dalla Siena-Firenze, seguite Abbadia Isola, Strove e poi Scorgiano."
+    }
+   ]
+  }
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Tra i borghi e la Val d'Orcia.",
+  "text": "A poca distanza dalle città d'arte più belle della Toscana. Distanze indicative, in auto.",
+  "panel_title": "Cinque tappe da non perdere",
+  "rings": [
+   10,
+   30,
+   60
+  ],
+  "stops": [
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "10 km circa",
+    "type": "Borgo fortificato",
+    "text": "Mura del Duecento quasi intatte, contro gli attacchi di Firenze.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "20 km circa",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e le contrade.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "25 km circa",
+    "type": "Città delle torri",
+    "text": "Delle 76 torri originarie ne restano 13.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "30 km circa",
+    "type": "Città etrusca",
+    "text": "Mura antiche e alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Montalcino",
+    "short": "Montalcino",
+    "distance": "60 km circa",
+    "type": "Val d'Orcia",
+    "text": "La fortezza e l'enoteca del Brunello.",
+    "lat": 43.0577,
+    "lng": 11.4896
+   }
+  ]
+ },
+ "cards": {
+  "kicker": "Oltre il soggiorno",
+  "title": "Tre gite che consigliamo.",
+  "items": [
+   {
+    "image": "img/card-1.webp",
+    "alt": "L'abbazia di Sant'Antimo tra gli ulivi",
+    "meta": "Val d'Orcia",
+    "title": "Sant'Antimo",
+    "text": "Un'abbazia benedettina del XII secolo, a 10 km da Montalcino."
+   },
+   {
+    "image": "img/card-2.webp",
+    "alt": "La vasca termale nella piazza di Bagno Vignoni",
+    "meta": "Terme",
+    "title": "Bagno Vignoni",
+    "text": "Al posto della piazza, una grande vasca di acqua termale."
+   },
+   {
+    "image": "img/card-3.webp",
+    "alt": "Una strada di cipressi nelle Crete Senesi",
+    "meta": "Paesaggio",
+    "title": "Le Crete Senesi",
+    "text": "Colline d'argilla che hanno ispirato poeti e pittori."
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "La piscina e il giardino visti dal prato",
+  "title": "Vi aspettiamo a Sammonti.",
+  "text": "Scriveteci o chiamateci per date e disponibilità.",
+  "dock_title": "Vi rispondiamo di persona."
+ }
+}

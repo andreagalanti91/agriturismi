@@ -1,0 +1,384 @@
+{
+ "seo_title": "Podere Tabiano | Agriturismo biologico a 6 km da Siena",
+ "seo_description": "Agriturismo e azienda agricola biologica a Monteriggioni, a 6 km dal centro di Siena: sette appartamenti, piscina, animali, vino e olio.",
+ "brand": {
+  "prefix": "Agriturismo",
+  "name": "Podere Tabiano",
+  "short": "Tabiano",
+  "cin": "IT052016B5SBW3F3WL",
+  "vat": "01257580520",
+  "legal_name": "Soc. Agr. Tabiano di Calafiore S. e figli s.s.",
+  "logo": "logo.png",
+  "logo_mode": "wordmark",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+393495278267",
+  "phone_display": "+39 349 527 8267",
+  "phone2": "+390577588515",
+  "phone2_display": "+39 0577 588515",
+  "email": "agriturismo.tabiano@gmail.com",
+  "address": [
+   "Via Carpella 9, loc. Uopini",
+   "53035 Monteriggioni (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.3607,
+  "lng": 11.2997,
+  "social": [
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/agriturismotabiano"
+   }
+  ]
+ },
+ "nav": [
+  {
+   "label": "Appartamenti",
+   "href": "#alloggi"
+  },
+  {
+   "label": "La piscina",
+   "href": "#piscina"
+  },
+  {
+   "label": "L'azienda agricola",
+   "href": "#azienda"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Agriturismo biologico",
+   "Monteriggioni · Siena"
+  ],
+  "title": "Una fattoria vera,\na sei km da Siena.",
+  "intro": "Due case coloniche e un ex fienile tra ulivi, vigne e pecore al pascolo. La nostra famiglia è qui da sempre.",
+  "cta": {
+   "label": "Scopri gli appartamenti",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Agricoltura biologica",
+   "Piscina da maggio a settembre",
+   "Siena 6 km"
+  ]
+ },
+ "story": {
+  "ghost": "TABIANO",
+  "number": "01",
+  "kicker": "La famiglia",
+  "title": "Da generazioni,\ncampi e animali.\n*Dal 2002, ospiti.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "Il casolare in pietra con le botti e i fiori",
+   "caption": "Il casolare"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "La piscina tra gli ulivi",
+   "caption": "La piscina tra gli ulivi"
+  },
+  "subkicker": "La famiglia Calafiore",
+  "text": [
+   "La famiglia Calafiore si occupa di agricoltura e allevamento da generazioni. Nel 2002, ristrutturati due casolari e un fienile, ha aperto le porte agli ospiti: per far conoscere il lavoro, i cibi, i posti che ama. È un'accoglienza semplice e familiare. Si seguono le attività in campagna, si fa amicizia con gli animali, si assaggiano le verdure dell'orto."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire a Tabiano",
+  "title": "Sette appartamenti in tre casolari.",
+  "lead": "Pietra, cotto e travi di legno. Ogni appartamento ha cucina accessoriata, riscaldamento autonomo, lavatrice e una veranda per mangiare all'aperto.",
+  "tabs": [
+   {
+    "label": "Mezzapiaggia",
+    "items": [
+     {
+      "image": "img/stay-primavera.webp",
+      "alt": "Camera con letto in ferro battuto e armadio in legno",
+      "meta": "Casolare Mezzapiaggia",
+      "name": "Primavera e Zefiro",
+      "guests": "2 persone",
+      "text": "Due appartamenti per la coppia.",
+      "details": [
+       "Da 70 € a notte",
+       "Da 490 € a settimana"
+      ]
+     },
+     {
+      "image": "img/stay-estate.webp",
+      "alt": "La cucina con il tavolo e i fiori",
+      "meta": "Casolare Mezzapiaggia",
+      "name": "Estate",
+      "guests": "4 persone",
+      "text": "L'appartamento grande del casolare.",
+      "details": [
+       "Da 105 € a notte",
+       "Da 650 € a settimana"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "La Carpella",
+    "items": [
+     {
+      "image": "img/stay-mulino.webp",
+      "alt": "Camera con travi a vista e copriletto giallo",
+      "meta": "Casolare La Carpella",
+      "name": "Il Mulino",
+      "guests": "2 persone",
+      "details": [
+       "Da 70 € a notte",
+       "Da 490 € a settimana"
+      ]
+     },
+     {
+      "image": "img/stay-meliloto.webp",
+      "alt": "Il prato e i cipressi del giardino",
+      "meta": "Casolare La Carpella",
+      "name": "Meliloto e Lauro",
+      "guests": "4 persone",
+      "text": "Due appartamenti con il giardino intorno.",
+      "details": [
+       "Da 105 € a notte",
+       "Da 650 € a settimana"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "La Capannina",
+    "items": [
+     {
+      "image": "img/stay-capannina.webp",
+      "alt": "Il giardino fiorito",
+      "meta": "L'ex fienile",
+      "name": "La Capannina",
+      "guests": "4 persone",
+      "text": "Il vecchio fienile, tutto per voi.",
+      "details": [
+       "Da 105 € a notte",
+       "Da 650 € a settimana"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina con gli ombrelloni e il cielo blu",
+   "kicker": "La piscina",
+   "title": "Un tuffo tra gli ulivi.",
+   "text": "Aperta da maggio a settembre, con lettini e ombrelloni. Intorno ci sono il ping-pong, i giochi per i bambini e il barbecue per la grigliata della sera."
+  },
+  {
+   "id": "animali",
+   "side": "right",
+   "image": "img/feature-animali.webp",
+   "alt": "Due asini tra gli ulivi",
+   "kicker": "Gli animali",
+   "title": "I padroni di casa, quelli veri.",
+   "text": "Le nostre pecore sono di razza Comisana, docili e curiose, e pascolano tutto l'anno. Anche il vostro cane è benvenuto: basta avvisarci."
+  }
+ ],
+ "services": {
+  "script": "In fattoria",
+  "kicker": "Ospitalità a Tabiano",
+  "title": "Semplice,\ncome la campagna.",
+  "text": "Quello che facciamo noi tutti i giorni, condiviso con chi ne ha voglia.",
+  "slides": [
+   {
+    "image": "img/slide-prodotti.webp",
+    "alt": "Il vino, l'olio e i prodotti dell'azienda",
+    "kicker": "Di nostra produzione",
+    "title": "Vino e olio",
+    "text": "Un rosso IGT Toscana e un extravergine dai nostri 3.000 ulivi. Un assaggio vi aspetta all'arrivo.",
+    "details": [
+     "In vendita in azienda"
+    ]
+   },
+   {
+    "image": "img/slide-bici.webp",
+    "alt": "Tre persone in bicicletta sulla strada bianca",
+    "kicker": "A disposizione",
+    "title": "Le biciclette",
+    "text": "Per esplorare i dintorni, incluse nel soggiorno.",
+    "details": [
+     "Incluse"
+    ]
+   },
+   {
+    "image": "img/slide-giardino.webp",
+    "alt": "Il giardino con gli iris in fiore",
+    "kicker": "Su richiesta",
+    "title": "Corsi di cucina",
+    "text": "Per imparare qualche ricetta di qui, organizziamo lezioni su richiesta.",
+    "details": [
+     "Su richiesta"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Arrivo",
+     "value": "16:00 - 20:00",
+     "text": "Orari diversi sono possibili previo accordo."
+    },
+    {
+     "label": "Partenza",
+     "value": "Entro le 10:00",
+     "text": ""
+    },
+    {
+     "label": "Soggiorni",
+     "value": "Settimanali in luglio e agosto",
+     "text": "Salvo eccezioni da concordare."
+    },
+    {
+     "label": "Bambini",
+     "value": "Gratis fino a 3 anni",
+     "text": "Seggiolone gratuito, culla su richiesta."
+    },
+    {
+     "label": "Animali",
+     "value": "Ammessi",
+     "text": "Previa comunicazione, 5 € al giorno."
+    },
+    {
+     "label": "Incluso",
+     "value": "Biancheria e Wi-Fi",
+     "text": "Anche pulizie finali, biciclette e parcheggio coperto."
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "azienda",
+  "number": "435",
+  "unit": "ettari",
+  "kicker": "L'azienda agricola",
+  "title": "Un ciclo dove tutto ruota.",
+  "text": "Seminativi, pascolo, oliveto, vigneto e bosco, coltivati con metodo biologico certificato ICEA. Le pecore mangiano quello che cresce sui campi, e i campi si concimano grazie a loro. Niente fitofarmaci, niente concimi chimici.",
+  "main": "img/trail-main.webp",
+  "main_alt": "Le pecore al pascolo tra i campi",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "Grappoli di uva rossa"
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Arte, storia e molta natura.",
+  "text": "Tutto fra dieci minuti e un'ora di strada. Distanze indicative.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   10,
+   25,
+   50
+  ],
+  "stops": [
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "6 km",
+    "type": "Città d'arte",
+    "text": "Il centro è a 6 km. Ci arriva anche l'autobus 36, con fermata a Uopini.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "10 km circa",
+    "type": "Borgo fortificato",
+    "text": "Le mura e le torri sulla Via Francigena.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "35 km circa",
+    "type": "Città delle torri",
+    "text": "Le torri medievali sopra le vigne.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "50 km circa",
+    "type": "Città etrusca",
+    "text": "Etruschi, alabastro e panorami.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Montalcino",
+    "short": "Montalcino",
+    "distance": "45 km circa",
+    "type": "Val d'Orcia",
+    "text": "La fortezza, i cipressi e il Brunello.",
+    "lat": 43.0577,
+    "lng": 11.4896
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "Un'ora",
+    "type": "Città d'arte",
+    "text": "In giornata, con il raccordo Siena-Firenze.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "cards": {
+  "kicker": "Oltre il soggiorno",
+  "title": "Tre idee dai padroni di casa.",
+  "items": [
+   {
+    "image": "img/card-1.webp",
+    "alt": "Le colline delle Crete Senesi",
+    "meta": "Il paesaggio",
+    "title": "Le Crete Senesi",
+    "text": "Colline d'argilla che sembrano la luna. Da vedere la sera."
+   },
+   {
+    "image": "img/card-2.webp",
+    "alt": "Le cascate del fiume Farma",
+    "meta": "Un bagno al fiume",
+    "title": "I canaloni del Farma",
+    "text": "D'estate si nuota tra le rocce, in una delle riserve naturali senesi."
+   },
+   {
+    "image": "img/card-3.webp",
+    "alt": "Le mura di Monteriggioni al tramonto",
+    "meta": "A piedi",
+    "title": "La Via Francigena",
+    "text": "La strada dei pellegrini passa da Monteriggioni e da Siena."
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Le pecore al pascolo sotto le colline",
+  "title": "Vi aspettiamo a Tabiano.",
+  "text": "Scriveteci o chiamateci per date e disponibilità.",
+  "dock_title": "Vi risponde la famiglia Calafiore."
+ }
+}

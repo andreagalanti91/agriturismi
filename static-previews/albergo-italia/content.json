@@ -1,0 +1,313 @@
+{
+ "seo_title": "Albergo Italia | Hotel davanti alla stazione di Poggibonsi",
+ "seo_description": "26 camere semplici e curate di fronte alla stazione di Poggibonsi. Colazione a buffet, bar, garage per bici e moto. Siena a 20 minuti.",
+ "brand": {
+  "prefix": "Albergo",
+  "name": "Italia",
+  "short": "Albergo Italia",
+  "vat": "00655400521",
+  "legal_name": "Albergo Italia",
+  "logo": "logo.png",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+390577936142",
+  "phone_display": "+39 0577 936142",
+  "email": "info@albergo-italia.it",
+  "address": [
+   "Via Trento 36",
+   "53036 Poggibonsi (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.468,
+  "lng": 11.147,
+  "social": []
+ },
+ "nav": [
+  {
+   "label": "Le camere",
+   "href": "#alloggi"
+  },
+  {
+   "label": "Servizi",
+   "href": "#servizi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Albergo",
+   "Poggibonsi · Siena"
+  ],
+  "title": "Scendete dal treno,\nsiete arrivati.",
+  "intro": "Ventisei camere di fronte alla stazione di Poggibonsi, a venti minuti da Siena e mezz'ora da Firenze.",
+  "cta": {
+   "label": "Scopri le camere",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Davanti alla stazione",
+   "Colazione a buffet",
+   "Garage per bici e moto"
+  ]
+ },
+ "story": {
+  "ghost": "ITALIA",
+  "number": "01",
+  "kicker": "L'albergo",
+  "title": "Un albergo\ndi paese,\n*come una volta.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "L'ingresso dell'albergo con la scala, il cotto e la luce calda",
+   "caption": "L'ingresso"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "L'insegna Italia sulla porta in legno",
+   "caption": "La porta di Via Trento"
+  },
+  "subkicker": "Via Trento 36",
+  "text": [
+   "Albergo Italia è nel centro di Poggibonsi, davanti alla stazione e al capolinea degli autobus. Le camere sono 26, arredate in modo semplice, essenziale e con molta cura. La pulizia, per noi, viene prima di tutto. È il punto di partenza ideale per chi vuole vedere la Toscana, in treno, in auto o in bicicletta."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire all'Italia",
+  "title": "Camere semplici, tenute bene.",
+  "lead": "In ogni camera TV, telefono diretto, cassaforte e riscaldamento. Tutte sono non fumatori.",
+  "tabs": [
+   {
+    "label": "Le camere",
+    "items": [
+     {
+      "image": "img/stay-singola.webp",
+      "alt": "Camera con le lampade accese ai lati del letto",
+      "meta": "Camera",
+      "name": "Singola",
+      "guests": "1 persona",
+      "details": [
+       "Da 50 € a notte"
+      ]
+     },
+     {
+      "image": "img/stay-doppia.webp",
+      "alt": "Camera doppia con copriletto arancione e luce dalle tende",
+      "meta": "Camera",
+      "name": "Doppia",
+      "guests": "2 persone",
+      "details": [
+       "Da 70 € a notte"
+      ]
+     },
+     {
+      "image": "img/stay-tripla.webp",
+      "alt": "Camera con due letti singoli e quadri della Toscana",
+      "meta": "Camera",
+      "name": "Tripla",
+      "guests": "3 persone",
+      "text": "Letti aggiuntivi e culla su richiesta.",
+      "details": [
+       "Da 90 € a notte"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "services": {
+  "script": "Servizi",
+  "kicker": "Ospitalità all'Italia",
+  "title": "Per chi viaggia\nleggero.",
+  "text": "In treno, in bici, in moto o per lavoro: qui si trova tutto quello che serve.",
+  "slides": [
+   {
+    "image": "img/slide-colazione.webp",
+    "alt": "La sala colazione con i tavoli apparecchiati",
+    "kicker": "Ogni mattina",
+    "title": "La colazione",
+    "text": "A buffet, con pasticcini appena sfornati. E se partite presto, il pranzo al sacco.",
+    "details": [
+     "Buffet continentale"
+    ]
+   },
+   {
+    "image": "img/slide-bici.webp",
+    "alt": "Le colline del Chianti tra vigne e cipressi",
+    "kicker": "In bici o in moto",
+    "title": "Garage gratuito",
+    "text": "Un posto al chiuso per biciclette, e-bike e moto. Il Chianti è a venti minuti.",
+    "details": [
+     "Gratuito"
+    ]
+   },
+   {
+    "image": "img/slide-bar.webp",
+    "alt": "Il bancone del bar in legno con le lampade",
+    "kicker": "Al piano terra",
+    "title": "Bar e sala TV",
+    "text": "Per fermarsi un momento, tra un treno e una passeggiata.",
+    "details": [
+     "Wi-Fi nelle aree comuni"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Arrivo",
+     "value": "11:00 - 23:00",
+     "text": ""
+    },
+    {
+     "label": "Partenza",
+     "value": "6:30 - 11:00",
+     "text": "Deposito bagagli a disposizione."
+    },
+    {
+     "label": "Parcheggio",
+     "value": "Gratuito, su prenotazione",
+     "text": "Nelle vicinanze."
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "Gratuito",
+     "text": "Nelle aree comuni."
+    },
+    {
+     "label": "Bambini",
+     "value": "Gratis sotto i 2 anni",
+     "text": "Culla su richiesta."
+    },
+    {
+     "label": "Animali",
+     "value": "Su richiesta",
+     "text": "Cani 10 € a notte."
+    }
+   ]
+  }
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "La Toscana parte da qui.",
+  "text": "A 1 km dal raccordo Siena-Firenze, con treni e autobus di fronte alla porta. Tempi indicativi, in auto.",
+  "panel_title": "Cinque tappe da non perdere",
+  "rings": [
+   10,
+   25,
+   45
+  ],
+  "stops": [
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "10 minuti",
+    "type": "Città delle torri",
+    "text": "Le torri medievali sopra le colline.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Chianti",
+    "short": "Chianti",
+    "distance": "20 minuti",
+    "type": "Vigne e borghi",
+    "text": "Castellina, le cantine e le strade tra le vigne.",
+    "lat": 43.47,
+    "lng": 11.288
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "20 minuti",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e il Palio.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "30 minuti",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "50 minuti",
+    "type": "Città etrusca",
+    "text": "Le mura ciclopiche e l'alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   }
+  ]
+ },
+ "reviews": {
+  "kicker": "Dicono di noi",
+  "title": "Le parole degli ospiti.",
+  "items": [
+   {
+    "source": "Recensione dal sito",
+    "text": "La cordialità e la disponibilità dello staff meriterebbero ben più stelle. La posizione centrale permette di visitare a piedi il centro di Poggibonsi. Molto buone anche le brioches della colazione.",
+    "author": "Un ospite"
+   },
+   {
+    "source": "Recensione dal sito",
+    "text": "Ideale per visitare alcune città della Toscana spendendo poco per dormire. Personale gentile e disponibile. Albergo semplice, senza pretese, ma con un buon rapporto qualità/prezzo.",
+    "author": "Un ospite"
+   },
+   {
+    "source": "Recensione dal sito",
+    "text": "Posizione ottima davanti la stazione di Poggibonsi e il capolinea autobus che portano ovunque.",
+    "author": "Un ospite"
+   }
+  ]
+ },
+ "cards": {
+  "kicker": "Da qui, in giornata",
+  "title": "Tre città, un solo albergo.",
+  "items": [
+   {
+    "image": "img/card-1.webp",
+    "alt": "Piazza del Campo a Siena, in bianco e nero",
+    "meta": "20 minuti",
+    "title": "Siena",
+    "text": "Il Campo, il Duomo, le contrade."
+   },
+   {
+    "image": "img/card-2.webp",
+    "alt": "L'Arno e i ponti di Firenze, in bianco e nero",
+    "meta": "30 minuti",
+    "title": "Firenze",
+    "text": "I ponti, gli Uffizi, l'Oltrarno."
+   },
+   {
+    "image": "img/card-3.webp",
+    "alt": "Piazza della Cisterna a San Gimignano, in bianco e nero",
+    "meta": "10 minuti",
+    "title": "San Gimignano",
+    "text": "Le piazze, le torri, la Vernaccia."
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Le colline intorno a Poggibonsi",
+  "title": "Vi aspettiamo all'Italia.",
+  "text": "Scriveteci o chiamateci: rispondiamo entro 24 ore.",
+  "dock_title": "La reception vi risponde di persona."
+ }
+}

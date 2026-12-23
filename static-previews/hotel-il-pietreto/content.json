@@ -1,0 +1,321 @@
+{
+ "seo_title": "Hotel Il Pietreto | Hotel con piscina e ristorante a Colle di Val d'Elsa",
+ "seo_description": "Un casale in pietra sulla Via Francigena, a Colle di Val d'Elsa: camere con mobili d'epoca, grande piscina e ristorante toscano.",
+ "brand": {
+  "prefix": "Hotel",
+  "name": "Il Pietreto",
+  "short": "Il Pietreto",
+  "vat": "01065680520",
+  "legal_name": "Hotel Il Pietreto"
+ },
+ "contact": {
+  "phone": "+390577928838",
+  "phone_display": "+39 0577 928838",
+  "phone2": "+393896424162",
+  "phone2_display": "+39 389 642 4162",
+  "email": "info@hotelpietreto.it",
+  "address": [
+   "Località Pietreto 73",
+   "53034 Colle di Val d'Elsa (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.4,
+  "lng": 11.105,
+  "social": [
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/HotelilPietreto"
+   },
+   {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/hotelpietreto"
+   }
+  ]
+ },
+ "booking": {
+  "url": "https://www.ciaobnb.com/it/show/45126?embedded=1&source=official-website",
+  "label": "Prenota",
+  "cta": "Verifica disponibilità"
+ },
+ "nav": [
+  {
+   "label": "Le camere",
+   "href": "#alloggi"
+  },
+  {
+   "label": "Piscina",
+   "href": "#piscina"
+  },
+  {
+   "label": "Ristorante",
+   "href": "#ristorante"
+  },
+  {
+   "label": "Esperienze",
+   "href": "#servizi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Hotel e ristorante",
+   "Colle di Val d'Elsa · Siena"
+  ],
+  "title": "Un casale in pietra\nsulla Via Francigena.",
+  "intro": "Camere con mobili d'epoca, una grande piscina e la cucina toscana, nel verde della Val d'Elsa.",
+  "cta": {
+   "label": "Scopri le camere",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Piscina con cascata",
+   "Ristorante toscano",
+   "Parcheggio gratuito"
+  ]
+ },
+ "story": {
+  "ghost": "PIETRETO",
+  "number": "01",
+  "kicker": "Il casale",
+  "title": "Pietra, legno\ne *la calma\ndella campagna.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "Il portico in pietra con il tavolo in legno e le ruote di carro",
+   "caption": "Il portico"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "Il casale visto dal pergolato",
+   "caption": "Dal pergolato"
+  },
+  "subkicker": "Il posto",
+  "text": [
+   "Il Pietreto è un antico casale sulla Via Francigena, vicino alle Caldane, le piccole terme di origine etrusco-romana dove l'acqua sgorga tiepida. Le stanze sono arredate con mobili d'epoca della tradizione contadina, stampe e quadri antichi. Fuori ci sono il giardino, la piscina e sentieri da percorrere a piedi, a cavallo o in bicicletta."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire al Pietreto",
+  "title": "Camere di campagna, con la colazione.",
+  "lead": "Tutte con bagno privato e doccia, TV, minibar, scrivania e Wi-Fi gratuito.",
+  "tabs": [
+   {
+    "label": "Le camere",
+    "items": [
+     {
+      "image": "img/stay-standard.webp",
+      "alt": "La camera matrimoniale Standard",
+      "meta": "Camera · 16 mq",
+      "name": "Matrimoniale Standard",
+      "guests": "2 persone",
+      "text": "Letto in ferro battuto, mobili rustici e pavimento in cotto. Si affaccia sul cortile.",
+      "details": [
+       "Colazione",
+       "Wi-Fi gratuito"
+      ]
+     },
+     {
+      "image": "img/stay-superior.webp",
+      "alt": "La camera Superior",
+      "meta": "Stile d'epoca · 20 mq",
+      "name": "Superior",
+      "guests": "2 persone",
+      "text": "Travi originali e vista sul cortile o sul parco.",
+      "details": [
+       "Colazione",
+       "Stile d'epoca"
+      ]
+     },
+     {
+      "image": "img/stay-classic.webp",
+      "alt": "La Tripla Classic con due letti, travi e pavimento in cotto",
+      "meta": "Family room · 22 mq",
+      "name": "Tripla Classic",
+      "guests": "3 persone",
+      "text": "Spaziosa e luminosa, pensata per la famiglia.",
+      "details": [
+       "Colazione",
+       "Per famiglie"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina illuminata di sera",
+   "kicker": "La piscina",
+   "title": "Un bagno che dura fino a sera.",
+   "text": "Un'ampia piscina all'aperto con una piccola cascata, davanti al paesaggio toscano."
+  },
+  {
+   "id": "ristorante",
+   "side": "right",
+   "image": "img/feature-ristorante.webp",
+   "alt": "La sala del ristorante con le travi e i tavoli apparecchiati",
+   "kicker": "Il ristorante",
+   "title": "Come una locanda della Via Francigena.",
+   "text": "Aperto tutto l'anno, con i sapori della cucina tipica toscana e menù su misura per feste e cerimonie."
+  }
+ ],
+ "services": {
+  "script": "Esperienze",
+  "kicker": "Le giornate al Pietreto",
+  "title": "A piedi, a cavallo,\nin bicicletta.",
+  "text": "Una base per scoprire la Val d'Elsa con il proprio passo.",
+  "slides": [
+   {
+    "image": "img/slide-cammini.webp",
+    "alt": "Il viale d'ingresso tra i pini e i cipressi",
+    "kicker": "Sui sentieri",
+    "title": "Cammini e bicicletta",
+    "text": "La Via Francigena passa da qui. Le bici si noleggiano su richiesta.",
+    "details": [
+     "Noleggio bici"
+    ]
+   },
+   {
+    "image": "img/slide-degustazioni.webp",
+    "alt": "Un calice e una bottiglia sul tavolo del ristorante",
+    "kicker": "Nei dintorni",
+    "title": "Degustazioni e cantine",
+    "text": "Visite guidate e assaggi nelle cantine del territorio.",
+    "details": [
+     "Su richiesta"
+    ]
+   },
+   {
+    "image": "img/slide-eventi.webp",
+    "alt": "Il pergolato con i tavoli all'aperto",
+    "kicker": "Al Pietreto",
+    "title": "Matrimoni ed eventi",
+    "text": "Un luogo in esclusiva, nel verde, con la cucina di casa.",
+    "details": [
+     "Su richiesta"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Colazione",
+     "value": "In sala o in camera",
+     "text": "In camera su richiesta."
+    },
+    {
+     "label": "Parcheggio",
+     "value": "Gratuito",
+     "text": "Privato."
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "Gratuito",
+     "text": "In tutte le camere."
+    },
+    {
+     "label": "Noleggi",
+     "value": "Bici, auto e moto",
+     "text": "Su richiesta."
+    },
+    {
+     "label": "Escursioni",
+     "value": "A cavallo e in mongolfiera",
+     "text": "Su richiesta."
+    },
+    {
+     "label": "Eventi",
+     "value": "Matrimoni, cerimonie, aziende",
+     "text": "Location in esclusiva."
+    }
+   ]
+  }
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Tra Siena, Volterra e San Gimignano.",
+  "text": "Siamo nel cuore della Val d'Elsa. Distanze indicative, in auto.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   10,
+   25,
+   50
+  ],
+  "stops": [
+   {
+    "name": "Colle di Val d'Elsa",
+    "short": "Colle",
+    "distance": "5 km circa",
+    "type": "Città del cristallo",
+    "text": "Il borgo alto, le mura e le botteghe.",
+    "lat": 43.4237,
+    "lng": 11.1244
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "10 km circa",
+    "type": "Borgo fortificato",
+    "text": "La cerchia di mura sulla Via Francigena.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "16 km circa",
+    "type": "Città delle torri",
+    "text": "Le torri medievali sopra le colline.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "25 km circa",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e le contrade.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "28 km circa",
+    "type": "Città etrusca",
+    "text": "Mura antiche e alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "55 km circa",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "La piscina del Pietreto con il giardino",
+  "title": "Vi aspettiamo al Pietreto.",
+  "text": "Scriveteci o chiamateci per camere, cene ed eventi.",
+  "dock_title": "La reception vi risponde di persona."
+ }
+}

@@ -905,7 +905,7 @@ body:not(.has-hero) .nb-main { padding-top: var(--header-h); }
 
 /* Più di due schede, o nomi lunghi: su telefono restano su una riga. */
 @media (max-width: 600px) {
-	.nb-tabs { gap: 18px; }
+	.nb-tabs { gap: 4px 18px; flex-wrap: wrap; }
 	.nb-tabs__tab { font-size: 19px; white-space: nowrap; }
 }
 

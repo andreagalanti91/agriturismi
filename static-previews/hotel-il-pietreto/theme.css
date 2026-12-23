@@ -1,0 +1,31 @@
+@font-face { font-family: "Gelasio"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/gelasio-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Gelasio"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/gelasio-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Gelasio"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/gelasio-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Gelasio"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/gelasio-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/manrope-latin-wght-normal.woff2") format("woff2"); }
+:root {
+  --ink: #2c2d29;
+  --brown: #4a4e4a;
+  --brown-hover: #3a3f3a;
+  --deep: #2d312d;
+  --story: #262a26;
+  --night: #1a1c1a;
+  --panel-deep: #222522;
+  --cream: #f5eee2;
+  --paper: #fcf9f3;
+  --sand: #efe9dd;
+  --wheat: #e4ded3;
+  --ochre: #d69b52;
+  --ochre-soft: #e3bb89;
+  --on-ochre: #202320;
+  --muted: #6c6b64;
+  --muted-soft: #86847c;
+  --line: rgba(44, 45, 41, 0.16);
+  --line-light: rgba(245, 238, 226, 0.18);
+  --rule: #aa814b;
+  --font-display: "Gelasio", Georgia, serif;
+  --font-body: "Manrope", Arial, sans-serif;
+}
+
+/* nomi lunghi (Monteriggioni) dentro il pannello dei dintorni */
+.nb-around__name { font-size: clamp(30px, 3.1vw, 46px); }

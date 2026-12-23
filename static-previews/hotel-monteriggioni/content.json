@@ -1,0 +1,289 @@
+{
+ "seo_title": "Hotel Monteriggioni | Quattro stelle dentro le mura del castello",
+ "seo_description": "L'unico albergo dentro la rocca medievale di Monteriggioni: 11 camere in una residenza del 1600, giardino di ulivi, piscina e centro benessere.",
+ "brand": {
+  "prefix": "Hotel",
+  "name": "Monteriggioni",
+  "short": "Hotel Monteriggioni",
+  "legal_name": "Royal Hotel & Resort",
+  "logo": "logo.png",
+  "logo_mode": "wordmark",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+390577305009",
+  "phone_display": "+39 0577 305009",
+  "email": "info@hotelmonteriggioni.it",
+  "address": [
+   "Via 1° Maggio 4",
+   "53035 Monteriggioni (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.3903,
+  "lng": 11.2237,
+  "social": [
+   {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/hotel.monteriggioni"
+   },
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/hotelmonteriggioni"
+   }
+  ]
+ },
+ "booking": {
+  "url": "https://booking.passepartout.cloud/booking?oidPortale=23922&lingua=it",
+  "label": "Prenota",
+  "cta": "Verifica disponibilità"
+ },
+ "nav": [
+  {
+   "label": "Le camere",
+   "href": "#alloggi"
+  },
+  {
+   "label": "Il giardino",
+   "href": "#giardino"
+  },
+  {
+   "label": "Servizi",
+   "href": "#servizi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Hotel quattro stelle",
+   "Monteriggioni · Siena"
+  ],
+  "title": "L'albergo\ndentro le mura.",
+  "intro": "Undici camere in una residenza del 1600, l'unico hotel all'interno della rocca medievale di Monteriggioni.",
+  "cta": {
+   "label": "Scopri le camere",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "11 camere",
+   "Piscina tra gli ulivi",
+   "Centro benessere"
+  ]
+ },
+ "story": {
+  "ghost": "1600",
+  "number": "01",
+  "kicker": "La residenza",
+  "title": "Fuori le torri,\ndentro la quiete\n*di una casa antica.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "La hall con il banco in legno, il lampadario e l'arco in vetro",
+   "caption": "La reception"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "Una torre delle mura vista dalla finestra",
+   "caption": "Dalla finestra"
+  },
+  "subkicker": "Lo stile",
+  "text": [
+   "Hotel Monteriggioni è una residenza d'epoca del 1600 all'interno della cinta del castello. L'architettura originale è ancora tutta qui: travi a vista, pavimenti in cotto, mobili antichi e tessuti scelti con cura. Dal giardino si vedono le mura, gli ulivi e la campagna senese."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire dentro le mura",
+  "title": "Undici camere, tutte diverse.",
+  "lead": "Mobili antichi in stile toscano, travi e cotto. Nessuna camera è uguale a un'altra.",
+  "tabs": [
+   {
+    "label": "Le camere",
+    "items": [
+     {
+      "image": "img/stay-deluxe.webp",
+      "alt": "Camera Deluxe con letto in ferro battuto e finestra sul verde",
+      "meta": "Camera doppia",
+      "name": "Deluxe",
+      "text": "L'autenticità dello stile rustico toscano, con un servizio riservato a chi la sceglie.",
+      "details": [
+       "Servizio dedicato",
+       "Vista campagna"
+      ]
+     },
+     {
+      "image": "img/stay-superior.webp",
+      "alt": "Camera Superior con travi a vista e scrittoio",
+      "meta": "Camera doppia",
+      "name": "Superior",
+      "text": "Affacciate sulle antiche mura, nella quiete del giardino di ulivi con la piscina.",
+      "details": [
+       "Vista sulle mura"
+      ]
+     },
+     {
+      "image": "img/stay-classic.webp",
+      "alt": "Camera Classic con testiera azzurra e vassoio della colazione",
+      "meta": "Doppia o singola",
+      "name": "Classic",
+      "text": "Accoglienti e raffinate, arredate con mobili antichi e tessuti pregiati.",
+      "details": [
+       "Travi e cotto"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "giardino",
+   "side": "left",
+   "image": "img/feature-giardino.webp",
+   "alt": "I tavolini in ferro nel giardino dell'hotel",
+   "kicker": "Il giardino",
+   "title": "Colazione all'aperto, tra le mura e gli ulivi.",
+   "text": "La prima colazione è servita nella sala principale, in camera o in giardino. Il bar resta aperto tutto il giorno, per un caffè, un cocktail o un calice di vino."
+  }
+ ],
+ "services": {
+  "script": "Servizi",
+  "kicker": "Ospitalità",
+  "title": "Pochi ospiti,\nmolta attenzione.",
+  "text": "Una casa antica con le comodità di un quattro stelle.",
+  "slides": [
+   {
+    "image": "img/slide-colazione.webp",
+    "alt": "La sala della colazione con il camino e le travi",
+    "kicker": "Ogni mattina",
+    "title": "La prima colazione",
+    "text": "Materie prime di alta qualità, nella sala con il grande camino.",
+    "details": [
+     "In sala, in camera o in giardino"
+    ]
+   },
+   {
+    "image": "img/slide-benessere.webp",
+    "alt": "Il giardino di ulivi lungo le mura e le colline senesi",
+    "kicker": "Relax",
+    "title": "Centro benessere",
+    "text": "Una spa accogliente con percorsi dedicati, a due passi dal giardino.",
+    "details": [
+     "Su prenotazione"
+    ]
+   },
+   {
+    "image": "img/slide-bar.webp",
+    "alt": "Un tavolo apparecchiato con i calici accanto alla finestra",
+    "kicker": "Tutto il giorno",
+    "title": "Il bar",
+    "text": "Drink, cocktail, distillati e vini, al bicchiere o in bottiglia.",
+    "details": [
+     "Aperto tutto il giorno"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Colazione",
+     "value": "In sala, in camera o in giardino",
+     "text": ""
+    },
+    {
+     "label": "Piscina",
+     "value": "Nel giardino di ulivi",
+     "text": "Sotto le mura del castello."
+    },
+    {
+     "label": "Benessere",
+     "value": "Spa",
+     "text": "Percorsi dedicati al relax."
+    },
+    {
+     "label": "Auto elettriche",
+     "value": "Colonnine di ricarica",
+     "text": "A disposizione degli ospiti."
+    },
+    {
+     "label": "Bar",
+     "value": "Aperto tutto il giorno",
+     "text": ""
+    }
+   ]
+  }
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Un passo da Siena e Firenze.",
+  "text": "Monteriggioni è una tappa storica della Via Francigena. Distanze indicative, in auto.",
+  "panel_title": "Cinque tappe da non perdere",
+  "rings": [
+   15,
+   30,
+   55
+  ],
+  "stops": [
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "15 km circa",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e le contrade.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Colle di Val d'Elsa",
+    "short": "Colle",
+    "distance": "12 km circa",
+    "type": "Città del cristallo",
+    "text": "Il borgo alto e i suoi palazzi.",
+    "lat": 43.4237,
+    "lng": 11.1244
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "25 km circa",
+    "type": "Città delle torri",
+    "text": "Le torri medievali sopra le colline.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "40 km circa",
+    "type": "Città etrusca",
+    "text": "Mura antiche e alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "55 km circa",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Il banco della reception con la lampada accesa",
+  "title": "Vi aspettiamo dentro le mura.",
+  "text": "Scriveteci o chiamateci per date e disponibilità.",
+  "dock_title": "La reception vi risponde di persona."
+ }
+}

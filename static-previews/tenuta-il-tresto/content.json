@@ -1,0 +1,348 @@
+{
+ "seo_title": "Tenuta Il Tresto | Agriturismo con piscina a Poggibonsi",
+ "seo_description": "Appartamenti del Settecento e camere con colazione in una fattoria del Chianti Senese, a pochi minuti da Poggibonsi. Piscina tra gli ulivi.",
+ "brand": {
+  "prefix": "Tenuta",
+  "name": "Il Tresto",
+  "short": "Il Tresto",
+  "cin": "IT052022859HACVMFQ",
+  "vat": "01147670523",
+  "legal_name": "Tenuta Il Tresto-Sodole di Roncucci Gabrio",
+  "logo": "logo.png",
+  "logo_mode": "wordmark",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+39335425483",
+  "phone_display": "+39 335 425483",
+  "email": "info@iltresto.com",
+  "address": [
+   "Località Il Tresto 4",
+   "53036 Poggibonsi (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.482,
+  "lng": 11.166,
+  "social": []
+ },
+ "nav": [
+  {
+   "label": "Camere e appartamenti",
+   "href": "#alloggi"
+  },
+  {
+   "label": "La piscina",
+   "href": "#piscina"
+  },
+  {
+   "label": "Servizi",
+   "href": "#servizi"
+  },
+  {
+   "label": "La tenuta",
+   "href": "#tenuta"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Agriturismo",
+   "Poggibonsi · Chianti Senese"
+  ],
+  "title": "In fondo al viale,\nuna fattoria toscana.",
+  "intro": "Camere con colazione e appartamenti del Settecento, tra vigne e ulivi. Il paese è a pochi minuti.",
+  "cta": {
+   "label": "Scopri gli alloggi",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Piscina tra gli ulivi",
+   "Otto camere B&B",
+   "Appartamenti da 2 a 7 persone"
+  ]
+ },
+ "story": {
+  "ghost": "IL TRESTO",
+  "number": "01",
+  "kicker": "La storia",
+  "title": "Una villa,\nun borgo,\n*due castelli vicini.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "La villa padronale tra i cipressi",
+   "caption": "La villa padronale"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "Il borgo del Tresto tra le vigne",
+   "caption": "Il borgo tra le vigne"
+  },
+  "subkicker": "Chianti Senese",
+  "text": [
+   "Il Tresto è una tipica fattoria toscana, alle pendici del castello di Strozzavolpe e del castello della Magione. Gli edifici sono stati ristrutturati secondo la tradizione rurale: archi in pietra, cotto, travi, letti in ferro. Intorno, i campi che si estendono fino all'orizzonte e strade bianche per camminare o andare in bicicletta."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire al Tresto",
+  "title": "Camere in villa, appartamenti nel borgo.",
+  "lead": "Otto camere con prima colazione inclusa e quattro appartamenti con cucina, da 2 a 7 persone.",
+  "tabs": [
+   {
+    "label": "Appartamenti",
+    "items": [
+     {
+      "image": "img/stay-primula.webp",
+      "alt": "La cucina di Primula con il camino e il tavolo",
+      "meta": "Appartamento",
+      "name": "Primula",
+      "text": "Camino, cucina e travi in legno.",
+      "details": [
+       "Cucina",
+       "Arredi in stile"
+      ]
+     },
+     {
+      "image": "img/stay-giaggiolo.webp",
+      "alt": "La camera di Giaggiolo con il copriletto a righe",
+      "meta": "Appartamento",
+      "name": "Giaggiolo",
+      "text": "Ampio soggiorno e uno spazio all'aperto sotto l'ombrellone.",
+      "details": [
+       "Cucina",
+       "Spazio esterno"
+      ]
+     },
+     {
+      "image": "img/stay-iris.webp",
+      "alt": "La camera di Iris con il letto in ferro battuto",
+      "meta": "Appartamento",
+      "name": "Iris",
+      "text": "Con una terrazza affacciata sul verde.",
+      "details": [
+       "Cucina",
+       "Terrazza"
+      ]
+     },
+     {
+      "image": "img/stay-ginestra.webp",
+      "alt": "Il soggiorno di Ginestra con il camino",
+      "meta": "Appartamento",
+      "name": "Ginestra",
+      "text": "Il camino, il tavolo, la finestra sui campi.",
+      "details": [
+       "Cucina",
+       "Camino"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Camere B&B",
+    "items": [
+     {
+      "image": "img/stay-camera.webp",
+      "alt": "La camera Calendula con il letto in ferro e il velo",
+      "meta": "Otto camere",
+      "name": "Le camere della villa",
+      "guests": "Colazione inclusa",
+      "text": "Tutte diverse per forma e arredamento, nell'antica villa ristrutturata.",
+      "details": [
+       "TV satellitare",
+       "Posteggio privato"
+      ]
+     },
+     {
+      "image": "img/stay-salotto.webp",
+      "alt": "Il salotto della villa con il camino e le finestre ad arco",
+      "meta": "Spazi comuni",
+      "name": "I salotti della villa",
+      "text": "Archi, camini e poltrone, a disposizione di chi dorme in camera.",
+      "details": [
+       "Wi-Fi",
+       "Camino"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina del Tresto con i cipressi e le sdraio",
+   "kicker": "La piscina",
+   "title": "Un tuffo, con vista sulle colline.",
+   "text": "La piscina privata è circondata da piante di ulivo. Poi, quando scende il sole, restate ancora un po'."
+  }
+ ],
+ "services": {
+  "script": "Servizi",
+  "kicker": "Ospitalità al Tresto",
+  "title": "Per una vacanza,\nper una festa,\nper lavoro.",
+  "text": "In campagna, ma a pochi minuti dal centro di Poggibonsi.",
+  "slides": [
+   {
+    "image": "img/slide-colazione.webp",
+    "alt": "Il salone con gli archi in pietra e i tavoli della colazione",
+    "kicker": "In villa",
+    "title": "La colazione",
+    "text": "Nel salone con gli archi in pietra, inclusa per chi dorme in camera.",
+    "details": [
+     "Inclusa in camera"
+    ]
+   },
+   {
+    "image": "img/slide-terrazza.webp",
+    "alt": "Un tavolo in giardino sotto l'ombrellone",
+    "kicker": "All'aperto",
+    "title": "Aperitivo in giardino",
+    "text": "Apericena con prodotti tipici toscani, all'ombra degli ulivi.",
+    "details": [
+     "Prodotti toscani"
+    ]
+   },
+   {
+    "image": "img/slide-sala.webp",
+    "alt": "La sala riunioni con le vetrate in mattoni",
+    "kicker": "Su richiesta",
+    "title": "Sala per riunioni e feste",
+    "text": "Uno spazio per incontri di lavoro, feste in famiglia o con gli amici.",
+    "details": [
+     "Su richiesta"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Camere",
+     "value": "Colazione inclusa",
+     "text": "Otto camere nella villa."
+    },
+    {
+     "label": "Appartamenti",
+     "value": "Da 2 a 7 persone",
+     "text": "Primula, Giaggiolo, Iris e Ginestra."
+    },
+    {
+     "label": "Parcheggio",
+     "value": "Privato",
+     "text": ""
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "Nelle aree comuni",
+     "text": ""
+    },
+    {
+     "label": "Cassaforte",
+     "value": "Alla reception",
+     "text": ""
+    },
+    {
+     "label": "Feste e riunioni",
+     "value": "Su richiesta",
+     "text": "Scriveteci per la sala e il giardino."
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "tenuta",
+  "number": "5",
+  "unit": "colture",
+  "kicker": "La tenuta",
+  "title": "Vigne, ulivi, grano, girasoli, frutteti.",
+  "text": "I terreni della tenuta seguono la disposizione naturale della campagna. Cambiano colore a ogni stagione, e si attraversano a piedi o in bicicletta.",
+  "main": "img/trail-main.webp",
+  "main_alt": "Le vigne della tenuta con i cipressi sullo sfondo",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "Le olive sul ramo"
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "All'incrocio delle strade più belle.",
+  "text": "Tra Siena e Firenze, con San Gimignano a portata di mano. Distanze indicative, in auto.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   12,
+   25,
+   40
+  ],
+  "stops": [
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "14 km circa",
+    "type": "Patrimonio Unesco",
+    "text": "Le torri medievali sopra la Val d'Elsa.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Colle di Val d'Elsa",
+    "short": "Colle",
+    "distance": "10 km circa",
+    "type": "Città del cristallo",
+    "text": "Il Borgo, il Castello e le botteghe del cristallo.",
+    "lat": 43.4237,
+    "lng": 11.1244
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "16 km circa",
+    "type": "Borgo fortificato",
+    "text": "570 metri di mura e 14 torri, citate anche da Dante.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "28 km circa",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e le contrade.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "38 km circa",
+    "type": "Città etrusca",
+    "text": "Mura antiche e alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "42 km circa",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Il viale di cipressi e le colline intorno al Tresto",
+  "title": "Vi aspettiamo al Tresto.",
+  "text": "Scriveteci o chiamateci per date e disponibilità.",
+  "dock_title": "Vi rispondiamo di persona."
+ }
+}

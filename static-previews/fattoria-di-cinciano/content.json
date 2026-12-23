@@ -1,0 +1,377 @@
+{
+ "seo_title": "Fattoria di Cinciano | Camere, vino e osteria nel Chianti",
+ "seo_description": "Un borgo del 1126 tra vigne e ulivi vicino a Poggibonsi: camere, appartamenti e suite, piscina, Osteria 1126 e cantina.",
+ "brand": {
+  "prefix": "Fattoria di",
+  "name": "Cinciano",
+  "short": "Cinciano",
+  "cin": "IT052022B5J5HP9VC4",
+  "vat": "00692410525",
+  "legal_name": "Fattoria di Cinciano",
+  "logo": "logo.png",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+390577936588",
+  "phone_display": "+39 0577 936588",
+  "phone2": "+390577932240",
+  "phone2_display": "+39 0577 932240 (Osteria)",
+  "email": "info@cinciano.it",
+  "address": [
+   "Località Cinciano 2",
+   "53036 Poggibonsi (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.5046,
+  "lng": 11.1763,
+  "social": [
+   {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/fattoriacinciano/"
+   },
+   {
+    "label": "Facebook",
+    "href": "https://www.facebook.com/fattoriadicinciano"
+   }
+  ]
+ },
+ "booking": {
+  "url": "https://be.bookingexpert.it/book/home/single?hotel=17456&lang=it&nsid=f9873c35-7b66-4e23-93b3-550c44b027ae",
+  "label": "Prenota",
+  "cta": "Verifica disponibilità"
+ },
+ "nav": [
+  {
+   "label": "Camere e suite",
+   "href": "#alloggi"
+  },
+  {
+   "label": "Osteria 1126",
+   "href": "#osteria"
+  },
+  {
+   "label": "Vino e olio",
+   "href": "#vigne"
+  },
+  {
+   "label": "Esperienze",
+   "href": "#servizi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Borgo, cantina e osteria",
+   "Poggibonsi · Chianti"
+  ],
+  "title": "Un borgo del 1126,\ntra vigne e ulivi.",
+  "intro": "Camere, appartamenti e suite in una fattoria che fa ancora il suo vino e il suo olio.",
+  "cta": {
+   "label": "Scopri le camere",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "24 ettari di vigna",
+   "Osteria 1126",
+   "Piscina tra le colline"
+  ]
+ },
+ "story": {
+  "ghost": "CINCIANO",
+  "number": "01",
+  "kicker": "Il borgo",
+  "title": "Nove secoli\ndi storia,\n*una sola collina.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "L'arco d'ingresso del borgo coperto di rampicante",
+   "caption": "L'ingresso del borgo"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "Il viale di cipressi di Cinciano",
+   "caption": "Il viale di cipressi"
+  },
+  "subkicker": "La storia",
+  "text": [
+   "Cinciano ha origini probabilmente romane, forse legate alla Gens Cincia. Nel 1126 Zaballina, vedova di Ridolfino da Catignano, la donò al vescovo di Firenze Gotifredo. Oggi è un borgo raccolto intorno alla villa padronale che porta il suo nome, con un giardino all'italiana su tre livelli, le fontane, una piccola cappella affrescata e il viale di cipressi."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire a Cinciano",
+  "title": "Camere, appartamenti e una villa intera.",
+  "lead": "Ogni stanza ha la sua storia: mobili d'epoca, cotto, travi e finestre sulle colline. La piscina della tenuta è per tutti.",
+  "tabs": [
+   {
+    "label": "Camere",
+    "items": [
+     {
+      "image": "img/stay-classic.webp",
+      "alt": "Camera con testiera in ferro battuto e luce naturale",
+      "meta": "Il Villino",
+      "name": "Doppia Classic",
+      "text": "Raccolte e intime, ristrutturate di recente.",
+      "details": [
+       "Camera doppia"
+      ]
+     },
+     {
+      "image": "img/stay-superior.webp",
+      "alt": "Camera con letto in legno intarsiato e tende rosse",
+      "meta": "Villa e Villino",
+      "name": "Doppia Superior",
+      "text": "Lo stesso stile, con più spazio.",
+      "details": [
+       "Camera doppia"
+      ]
+     },
+     {
+      "image": "img/stay-deluxe.webp",
+      "alt": "Camera ampia con soffitto decorato e tende verdi",
+      "meta": "Villa e Villino",
+      "name": "Doppia Deluxe",
+      "text": "Grandi ambienti, per chi vuole il massimo della comodità.",
+      "details": [
+       "Camera doppia"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Appartamenti e suite",
+    "items": [
+     {
+      "image": "img/stay-app1.webp",
+      "alt": "Soggiorno giallo con divano a fiori e cucina",
+      "meta": "Borgo e Torre",
+      "name": "Appartamento con una camera",
+      "guests": "2 persone",
+      "text": "Un rifugio indipendente, dentro edifici storici.",
+      "details": [
+       "Cucina"
+      ]
+     },
+     {
+      "image": "img/stay-app2.webp",
+      "alt": "Ampio soggiorno con cucina in muratura",
+      "meta": "Borgo e Torre",
+      "name": "Appartamento con due camere",
+      "text": "Per famiglie e soggiorni lunghi.",
+      "details": [
+       "Cucina",
+       "Due camere"
+      ]
+     },
+     {
+      "image": "img/stay-suite.webp",
+      "alt": "La suite con le volte in mattoni e la scala in legno",
+      "meta": "Area Torre",
+      "name": "Suite",
+      "text": "A 150 metri dal borgo, con zona giorno e cucina.",
+      "details": [
+       "Cucina o angolo cottura",
+       "Privacy"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Villa Zaballina",
+    "items": [
+     {
+      "image": "img/stay-villa.webp",
+      "alt": "Il salone della villa con il camino e la libreria",
+      "meta": "In esclusiva",
+      "name": "Villa Zaballina",
+      "guests": "Fino a 16 persone",
+      "text": "Otto camere con bagno, saloni affrescati e piscina privata.",
+      "details": [
+       "8 camere",
+       "Giardino all'italiana",
+       "Piscina privata"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "osteria",
+   "side": "left",
+   "image": "img/feature-osteria.webp",
+   "alt": "L'Osteria 1126 illuminata di sera",
+   "kicker": "Osteria 1126",
+   "title": "La cena, senza prendere la macchina.",
+   "text": "Cucina toscana con i vini e l'olio della fattoria. A pranzo dalle 12:30 alle 14:15, a cena dalle 19:30 alle 21:45. Chiuso il martedì."
+  },
+  {
+   "id": "piscina",
+   "side": "right",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina di Cinciano al tramonto",
+   "kicker": "La piscina",
+   "title": "Acqua, silenzio, colline.",
+   "text": "La piscina della tenuta è aperta agli ospiti di camere, appartamenti e suite."
+  }
+ ],
+ "services": {
+  "script": "Esperienze",
+  "kicker": "Le giornate a Cinciano",
+  "title": "Dalla cantina\nalla tavola.",
+  "text": "Quello che si può fare qui, senza allontanarsi dal borgo.",
+  "slides": [
+   {
+    "image": "img/slide-cantina.webp",
+    "alt": "Le grandi botti nella cantina a volta",
+    "kicker": "In cantina",
+    "title": "Visite e degustazioni",
+    "text": "Tra le botti, con chi il vino lo fa. Poi si assaggia.",
+    "details": [
+     "Su prenotazione"
+    ]
+   },
+   {
+    "image": "img/slide-winebar.webp",
+    "alt": "Due calici, uno bianco e uno rosso, davanti all'edera",
+    "kicker": "Tutti i giorni",
+    "title": "Il Winebar",
+    "text": "Aperto dalle 11:30 alle 13:00 e dalle 14:00 alle 20:30.",
+    "details": [
+     "11:30 - 13:00",
+     "14:00 - 20:30"
+    ]
+   },
+   {
+    "image": "img/slide-matrimoni.webp",
+    "alt": "Una tavola apparecchiata in terrazza con vista sulle colline",
+    "kicker": "Nel borgo",
+    "title": "Matrimoni ed eventi",
+    "text": "Tre terrazze, il giardino all'italiana e una vista che fa da scenografia.",
+    "details": [
+     "Su richiesta"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Osteria 1126",
+     "value": "Chiusa il martedì",
+     "text": "Pranzo 12:30 - 14:15, cena 19:30 - 21:45. Tel. 0577 932240."
+    },
+    {
+     "label": "Winebar",
+     "value": "11:30 - 20:30",
+     "text": "Pausa dalle 13:00 alle 14:00."
+    },
+    {
+     "label": "Visite in cantina",
+     "value": "Su prenotazione",
+     "text": "Scrivete a wine@cinciano.it."
+    },
+    {
+     "label": "Reception",
+     "value": "reception@cinciano.it",
+     "text": "Per camere, appartamenti e richieste particolari."
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "vigne",
+  "number": "24",
+  "unit": "ettari",
+  "kicker": "Vino e olio",
+  "title": "Vigne, ulivi e boschi, coltivati con rispetto.",
+  "text": "La tenuta si estende per 150 ettari: 24 di vigna, soprattutto Sangiovese, e 40 di oliveto con circa 12.000 piante. L'uva si raccoglie a mano. La cantina ha la certificazione di sostenibilità Equalitas.",
+  "main": "img/trail-main.webp",
+  "main_alt": "Cinciano dall'alto, tra gli ulivi e le vigne",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "I vini della Fattoria di Cinciano"
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Nel mezzo della Toscana.",
+  "text": "Siamo a pochi minuti da Poggibonsi, tra Siena e Firenze. Distanze indicative.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   10,
+   20,
+   40
+  ],
+  "stops": [
+   {
+    "name": "Poggibonsi",
+    "short": "Poggibonsi",
+    "distance": "6 km circa",
+    "type": "In paese",
+    "text": "Negozi, stazione e il raccordo Siena-Firenze.",
+    "lat": 43.4693,
+    "lng": 11.1478
+   },
+   {
+    "name": "Castellina in Chianti",
+    "short": "Castellina",
+    "distance": "15 km circa",
+    "type": "Chianti",
+    "text": "Il borgo, la rocca e le strade tra le vigne.",
+    "lat": 43.47,
+    "lng": 11.288
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "18 km circa",
+    "type": "Città delle torri",
+    "text": "Le torri medievali sopra le colline.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "20 km circa",
+    "type": "Borgo fortificato",
+    "text": "La cerchia di mura sulla Via Francigena.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "30 km circa",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo e il Duomo.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "40 km circa",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "La terrazza al tramonto con un tavolo in ferro",
+  "title": "Vi aspettiamo a Cinciano.",
+  "text": "Scriveteci o chiamateci per camere, cene e degustazioni.",
+  "dock_title": "La reception vi risponde di persona."
+ }
+}

@@ -1,0 +1,32 @@
+@font-face { font-family: "Spectral"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/spectral-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Spectral"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/spectral-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Spectral"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/spectral-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Spectral"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/spectral-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Mulish"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/mulish-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Mulish"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/mulish-latin-500-normal.woff2") format("woff2"); }
+:root {
+  --ink: #202f32;
+  --brown: #365358;
+  --brown-hover: #24444a;
+  --deep: #1c353a;
+  --story: #182d31;
+  --night: #101f21;
+  --panel-deep: #15272b;
+  --cream: #f5eee2;
+  --paper: #fcf9f3;
+  --sand: #efe9dd;
+  --wheat: #e2dfd4;
+  --ochre: #dfae62;
+  --ochre-soft: #e9c894;
+  --on-ochre: #142529;
+  --muted: #646c6a;
+  --muted-soft: #808581;
+  --line: rgba(32, 47, 50, 0.16);
+  --line-light: rgba(245, 238, 226, 0.18);
+  --rule: #ab905b;
+  --font-display: "Spectral", Georgia, serif;
+  --font-body: "Mulish", Arial, sans-serif;
+}
+
+/* nomi lunghi (Monteriggioni) dentro il pannello dei dintorni */
+.nb-around__name { font-size: clamp(30px, 3.1vw, 46px); }

@@ -1,0 +1,32 @@
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/playfair-display-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/playfair-display-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/playfair-display-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Playfair Display"; font-style: italic; font-weight: 500; font-display: swap; src: url("fonts/playfair-display-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/source-sans-3-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/source-sans-3-latin-500-normal.woff2") format("woff2"); }
+:root {
+  --ink: #3e2417;
+  --brown: #68402c;
+  --brown-hover: #5b2f1a;
+  --deep: #472514;
+  --story: #3c1f11;
+  --night: #29150c;
+  --panel-deep: #351b0f;
+  --cream: #f5eee2;
+  --paper: #fcf9f3;
+  --sand: #f0e8dc;
+  --wheat: #e7ddd0;
+  --ochre: #e59a45;
+  --ochre-soft: #edba81;
+  --on-ochre: #321a0e;
+  --muted: #796558;
+  --muted-soft: #907f72;
+  --line: rgba(62, 36, 23, 0.16);
+  --line-light: rgba(245, 238, 226, 0.18);
+  --rule: #be7c39;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Source Sans 3", Arial, sans-serif;
+}
+
+/* nomi lunghi (Monteriggioni) dentro il pannello dei dintorni */
+.nb-around__name { font-size: clamp(30px, 3.1vw, 46px); }

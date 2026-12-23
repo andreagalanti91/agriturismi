@@ -1,0 +1,340 @@
+{
+ "seo_title": "Palazzo alle Mura | Appartamenti a Staggia Senese, tra Siena e Firenze",
+ "seo_description": "Sei appartamenti in un palazzo di inizio Novecento, a ridosso delle mura del castello di Staggia Senese. A 16 km da Siena.",
+ "brand": {
+  "prefix": "",
+  "name": "Palazzo alle Mura",
+  "short": "Palazzo alle Mura",
+  "cin": "IT052022B4G4338C8N",
+  "vat": "00866230527",
+  "logo": "logo.png",
+  "logo_mode": "wordmark",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+390577905125",
+  "phone_display": "+39 0577 905125",
+  "phone2": "+393338195306",
+  "phone2_display": "+39 333 819 5306",
+  "email": "info@palazzoallemura.it",
+  "address": [
+   "Via Romana 4, Staggia Senese",
+   "53036 Poggibonsi (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.4176,
+  "lng": 11.1812,
+  "social": []
+ },
+ "nav": [
+  {
+   "label": "Appartamenti",
+   "href": "#alloggi"
+  },
+  {
+   "label": "Servizi",
+   "href": "#servizi"
+  },
+  {
+   "label": "Il castello",
+   "href": "#castello"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Appartamenti",
+   "Staggia Senese · Siena"
+  ],
+  "title": "Dormire a ridosso\ndelle mura.",
+  "intro": "Sei appartamenti in un palazzo di inizio Novecento, accanto alla cinta del castello di Staggia. Siena è a 16 km.",
+  "cta": {
+   "label": "Scopri gli appartamenti",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Da 1 a 6 posti letto",
+   "Aria condizionata e Wi-Fi",
+   "Siena 16 km"
+  ]
+ },
+ "story": {
+  "ghost": "STAGGIA",
+  "number": "01",
+  "kicker": "Il palazzo",
+  "title": "Un palazzo del\nprimo Novecento,\n*mura del 1372.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "La facciata in pietra di Palazzo alle Mura",
+   "caption": "Il palazzo"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "La sala con le travi, i gradini in pietra e i mobili in legno",
+   "caption": "Pietra e travi"
+  },
+  "subkicker": "Un paese-fortezza",
+  "text": [
+   "Palazzo alle Mura è un edificio di inizio Novecento, costruito a ridosso della cinta muraria del castello di Staggia Senese. Il borgo è uno degli esempi meglio conservati di paese-fortezza della zona: le mura del 1372, il cassero con due torrioni cilindrici e l'alta torre quadrata nel centro. Dentro, cotto, pietra a vista e letti in ferro."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire a Palazzo alle Mura",
+  "title": "Sei appartamenti, sei città toscane.",
+  "lead": "Tutti hanno angolo cottura, aria condizionata e riscaldamento autonomi, TV, cassaforte e Wi-Fi gratuito.",
+  "tabs": [
+   {
+    "label": "In coppia",
+    "items": [
+     {
+      "image": "img/stay-firenze.webp",
+      "alt": "Camera con letto in ferro battuto e luce calda",
+      "meta": "Miniappartamento · 20 mq",
+      "name": "Firenze",
+      "guests": "1 + 1 posti letto",
+      "text": "Al piano terra, letto alla francese e bagno con doccia.",
+      "details": [
+       "Da 40 € a notte"
+      ]
+     },
+     {
+      "image": "img/stay-chianti.webp",
+      "alt": "Zona notte separata da un muro a mezza altezza",
+      "meta": "Monolocale · 35 mq",
+      "name": "Chianti",
+      "guests": "2 + 1 posti letto",
+      "text": "Al primo piano, con zona notte separata da un muro a mezza altezza.",
+      "details": [
+       "Da 60 € a notte"
+      ]
+     },
+     {
+      "image": "img/stay-monteriggioni.webp",
+      "alt": "Letto matrimoniale con testiera in ferro",
+      "meta": "Monolocale · 38 mq",
+      "name": "Monteriggioni",
+      "guests": "2 + 1 posti letto",
+      "text": "Al primo piano, ingresso sulla zona giorno e divano letto.",
+      "details": [
+       "Primo piano"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "In famiglia",
+    "items": [
+     {
+      "image": "img/stay-siena.webp",
+      "alt": "La cucina con il tavolo in legno e i fiori",
+      "meta": "Bilocale · 50 mq",
+      "name": "Siena",
+      "guests": "2 + 2 posti letto",
+      "text": "Al piano terra, soggiorno pranzo e una camera.",
+      "details": [
+       "Da 90 € a notte"
+      ]
+     },
+     {
+      "image": "img/stay-volterra.webp",
+      "alt": "Il soggiorno con il divano blu",
+      "meta": "Bilocale · 45 mq",
+      "name": "Volterra",
+      "guests": "2 + 2 posti letto",
+      "text": "Al primo piano, soggiorno pranzo con divano letto e una camera.",
+      "details": [
+       "Primo piano"
+      ]
+     },
+     {
+      "image": "img/stay-sangimignano.webp",
+      "alt": "L'ampio soggiorno con il tavolo da pranzo e i divani",
+      "meta": "Trilocale · 65 mq",
+      "name": "San Gimignano",
+      "guests": "4 + 2 posti letto",
+      "text": "Al primo piano, due camere e due bagni.",
+      "details": [
+       "Da 120 € a notte"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "camino",
+   "side": "left",
+   "image": "img/feature-camino.webp",
+   "alt": "Il caminetto acceso nella sala comune con le pareti in pietra",
+   "kicker": "La hall",
+   "title": "Il fuoco acceso, la pietra a vista.",
+   "text": "Dalla hall interna si vedono ancora le mura medievali. D'inverno si accende il camino."
+  }
+ ],
+ "services": {
+  "script": "Servizi",
+  "kicker": "Ospitalità a Palazzo alle Mura",
+  "title": "Tutto a piedi,\nappena usciti dal portone.",
+  "text": "Supermercato, ristorante pizzeria, banca, bar, gelateria e farmacia sono a pochi metri.",
+  "slides": [
+   {
+    "image": "img/slide-cucina.webp",
+    "alt": "Tavolo e angolo cottura di un appartamento",
+    "kicker": "In ogni appartamento",
+    "title": "Cucina e autonomia",
+    "text": "Angolo cottura, clima e riscaldamento autonomi, cassaforte e TV.",
+    "details": [
+     "Aria condizionata",
+     "Wi-Fi gratuito"
+    ]
+   },
+   {
+    "image": "img/slide-hall.webp",
+    "alt": "L'ingresso con la scala in pietra e la ringhiera in ferro",
+    "kicker": "L'ingresso",
+    "title": "La scala in pietra",
+    "text": "Gli appartamenti sono al piano terra, al primo e al secondo piano.",
+    "details": [
+     "Pavimenti in cotto"
+    ]
+   },
+   {
+    "image": "img/slide-borgo.webp",
+    "alt": "L'antica fonte in pietra di Staggia",
+    "kicker": "Nel borgo",
+    "title": "La fonte e le mura",
+    "text": "Una passeggiata intorno alla cinta, tra fonti, porte e orti.",
+    "details": [
+     "Appena fuori dal portone"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Check-in",
+     "value": "15:00 - 19:00",
+     "text": ""
+    },
+    {
+     "label": "Check-out",
+     "value": "8:30 - 10:30",
+     "text": ""
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "Gratuito",
+     "text": "In tutti gli appartamenti."
+    },
+    {
+     "label": "Clima",
+     "value": "Autonomo",
+     "text": "Aria condizionata e riscaldamento in ogni appartamento."
+    },
+    {
+     "label": "Piscine",
+     "value": "A 5 km",
+     "text": "Nella zona anche tennis, golf, cavallo, bicicletta e pesca sportiva."
+    }
+   ]
+  }
+ },
+ "trail": {
+  "id": "castello",
+  "number": "1372",
+  "unit": "",
+  "kicker": "Il castello di Staggia",
+  "title": "Due torrioni e una torre altissima.",
+  "text": "Staggia era una fortezza sulla vecchia Via Francigena, contesa fra la Firenze guelfa e la Siena ghibellina. Le mura e il cassero sono ancora lì, a due passi dalla vostra porta.",
+  "main": "img/trail-main.webp",
+  "main_alt": "Il castello di Staggia con i torrioni cilindrici",
+  "detail": "img/trail-detail.webp",
+  "detail_alt": "Una porta ad arco nelle mura coperte di verde"
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Tra Siena e Firenze.",
+  "text": "A 2 km dal raccordo che collega Firenze e Siena.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   5,
+   15,
+   40
+  ],
+  "stops": [
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "6 km",
+    "type": "Borgo fortificato",
+    "text": "La cerchia di mura e torri sulla Via Francigena.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "Castellina in Chianti",
+    "short": "Castellina",
+    "distance": "14 km",
+    "type": "Chianti",
+    "text": "Cantine, fattorie e strade tra le vigne.",
+    "lat": 43.47,
+    "lng": 11.288
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "16 km",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e le contrade.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "18 km",
+    "type": "Città delle torri",
+    "text": "Le torri medievali sopra le colline.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "31 km",
+    "type": "Città etrusca",
+    "text": "Mura, musei e alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "46 km",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Le mura e la torre di Staggia sopra i tetti del borgo",
+  "title": "Vi aspettiamo a Staggia.",
+  "text": "Scriveteci o chiamateci per date e disponibilità.",
+  "dock_title": "Vi rispondiamo di persona."
+ }
+}

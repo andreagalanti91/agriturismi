@@ -1,0 +1,376 @@
+{
+ "seo_title": "Podere Il Pino | Agriturismo con piscina e vista su San Gimignano",
+ "seo_description": "Dodici alloggi tra appartamenti, villette e una villa, con piscina 18 x 8 e vista sulle torri di San Gimignano. Poggibonsi, Toscana.",
+ "brand": {
+  "prefix": "",
+  "name": "Podere Il Pino",
+  "short": "Il Pino",
+  "vat": "00913270526",
+  "legal_name": "Il Pino Sas di Lapucci T. & C.",
+  "logo": "logo.png",
+  "logo_mode": "wordmark",
+  "favicon": "logo.png"
+ },
+ "contact": {
+  "phone": "+390577980700",
+  "phone_display": "+39 0577 980700",
+  "phone2": "+393357082113",
+  "phone2_display": "+39 335 708 2113",
+  "email": "info@podereilpino.it",
+  "address": [
+   "Località Il Pino 5",
+   "53036 Poggibonsi (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.446789,
+  "lng": 11.116714,
+  "social": []
+ },
+ "booking": {
+  "url": "https://www.podereilpino.it/it-siena-toscana/booking.asp",
+  "label": "Prenota",
+  "cta": "Verifica disponibilità"
+ },
+ "nav": [
+  {
+   "label": "Gli alloggi",
+   "href": "#alloggi"
+  },
+  {
+   "label": "La piscina",
+   "href": "#piscina"
+  },
+  {
+   "label": "Servizi",
+   "href": "#servizi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Appartamenti e ville",
+   "Tra Poggibonsi e San Gimignano"
+  ],
+  "title": "La piscina, le colline,\nle torri all'orizzonte.",
+  "intro": "Dodici alloggi in un podere tra vigne e ulivi, con vista su San Gimignano.",
+  "cta": {
+   "label": "Scopri gli alloggi",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Piscina 18 × 8 m",
+   "Da 2 a 12 persone",
+   "San Gimignano 7 km"
+  ]
+ },
+ "story": {
+  "ghost": "IL PINO",
+  "number": "01",
+  "kicker": "Il podere",
+  "title": "Un podere\ndi pietra,\n*tra lavanda e ulivi.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "Il casale in pietra con i tavoli in giardino e la lavanda",
+   "caption": "Il casale"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "Le torri di San Gimignano viste dal podere",
+   "caption": "San Gimignano, da qui"
+  },
+  "subkicker": "Il posto",
+  "text": [
+   "Podere Il Pino è un gruppo di casali in pietra tra Poggibonsi e San Gimignano, circondato da vigneti e uliveti. Dal giardino si vedono le torri. Dentro, cotto e travi, cucine complete e colori caldi; fuori, pergole, prati e un tavolo all'aperto."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire al Pino",
+  "title": "Dodici alloggi, dalla coppia alla grande famiglia.",
+  "lead": "Otto appartamenti, tre villette e una villa con giardino privato. Biancheria, Wi-Fi e cassaforte sono sempre inclusi.",
+  "tabs": [
+   {
+    "label": "Appartamenti",
+    "items": [
+     {
+      "image": "img/stay-1.webp",
+      "alt": "Il soggiorno con il divano rosso e il tavolo",
+      "meta": "Appartamento",
+      "name": "Appartamento 1",
+      "guests": "3 + 2 posti letto",
+      "details": [
+       "Cucina",
+       "Giardino o terrazza"
+      ]
+     },
+     {
+      "image": "img/stay-2.webp",
+      "alt": "Camera matrimoniale con travi e armadio giallo",
+      "meta": "Appartamento",
+      "name": "Appartamenti 2 e 4",
+      "guests": "2 + 2 posti letto",
+      "details": [
+       "Cucina",
+       "Giardino o terrazza"
+      ]
+     },
+     {
+      "image": "img/stay-3.webp",
+      "alt": "Il soggiorno con il divano e la cucina a vista",
+      "meta": "Appartamento",
+      "name": "Appartamenti 3 e 8",
+      "guests": "4 + 3 posti letto",
+      "details": [
+       "Cucina",
+       "Per famiglie"
+      ]
+     },
+     {
+      "image": "img/stay-5.webp",
+      "alt": "Il soggiorno con il divano verde",
+      "meta": "Appartamento · primo piano",
+      "name": "Appartamento 5",
+      "guests": "2 + 3 posti letto",
+      "details": [
+       "Cucina",
+       "Primo piano"
+      ]
+     },
+     {
+      "image": "img/stay-6.webp",
+      "alt": "Il soggiorno luminoso con il tappeto e la finestra sul verde",
+      "meta": "Appartamento con terrazza",
+      "name": "Appartamenti 6 e 7",
+      "guests": "Da 2 a 7 posti letto",
+      "text": "Con la terrazza che guarda le torri di San Gimignano.",
+      "details": [
+       "Terrazza panoramica"
+      ]
+     }
+    ]
+   },
+   {
+    "label": "Villa e villette",
+    "items": [
+     {
+      "image": "img/stay-villa.webp",
+      "alt": "La villa con il portico e il prato privato",
+      "meta": "Villa · 5 camere",
+      "name": "Villa 9",
+      "guests": "10 + 2 posti letto",
+      "text": "Cinque camere e un grande giardino, solo per voi.",
+      "details": [
+       "Giardino privato"
+      ]
+     },
+     {
+      "image": "img/stay-villetta.webp",
+      "alt": "La villetta con il tavolo in giardino",
+      "meta": "Villetta",
+      "name": "Villetta 10",
+      "guests": "3 + 3 posti letto",
+      "details": [
+       "Giardino"
+      ]
+     },
+     {
+      "image": "img/stay-villetta-11.webp",
+      "alt": "La facciata con la vetrata ad arco e la lavanda",
+      "meta": "Villetta",
+      "name": "Villette 11 e 12",
+      "guests": "Da 3 a 7 posti letto",
+      "details": [
+       "Giardino"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "La piscina con il prato, le sdraio e gli ombrelloni",
+   "kicker": "La piscina",
+   "title": "Diciotto metri per otto.",
+   "text": "Intorno c'è la vegetazione profumata del podere, un solarium con le sdraio e una vista lunga sulle colline."
+  }
+ ],
+ "services": {
+  "script": "Servizi",
+  "kicker": "Ospitalità al Pino",
+  "title": "Voi pensate\nal programma.",
+  "text": "Al resto pensiamo noi: biancheria, consigli, e qualche buona idea per la giornata.",
+  "slides": [
+   {
+    "image": "img/slide-vino.webp",
+    "alt": "Una bottiglia di vino e i calici sul tavolo della cucina",
+    "kicker": "Su richiesta",
+    "title": "Degustazioni e lezioni di cucina",
+    "text": "Vino, olio e ricette toscane, con chi le prepara tutti i giorni.",
+    "details": [
+     "Su richiesta"
+    ]
+   },
+   {
+    "image": "img/slide-pergola.webp",
+    "alt": "La pergola tra la lavanda e gli ulivi",
+    "kicker": "All'aperto",
+    "title": "Pergole e barbecue",
+    "text": "Un tavolo all'ombra e la griglia, per cene che finiscono tardi.",
+    "details": [
+     "Incluso"
+    ]
+   },
+   {
+    "image": "img/slide-lavanda.webp",
+    "alt": "Il campo di lavanda in fiore",
+    "kicker": "Nei dintorni",
+    "title": "Bici, tour, mongolfiera",
+    "text": "Noleggio biciclette, autista, escursioni guidate e voli sulle colline.",
+    "details": [
+     "Su richiesta"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Inclusi",
+     "value": "Wi-Fi, biancheria, TV sat",
+     "text": "Anche solarium, parcheggio privato, barbecue e cassaforte."
+    },
+    {
+     "label": "Animali",
+     "value": "Ammessi",
+     "text": "Cani e gatti, se educati."
+    },
+    {
+     "label": "Bambini",
+     "value": "Culla e seggiolone",
+     "text": "Culla 25 €, seggiolone 10 €. Babysitter 20 € l'ora."
+    },
+    {
+     "label": "Lavanderia",
+     "value": "3 €",
+     "text": "Su richiesta."
+    },
+    {
+     "label": "Matrimoni ed eventi",
+     "value": "Su richiesta",
+     "text": "Scriveteci per organizzare la vostra festa."
+    }
+   ]
+  }
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Tutta la Toscana, in giornata.",
+  "text": "Le distanze sono in auto, dal podere.",
+  "panel_title": "Sei tappe da non perdere",
+  "rings": [
+   7,
+   15,
+   36
+  ],
+  "stops": [
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "7 km",
+    "type": "Città delle torri",
+    "text": "Delle 76 torri di un tempo ne restano 13. Bastano a riconoscerla da lontano.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Certaldo",
+    "short": "Certaldo",
+    "distance": "14 km",
+    "type": "Borgo medievale",
+    "text": "Il paese di Boccaccio, tutto in mattoni rossi.",
+    "lat": 43.5478,
+    "lng": 11.0411
+   },
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "15 km",
+    "type": "Borgo fortificato",
+    "text": "Le mura e le torri sulla Via Francigena.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "32 km",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e le contrade.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "36 km",
+    "type": "Città etrusca",
+    "text": "Mura antiche e botteghe dell'alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "50 km",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "reviews": {
+  "kicker": "Dal libro degli ospiti",
+  "title": "Chi è già stato qui.",
+  "items": [
+   {
+    "source": "Libro degli ospiti",
+    "text": "Grazie per l'ospitalità, il soggiorno è stato magnifico e abbiamo goduto appieno della bellezza del luogo.",
+    "author": "Giulia, Italia",
+    "date": "novembre 2012"
+   },
+   {
+    "source": "Libro degli ospiti",
+    "text": "Pleasant stay, nice accomodation and fantastic pool!",
+    "author": "Jacques, Belgio",
+    "date": "agosto 2012"
+   },
+   {
+    "source": "Libro degli ospiti",
+    "text": "Location was central and very good to get to other Tuscany towns.",
+    "author": "Robert",
+    "date": "settembre 2012"
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "La piscina al tramonto con le sdraio e i vasi fioriti",
+  "title": "Vi aspettiamo al Pino.",
+  "text": "Scriveteci o chiamateci per date e disponibilità.",
+  "dock_title": "Vi rispondiamo di persona."
+ }
+}

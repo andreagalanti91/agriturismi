@@ -1,0 +1,290 @@
+{
+ "seo_title": "La Francigena | Casa vacanze con piscina a Staggia Senese",
+ "seo_description": "Palazzina del Settecento a Staggia Senese, tra Siena e Firenze: tre appartamenti e una camera, grande giardino, piscina. Aperta tutto l'anno.",
+ "brand": {
+  "prefix": "Casa vacanze",
+  "name": "La Francigena",
+  "short": "La Francigena",
+  "legal_name": "La Francigena di Targi Gabbriella"
+ },
+ "contact": {
+  "phone": "+390577931001",
+  "phone_display": "+39 0577 931001",
+  "phone2": "+393313146241",
+  "phone2_display": "+39 331 314 6241 (Gabbriella)",
+  "email": "infofrancigena@gmail.com",
+  "address": [
+   "Via Romana 1-3",
+   "53036 Staggia Senese (SI)",
+   "Toscana, Italia"
+  ],
+  "lat": 43.4179,
+  "lng": 11.1818,
+  "social": []
+ },
+ "nav": [
+  {
+   "label": "Appartamenti",
+   "href": "#alloggi"
+  },
+  {
+   "label": "Piscina",
+   "href": "#piscina"
+  },
+  {
+   "label": "Servizi",
+   "href": "#servizi"
+  },
+  {
+   "label": "Dintorni",
+   "href": "#dintorni"
+  },
+  {
+   "label": "Contatti",
+   "href": "#contatti"
+  }
+ ],
+ "hero": {
+  "image": "img/hero.webp",
+  "label": [
+   "Casa vacanze",
+   "Staggia Senese · Siena"
+  ],
+  "title": "Una casa del Settecento,\nnel cuore della Toscana.",
+  "intro": "Tre appartamenti e una camera in una palazzina di famiglia, con un grande giardino e la piscina.",
+  "cta": {
+   "label": "Scopri gli appartamenti",
+   "href": "#alloggi"
+  },
+  "pillars": [
+   "Piscina 7 × 14 m",
+   "Wi-Fi e parcheggio gratuiti",
+   "Aperti tutto l'anno"
+  ]
+ },
+ "story": {
+  "ghost": "FRANCIGENA",
+  "number": "01",
+  "kicker": "La casa",
+  "title": "Una palazzina\ndel 1700,\n*curata nei dettagli.*",
+  "main": {
+   "src": "img/story-main.webp",
+   "alt": "Il soggiorno e la cucina di un appartamento visti attraverso l'arco in mattoni",
+   "caption": "L'appartamento Zia Franca"
+  },
+  "aerial": {
+   "src": "img/story-detail.webp",
+   "alt": "L'ingresso con tavolino e panchina all'aperto",
+   "caption": "Lo spazio all'aperto di Gaia"
+  },
+  "subkicker": "La nostra famiglia",
+  "text": [
+   "La palazzina risale alla seconda metà del Settecento ed è stata ristrutturata con cura, rispettando il più possibile il disegno originale. Gli arredi sono antichi e in stile, le cucine ben attrezzate, i caminetti veri. Ogni alloggio porta il nome di una donna della nostra famiglia. Noi proprietari viviamo qui, e possiamo seguirvi di persona."
+  ]
+ },
+ "stays": {
+  "kicker": "Dormire a La Francigena",
+  "title": "Tre appartamenti e una camera.",
+  "lead": "Quattro alloggi con i nomi delle donne di casa. Tutti gli ospiti hanno a disposizione il giardino e la piscina.",
+  "tabs": [
+   {
+    "label": "Alloggi",
+    "items": [
+     {
+      "image": "img/stay-margherita.webp",
+      "alt": "Il soggiorno di Margherita con il tavolo e il divano",
+      "meta": "Appartamento",
+      "name": "Margherita",
+      "text": "Una camera matrimoniale e una tripla, soggiorno con divano letto e caminetto.",
+      "details": [
+       "Cucinotto",
+       "Bagno con doccia",
+       "Caminetto"
+      ]
+     },
+     {
+      "image": "img/stay-elena.webp",
+      "alt": "La camera di Elena con il letto in ferro e il soffitto in mattoni",
+      "meta": "Appartamento",
+      "name": "Elena",
+      "text": "Una camera matrimoniale e una doppia, soggiorno con divano letto e caminetto.",
+      "details": [
+       "Cucina abitabile",
+       "Resede privata",
+       "Caminetto"
+      ]
+     },
+     {
+      "image": "img/stay-franca.webp",
+      "alt": "Il soggiorno di Zia Franca con travi a vista e divano rosso",
+      "meta": "Appartamento",
+      "name": "Zia Franca",
+      "text": "Una camera matrimoniale e una doppia, soggiorno con divano letto.",
+      "details": [
+       "Cucina abitabile",
+       "Terrazzo esterno"
+      ]
+     },
+     {
+      "image": "img/stay-gaia.webp",
+      "alt": "La camera Gaia con letto matrimoniale e arco in mattoni",
+      "meta": "Camera con bagno",
+      "name": "Gaia",
+      "text": "Una matrimoniale indipendente, con il suo caminetto.",
+      "details": [
+       "Bagno con doccia",
+       "Resede privata",
+       "Caminetto"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "piscina",
+   "side": "left",
+   "image": "img/feature-piscina.webp",
+   "alt": "Il giardino con la piscina, gli ombrelloni e i tavoli",
+   "kicker": "La piscina",
+   "title": "Un grande giardino, e l'acqua in mezzo.",
+   "text": "La piscina misura 7 metri per 14 ed è a disposizione degli ospiti. Intorno, un solarium con tavoli, sedie, lettini e ombrelloni. Apre a fine aprile, tempo permettendo, e resta aperta per tutta l'estate."
+  }
+ ],
+ "services": {
+  "script": "Servizi",
+  "kicker": "Ospitalità a La Francigena",
+  "title": "Come a casa,\nma in vacanza.",
+  "text": "Cucine attrezzate, caminetti, Wi-Fi e una sala per la colazione, per chi la desidera.",
+  "slides": [
+   {
+    "image": "img/slide-cucina.webp",
+    "alt": "La cucina di un appartamento con il tavolo apparecchiato alla luce",
+    "kicker": "In appartamento",
+    "title": "Cucine vere",
+    "text": "Ben attrezzate, per chi ama fare la spesa al mercato e cenare in casa.",
+    "details": [
+     "Cucina o cucinotto"
+    ]
+   },
+   {
+    "image": "img/slide-camino.webp",
+    "alt": "Il grande caminetto in mattoni con la mensola in legno",
+    "kicker": "D'inverno",
+    "title": "Il caminetto",
+    "text": "La casa è aperta tutto l'anno, e quasi ogni alloggio ha il suo camino.",
+    "details": [
+     "Aperti tutto l'anno"
+    ]
+   },
+   {
+    "image": "img/slide-colazione.webp",
+    "alt": "La sala da pranzo con il tavolo tondo e la vista sul verde",
+    "kicker": "Su richiesta",
+    "title": "La colazione",
+    "text": "Una sala dedicata, a disposizione di tutti gli ospiti che la richiedono.",
+    "details": [
+     "Su richiesta"
+    ]
+   }
+  ],
+  "info": {
+   "title": "Info e dettagli",
+   "text": "Quello che serve sapere prima di partire.",
+   "link_label": "Tutti i servizi",
+   "items": [
+    {
+     "label": "Piscina",
+     "value": "Da fine aprile",
+     "text": "7 × 14 metri, profondità da 1,2 a 2,2 metri. Solarium con lettini e ombrelloni."
+    },
+    {
+     "label": "Parcheggio",
+     "value": "Gratuito",
+     "text": "All'aperto, con copertura."
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "In tutti gli alloggi",
+     "text": ""
+    },
+    {
+     "label": "Colazione",
+     "value": "Su richiesta",
+     "text": "Nella sala dedicata."
+    },
+    {
+     "label": "Apertura",
+     "value": "Tutto l'anno",
+     "text": ""
+    }
+   ]
+  }
+ },
+ "around": {
+  "kicker": "Nei dintorni",
+  "title": "Al centro di tutto.",
+  "text": "Staggia Senese è un borgo fortificato tra Siena e Firenze, attraversato un tempo dalla Via Francigena. Distanze indicative, in auto.",
+  "panel_title": "Cinque tappe da non perdere",
+  "rings": [
+   5,
+   15,
+   40
+  ],
+  "stops": [
+   {
+    "name": "Monteriggioni",
+    "short": "Monteriggioni",
+    "distance": "6 km",
+    "type": "Borgo fortificato",
+    "text": "La cerchia di mura e torri, una delle tappe della Via Francigena.",
+    "lat": 43.3908,
+    "lng": 11.2237
+   },
+   {
+    "name": "Siena",
+    "short": "Siena",
+    "distance": "16 km",
+    "type": "Città d'arte",
+    "text": "Piazza del Campo, il Duomo e i vicoli delle contrade.",
+    "lat": 43.3188,
+    "lng": 11.3308
+   },
+   {
+    "name": "San Gimignano",
+    "short": "San Gimignano",
+    "distance": "18 km",
+    "type": "Patrimonio Unesco",
+    "text": "Le torri medievali sopra le colline.",
+    "lat": 43.4677,
+    "lng": 11.0432
+   },
+   {
+    "name": "Volterra",
+    "short": "Volterra",
+    "distance": "31 km",
+    "type": "Città etrusca",
+    "text": "Mura antiche e botteghe dell'alabastro.",
+    "lat": 43.4023,
+    "lng": 10.8608
+   },
+   {
+    "name": "Firenze",
+    "short": "Firenze",
+    "distance": "46 km",
+    "type": "Città d'arte",
+    "text": "I grandi musei, in giornata.",
+    "lat": 43.7696,
+    "lng": 11.2558
+   }
+  ]
+ },
+ "contact_section": {
+  "image": "img/contact.webp",
+  "alt": "Il soggiorno con il divano e la luce calda della lampada",
+  "title": "Vi aspettiamo a Staggia.",
+  "text": "Scriveteci o chiamateci per date e disponibilità.",
+  "dock_title": "Gabbriella e Marco vi rispondono di persona."
+ }
+}
