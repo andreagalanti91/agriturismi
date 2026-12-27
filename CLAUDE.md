@@ -74,6 +74,10 @@ verso pagine non realizzate sono disabilitate. Schema in
 `static-previews/README.md`. `build:pages` le pubblica accanto agli altri
 clienti, a `/agriturismi/<id>/`.
 
+Le cartelle con `dolcevita.json` usano invece il design del sito Dolcevita e si
+generano con `python3 static-previews/build_dolcevita.py`: schema in
+`static-previews/README-dolcevita.md`.
+
 ## Comandi
 
 ```bash

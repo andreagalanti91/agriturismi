@@ -1,0 +1,118 @@
+{
+ "nome": "Le Camerine di Silvia",
+ "sigla": "CS",
+ "comune": "Siena",
+ "palette": "rosa",
+ "font": "newsreader",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Affittacamere",
+ "hero": {
+  "foto": [
+   "03",
+   "Il tramonto dalle Camerine di Silvia"
+  ],
+  "t": "Bomboniere *con giardino*",
+  "p": "Camere piccole e curate nel centro di Siena, a casa di una famiglia, quattro gatti e un cane."
+ },
+ "casa": {
+  "k": "La famiglia",
+  "t": "Conosciuti sui banchi *nel ’74*",
+  "p": [
+   "Siamo una coppia che si è incontrata a scuola nel 1974. Con noi lavorano i nostri figli, Leopoldo e Lucrezia. Poi ci sono quattro gatti e un piccolo cane.",
+   "L’ospitalità è un mestiere di famiglia: i genitori avevano già un albergo a Siena."
+  ],
+  "punti": [
+   "Bagno privato e TV in ogni camera",
+   "Tè, caffè e brioches compresi",
+   "Centro storico, dentro Porta San Marco"
+  ],
+  "foto": [
+   [
+    "15",
+    "Una camera con finestra"
+   ],
+   [
+    "14",
+    "Il giardino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Arredate *come bomboniere*",
+  "items": [
+   {
+    "nome": "Con vista sul verde",
+    "foto": "08",
+    "p": "Tende leggere e alberi alla finestra."
+   },
+   {
+    "nome": "Romantica",
+    "foto": "15",
+    "p": "Dettagli d’altri tempi."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Buono a sapersi",
+  "t": "Consigli *di casa*",
+  "items": [
+   [
+    "Mattina",
+    "Una vera colazione",
+    "A buffet, in un chiostro qui vicino, su prenotazione."
+   ],
+   [
+    "Auto",
+    "Porta Laterina",
+    "Un parcheggio gratuito a circa 250 metri."
+   ],
+   [
+    "In camera",
+    "Frigo e microonde",
+    "A disposizione di tutti."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "12",
+   "Una rosa del giardino"
+  ],
+  [
+   "09",
+   "Un dettaglio della casa"
+  ],
+  [
+   "17",
+   "I colori delle contrade"
+  ],
+  [
+   "05",
+   "Un libro antico"
+  ],
+  [
+   "11",
+   "Il parco"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Suonate *al grande cancello*",
+  "p": "Quello con il cedro del Libano. Ma prima scriveteci!"
+ },
+ "contatti": {
+  "tel": "+393387615052",
+  "tel_testo": "+39 338 7615052",
+  "email": "info@lecamerinedisilvia.com",
+  "indirizzo": [
+   "Via Ettore Bastianini",
+   "53100 Siena"
+  ]
+ }
+}

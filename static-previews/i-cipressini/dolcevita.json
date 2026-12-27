@@ -1,0 +1,125 @@
+{
+ "nome": "I Cipressini del Castellaccio",
+ "sigla": "CC",
+ "comune": "Castellina in Chianti",
+ "palette": "ocra",
+ "font": "newsreader",
+ "lat": 43.4697,
+ "lng": 11.2887,
+ "tipo": "Case vacanza",
+ "cin": "IT052005C24YGEYOOF",
+ "social": [
+  [
+   "Instagram",
+   "https://www.instagram.com/cipressini_del_castellaccio/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "24",
+   "La vista dal portico dei Cipressini"
+  ],
+  "t": "Aprite *gli occhi*",
+  "p": "Due case in pietra con piscina e vista, a 2 km da Castellina in Chianti."
+ },
+ "casa": {
+  "k": "Le case",
+  "t": "Sette posti, *nessun vicino*",
+  "p": [
+   "I Cipressini sono due case indipendenti nel verde del Chianti Classico, ognuna con un grande tavolo all’aperto davanti alle colline.",
+   "In tutto ospitano sette persone. Prenotandole insieme, piscina e giardino sono solo vostri."
+  ],
+  "punti": [
+   "Piscina",
+   "Tavolo all’aperto con vista",
+   "Siena a 20 km, Firenze a 30"
+  ],
+  "foto": [
+   [
+    "11",
+    "La casa in pietra"
+   ],
+   [
+    "04",
+    "La tavola in giardino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Le case",
+  "t": "Il Fienile *e il Casale*",
+  "items": [
+   {
+    "nome": "Cipressini 1",
+    "foto": "07",
+    "p": "Una grande vetrata ad arco e la cucina sotto le travi.",
+    "cat": "Fienile in pietra"
+   },
+   {
+    "nome": "Cipressini 2",
+    "foto": "17",
+    "p": "Soggiorno, camera e finestre sulla valle.",
+    "cat": "Casale"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Il posto",
+  "t": "Dalla finestra *in poi*",
+  "items": [
+   [
+    "Paese",
+    "Castellina",
+    "A 2 km, con botteghe e ristoranti."
+   ],
+   [
+    "Tavola",
+    "Prodotti freschi",
+    "Dal mercato alla vostra cucina."
+   ],
+   [
+    "Città",
+    "Arte vicina",
+    "San Gimignano a 35 km, Volterra a 50."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "18",
+   "La finestra ad arco"
+  ],
+  [
+   "25",
+   "La piscina"
+  ],
+  [
+   "06",
+   "La piscina tra i filari"
+  ],
+  [
+   "16",
+   "Una camera"
+  ],
+  [
+   "10",
+   "Il vialetto"
+  ]
+ ],
+ "chiusura": {
+  "foto": "05",
+  "t": "La finestra *è già aperta*",
+  "p": "Scriveteci: una casa o tutte e due?"
+ },
+ "contatti": {
+  "email": "info@icipressinidelcastellaccio.com",
+  "indirizzo": [
+   "53011 Castellina in Chianti (SI)"
+  ],
+  "booking": "https://maria-pia-la-scala.lodgify.com/it/"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "nome": "Villino del Grillo",
+ "sigla": "VG",
+ "comune": "San Gimignano",
+ "palette": "olivo",
+ "font": "newsreader",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Agriturismo",
+ "cin": "IT052028B5CLCDIA2S",
+ "piva": "00342050523",
+ "hero": {
+  "foto": [
+   "luoghi/san-gimignano-g",
+   "San Gimignano al tramonto"
+  ],
+  "t": "Una casa sola. *Tutta vostra*.",
+  "p": "Un appartamento indipendente nella campagna di San Gimignano, con giardino, camino e la famiglia Pierantozzi a due passi."
+ },
+ "casa": {
+  "k": "Il villino",
+  "t": "Un solo ospite *alla volta*",
+  "p": [
+   "Al Villino del Grillo c’è un solo appartamento, e quando ci siete voi non c’è nessun altro. È la scelta della famiglia Pierantozzi: pochi ospiti, seguiti bene.",
+   "La casa è in stile rustico toscano, con pavimenti in cotto e travi in legno come nelle vecchie case coloniche."
+  ],
+  "punti": [
+   "Giardino di 60 metri quadri",
+   "Camino, aria condizionata e Wi-Fi",
+   "Lavatrice a uso esclusivo"
+  ],
+  "foto": [
+   [
+    "07",
+    "Il giardino con tavolo e ombrellone"
+   ],
+   [
+    "02",
+    "Il vialetto alberato"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "La casa",
+  "t": "Tutto lo spazio *per voi*",
+  "items": [
+   {
+    "nome": "Il soggiorno",
+    "foto": "04",
+    "p": "Cucina accessoriata, smart TV e un caminetto per le sere d’inverno.",
+    "specs": "Con angolo cottura"
+   },
+   {
+    "nome": "La camera",
+    "foto": "05",
+    "p": "Si può aggiungere un letto o una culla. Il bagno ha la doccia.",
+    "specs": "Letto matrimoniale"
+   },
+   {
+    "nome": "La terrazza",
+    "foto": "13",
+    "p": "Un angolo coperto dove cominciare la giornata.",
+    "specs": "Verso il giardino"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Compreso",
+  "t": "Senza *sorprese*",
+  "items": [
+   [
+    "Nel prezzo",
+    "Consumi inclusi",
+    "Acqua, luce, gas, aria condizionata e Wi-Fi."
+   ],
+   [
+    "Con i bambini",
+    "Culla e letto in più",
+    "Basta dircelo quando prenotate."
+   ],
+   [
+    "Intorno",
+    "San Gimignano",
+    "Le torri sono lì davanti, oltre le colline."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "06",
+   "L’ingresso tra gli ulivi"
+  ],
+  [
+   "03",
+   "Le torri viste dalla campagna"
+  ],
+  [
+   "11",
+   "Le piante sul muro a secco"
+  ],
+  [
+   "00",
+   "Le colline"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/san-gimignano-g",
+  "t": "Il villino *è libero?*",
+  "p": "Scriveteci: rispondiamo entro 48 ore."
+ },
+ "contatti": {
+  "tel": "+393391472915",
+  "tel_testo": "+39 339 1472915",
+  "email": "info@villinodelgrillo.it",
+  "indirizzo": [
+   "Loc. Pulicciano 29",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

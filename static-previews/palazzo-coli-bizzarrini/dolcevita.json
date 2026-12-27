@@ -1,0 +1,140 @@
+{
+ "nome": "Palazzo Coli Bizzarrini",
+ "sigla": "CB",
+ "comune": "Siena",
+ "palette": "vino",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Residenza d’epoca",
+ "piva": "01057290528",
+ "hero": {
+  "foto": [
+   "04",
+   "Il salone dipinto con camino di Palazzo Coli Bizzarrini"
+  ],
+  "t": "Il Rinascimento *ha le chiavi pronte*",
+  "p": "Suite e appartamenti in una dimora storica nel centro di Siena."
+ },
+ "casa": {
+  "k": "Il palazzo",
+  "t": "Soffitti dipinti, *mobili veri*",
+  "p": [
+   "Palazzo Coli Bizzarrini è una residenza d’epoca nel centro di Siena. I soffitti dipinti e gli archi appartengono alla casa, non a un arredatore.",
+   "Le suite sono arredate con mobili antichi restaurati uno per uno."
+  ],
+  "punti": [
+   "Dimora storica",
+   "Wi-Fi gratuito",
+   "Prenotazione online"
+  ],
+  "foto": [
+   [
+    "03",
+    "Il soffitto a cassettoni"
+   ],
+   [
+    "01",
+    "La facciata in pietra"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Suite",
+  "t": "Pietre preziose *e grottesche*",
+  "items": [
+   {
+    "nome": "Le Grottesche",
+    "foto": "10",
+    "p": "Volte dipinte, camino e pavimento a scacchi.",
+    "cat": "Dimora storica"
+   },
+   {
+    "nome": "Gli Archi",
+    "foto": "09",
+    "p": "Un letto sotto le volte bianche.",
+    "cat": "Dimora storica"
+   },
+   {
+    "nome": "Suite Rubino",
+    "foto": "19",
+    "p": "Mobili d’epoca e toni rossi, pensata per due.",
+    "cat": "Suite",
+    "specs": "Circa 70 mq"
+   },
+   {
+    "nome": "Corniola",
+    "foto": "08",
+    "p": "Luce, travi e un soggiorno accogliente.",
+    "cat": "Appartamento"
+   },
+   {
+    "nome": "Diaspro",
+    "foto": "06",
+    "p": "Raccolto, con cucina e zona giorno.",
+    "cat": "Bilocale"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Soggiorno",
+  "t": "Siena *come i senesi*",
+  "items": [
+   [
+    "Cucina",
+    "In appartamento",
+    "Per chi resta qualche giorno in più."
+   ],
+   [
+    "Stazione",
+    "A 1,6 km",
+    "Si arriva comodi anche in treno."
+   ],
+   [
+    "Coppie",
+    "Weekend romantico",
+    "Una suite d’altri tempi, a due passi dal Campo."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "02",
+   "Un baldacchino"
+  ],
+  [
+   "05",
+   "Fiori in salone"
+  ],
+  [
+   "20",
+   "Una camera"
+  ],
+  [
+   "22",
+   "Il divano rosso"
+  ],
+  [
+   "17",
+   "Un dettaglio dei tessuti"
+  ]
+ ],
+ "chiusura": {
+  "foto": "15",
+  "t": "Quale suite *vi somiglia?*",
+  "p": "Scriveteci: vi aiutiamo a scegliere."
+ },
+ "contatti": {
+  "tel": "+393337044043",
+  "tel_testo": "+39 333 7044043",
+  "email": "info@palazzocolibizzarrini.com",
+  "indirizzo": [
+   "53100 Siena"
+  ],
+  "booking": "https://book.octorate.com/octobook/site/reservation/calendar.xhtml?codice=262003"
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "nome": "Le Canterie",
+ "sigla": "C",
+ "comune": "Radicondoli",
+ "palette": "olivo",
+ "font": "newsreader",
+ "lat": 43.26,
+ "lng": 11.04,
+ "tipo": "Agriturismo",
+ "cin": "IT052025B5U42PQ7MV",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/Agriturismo-Le-Canterie-174732589274286/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/agriturismo_le_canterie/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "09",
+   "Le Canterie dall’alto, tra olivi e vigne"
+  ],
+  "t": "Dove si coceva il pane, *ora si dorme*",
+  "p": "Un piccolo borgo biologico a Radicondoli: cinque edifici rurali, ventisette ettari di olivi, viti e alberi da frutto."
+ },
+ "casa": {
+  "k": "La fattoria",
+  "t": "Un borgo intero, *tornato in vita*",
+  "p": [
+   "Le Canterie nasce dal restauro degli edifici di un’antica azienda agricola: cinque corpi di fabbrica che conservano le forme del podere toscano.",
+   "I ventisette ettari intorno sono coltivati soltanto con metodo biologico. Il centro medievale di Radicondoli è a un passo."
+  ],
+  "punti": [
+   "Laghetto e prati",
+   "Trekking, bici e passeggiate a cavallo",
+   "Accompagnamento alle tappe della Via Francigena"
+  ],
+  "foto": [
+   [
+    "06",
+    "Il laghetto della fattoria"
+   ],
+   [
+    "10",
+    "Tavola apparecchiata all’aperto"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Ogni stanza *aveva un mestiere*",
+  "items": [
+   {
+    "nome": "Il Forno",
+    "foto": "07",
+    "p": "Qui si cocevano pane e pietanze per i contadini. Lo spazio del forno è ancora quello.",
+    "cat": "Suite",
+    "specs": "43 mq"
+   },
+   {
+    "nome": "L’Orciaia",
+    "foto": "13",
+    "p": "Il luogo dove si conservavano gli orci con l’olio prodotto in casa.",
+    "cat": "Suite"
+   },
+   {
+    "nome": "Il Fienile",
+    "foto": "16",
+    "p": "Travi alte, porta finestra e tanto silenzio.",
+    "cat": "Appartamento"
+   },
+   {
+    "nome": "Le Soffitte",
+    "foto": "18",
+    "p": "Una con letto matrimoniale e singolo, l’altra con due singoli.",
+    "cat": "Appartamento",
+    "specs": "Due camere"
+   },
+   {
+    "nome": "La Legnaia",
+    "foto": "15",
+    "p": "Una grande vetrata che guarda il profilo di Radicondoli.",
+    "cat": "Monolocale",
+    "specs": "29 mq"
+   }
+  ],
+  "lead": "Abbiamo tenuto i nomi, e le storie, di un tempo."
+ },
+ "chi": {
+  "k": "Chi vi accoglie",
+  "t": "Il piacere *di rilassarsi*",
+  "p": [
+   "Abbiamo restaurato Le Canterie con la pazienza che si dà alle cose care. Ora ci piace vederla abitata."
+  ],
+  "foto": [
+   "02",
+   "I proprietari delle Canterie"
+  ]
+ },
+ "servizi": {
+  "k": "Biofarm",
+  "t": "Le mani *nella terra*",
+  "items": [
+   [
+    "Orto",
+    "Verdure e olio bio",
+    "Quello che cresce qui arriva in cucina."
+   ],
+   [
+    "Cucina",
+    "Gnocchi e pane",
+    "Le ricette di casa, da imparare insieme."
+   ],
+   [
+    "Cammini",
+    "San Gimignano - Monteriggioni",
+    "Vi portiamo alla partenza e vi riprendiamo all’arrivo."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "04",
+   "Passeggiata a cavallo"
+  ],
+  [
+   "25",
+   "La veranda sul panorama"
+  ],
+  [
+   "03",
+   "Una vecchia bicicletta"
+  ],
+  [
+   "23",
+   "Le verdure dell’orto"
+  ],
+  [
+   "11",
+   "Il gatto di casa"
+  ]
+ ],
+ "chiusura": {
+  "foto": "06",
+  "t": "Rallentate *a Radicondoli*",
+  "p": "Diteci quando arrivate e quale alloggio vi incuriosisce."
+ },
+ "contatti": {
+  "tel": "+393334951257",
+  "tel_testo": "+39 333 4951257",
+  "wa": "393334951257",
+  "email": "agriturismo@lecanterie.com",
+  "indirizzo": [
+   "Strada di Pennanino 34",
+   "53030 Radicondoli (SI)"
+  ]
+ }
+}

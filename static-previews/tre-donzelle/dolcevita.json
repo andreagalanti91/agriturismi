@@ -1,0 +1,129 @@
+{
+ "nome": "Albergo Tre Donzelle",
+ "sigla": "AT",
+ "comune": "Siena",
+ "palette": "rosa",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Hotel",
+ "piva": "01350830525",
+ "hero": {
+  "foto": [
+   "08",
+   "Piazza del Campo a Siena"
+  ],
+  "t": "Due passi *e siete in piazza*",
+  "p": "Un albergo storico e familiare accanto a Piazza del Campo, dal prezzo onesto."
+ },
+ "casa": {
+  "k": "L’albergo",
+  "t": "Più casa *che hotel*",
+  "p": [
+   "Alle Tre Donzelle vi accoglie una famiglia. Le camere hanno mobili antichi toscani e l’atmosfera di una casa.",
+   "La posizione fa il resto: Piazza del Campo è lì accanto."
+  ],
+  "punti": [
+   "Reception aperta 24 ore",
+   "Deposito bagagli tutto il giorno",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "01",
+    "L’ingresso dell’albergo"
+   ],
+   [
+    "22",
+    "La reception"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Singole, doppie *e di più*",
+  "items": [
+   {
+    "nome": "Matrimoniale",
+    "foto": "14",
+    "p": "Mobili in legno antico e coperta rossa."
+   },
+   {
+    "nome": "Doppia",
+    "foto": "13",
+    "p": "Semplice, chiara, silenziosa."
+   },
+   {
+    "nome": "Con salottino",
+    "foto": "15",
+    "p": "Un tavolo per scrivere cartoline."
+   },
+   {
+    "nome": "Economica",
+    "foto": "11",
+    "p": "Con bagno in comune, per chi vuole spendere meno."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Le piccole cose *fatte bene*",
+  "items": [
+   [
+    "Mattina",
+    "Dolci fatti a mano",
+    "Il buffet, su richiesta."
+   ],
+   [
+    "Sempre",
+    "Portiere H24",
+    "Rientrate quando volete."
+   ],
+   [
+    "Pausa",
+    "I salotti",
+    "Divani, TV e Wi-Fi gratuito."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "04",
+   "Il salotto a fiori"
+  ],
+  [
+   "21",
+   "I dolci della casa"
+  ],
+  [
+   "02",
+   "Il vicolo"
+  ],
+  [
+   "23",
+   "Un lampione"
+  ],
+  [
+   "24",
+   "La Torre del Mangia"
+  ]
+ ],
+ "chiusura": {
+  "foto": "06",
+  "t": "Le donzelle *vi aspettano*",
+  "p": "Prenotate direttamente con la famiglia."
+ },
+ "contatti": {
+  "tel": "+390577270390",
+  "tel_testo": "+39 0577 270390",
+  "email": "info@tredonzelle.com",
+  "indirizzo": [
+   "53100 Siena"
+  ],
+  "booking": "https://booking.roomcloud.net/be/se2/hotel.jsp?hotel=699"
+ }
+}

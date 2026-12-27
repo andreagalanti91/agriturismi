@@ -1,0 +1,138 @@
+{
+ "nome": "Tenuta di Lilliano",
+ "sigla": "L",
+ "comune": "Castellina in Chianti",
+ "palette": "vino",
+ "font": "cormorant",
+ "lat": 43.4697,
+ "lng": 11.2887,
+ "piva": "01433800529",
+ "hero": {
+  "foto": [
+   "03",
+   "Il borgo e i vigneti di Lilliano"
+  ],
+  "t": "Un borgo intero *nel Chianti Classico*",
+  "p": "Ville con piscina, appartamenti e vini a Castellina in Chianti."
+ },
+ "casa": {
+  "k": "La tenuta",
+  "t": "Vigne fin *sotto le finestre*",
+  "p": [
+   "Lilliano è una tenuta del Chianti Classico: un borgo, le cantine, le case tra i filari.",
+   "Si può venire per una settimana in villa o anche solo per un assaggio in cantina."
+  ],
+  "punti": [
+   "Ville e appartamenti con Wi-Fi",
+   "Piscine private o condivise",
+   "Vendita diretta"
+  ],
+  "foto": [
+   [
+    "11",
+    "Una piscina tra le case in pietra"
+   ],
+   [
+    "09",
+    "Le botti della cantina"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Ospitalità",
+  "t": "Una villa *per ogni compagnia*",
+  "items": [
+   {
+    "nome": "Cinque camere",
+    "foto": "19",
+    "p": "Piscina privata e aria condizionata.",
+    "cat": "Villa"
+   },
+   {
+    "nome": "Quattro camere",
+    "foto": "14",
+    "p": "Piscina privata e giardino.",
+    "cat": "Villa"
+   },
+   {
+    "nome": "Tre camere",
+    "foto": "22",
+    "p": "Con piscina condivisa.",
+    "cat": "Casa"
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La cantina",
+  "t": "Botti grandi, *tempo lento*",
+  "p": "Chiedeteci una degustazione: vi portiamo dove il vino riposa.",
+  "foto": [
+   "05",
+   "La galleria delle botti"
+  ],
+  "inset": [
+   "06",
+   "L’uva di Lilliano"
+  ]
+ },
+ "servizi": {
+  "k": "Prodotti",
+  "t": "Dalla cantina *alla tavola*",
+  "items": [
+   [
+    "Rosso",
+    "Chianti Classico",
+    "Il vino della tenuta."
+   ],
+   [
+    "Dolce",
+    "Vin Santo",
+    "Anche Occhio di Pernice."
+   ],
+   [
+    "Olio",
+    "DOP Chianti Classico",
+    "Dai nostri ulivi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "04",
+   "Il borgo dall’alto"
+  ],
+  [
+   "18",
+   "La loggia"
+  ],
+  [
+   "16",
+   "Una piscina"
+  ],
+  [
+   "20",
+   "Un interno"
+  ],
+  [
+   "08",
+   "I filari"
+  ]
+ ],
+ "chiusura": {
+  "foto": "02",
+  "t": "In villa *o in cantina?*",
+  "p": "Scriveteci: rispondiamo per tutte e due."
+ },
+ "contatti": {
+  "tel": "+390577743070",
+  "tel_testo": "+39 0577 743070",
+  "email": "info@lilliano.it",
+  "indirizzo": [
+   "53011 Castellina in Chianti (SI)"
+  ]
+ }
+}

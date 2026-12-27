@@ -1,0 +1,136 @@
+{
+ "nome": "Podere La Ciabatta",
+ "sigla": "C",
+ "comune": "Casole d'Elsa",
+ "palette": "terra",
+ "font": "playfair",
+ "lat": 43.341,
+ "lng": 11.046,
+ "cin": "IT052004B4GRHTXF42",
+ "piva": "01242030524",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/PodereCiabatta"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "06",
+   "La piscina fiorita di Podere La Ciabatta"
+  ],
+  "t": "In fondo *alla strada bianca*",
+  "p": "Dieci appartamenti e camere con piscina, a 2 km da Casole d’Elsa."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Un chilometro *di sterrato, poi basta*",
+  "p": [
+   "Podere La Ciabatta è in una vallata tranquilla vicino a Casole d’Elsa. Si arriva per un chilometro di strada sterrata, e ne vale la pena.",
+   "San Gimignano, Volterra e Monteriggioni sono a 15-20 minuti, Siena a mezz’ora."
+  ],
+  "punti": [
+   "Piscina panoramica",
+   "Giardino o terrazza per ogni alloggio",
+   "Prezzo migliore sul sito ufficiale"
+  ],
+  "foto": [
+   [
+    "08",
+    "La terrazza sulla valle"
+   ],
+   [
+    "05",
+    "Il podere tra gli alberi"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Da due *a sei persone*",
+  "items": [
+   {
+    "nome": "Camera Classic",
+    "foto": "03",
+    "p": "Rosso caldo, cotto e bagno confortevole."
+   },
+   {
+    "nome": "Bilocale",
+    "foto": "23",
+    "p": "Azzurro, con soggiorno e cucina."
+   },
+   {
+    "nome": "Trilocale",
+    "foto": "20",
+    "p": "Travi, cucina e più spazio."
+   },
+   {
+    "nome": "Trilocale Patio",
+    "foto": "11",
+    "p": "Una matrimoniale, una doppia e un patio con vista piscina.",
+    "specs": "Al piano terra"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Nei dintorni",
+  "t": "Venti minuti *e siete lì*",
+  "items": [
+   [
+    "Borgo",
+    "Casole d’Elsa",
+    "A 2 km, con la Rocca e le botteghe."
+   ],
+   [
+    "Torri",
+    "San Gimignano",
+    "Quindici o venti minuti."
+   ],
+   [
+    "Città",
+    "Siena",
+    "Mezz’ora di colline."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "14",
+   "Il podere dall’alto"
+  ],
+  [
+   "09",
+   "Le poltrone sotto la pergola"
+  ],
+  [
+   "17",
+   "La piscina"
+  ],
+  [
+   "04",
+   "Un soggiorno"
+  ],
+  [
+   "12",
+   "I tavolini in giardino"
+  ]
+ ],
+ "chiusura": {
+  "foto": "15",
+  "t": "Mettetevi *in ciabatte*",
+  "p": "Scriveteci: al resto pensa la valle."
+ },
+ "contatti": {
+  "tel": "+3905771481114",
+  "tel_testo": "+39 0577 1481114",
+  "email": "info@podereciabatta.com",
+  "indirizzo": [
+   "Loc. Monti 16",
+   "53031 Casole d'Elsa (SI)"
+  ]
+ }
+}

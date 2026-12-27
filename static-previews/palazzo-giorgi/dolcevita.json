@@ -1,0 +1,137 @@
+{
+ "nome": "Palazzo Giorgi",
+ "sigla": "G",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Casa vacanze",
+ "piva": "01405430529",
+ "social": [
+  [
+   "Instagram",
+   "https://www.instagram.com/palazzogiorgi/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "02",
+   "La Torre del Mangia dalla finestra di Palazzo Giorgi"
+  ],
+  "t": "La finestra *che tutti fotografano*",
+  "p": "Un appartamento di prestigio al terzo piano, affacciato su Piazza del Campo."
+ },
+ "casa": {
+  "k": "L’appartamento",
+  "t": "Al centro *della conchiglia*",
+  "p": [
+   "Palazzo Giorgi si affaccia su Piazza del Campo. L’appartamento è al terzo piano, con ascensore.",
+   "Dalla sala da pranzo si vedono la Torre del Mangia e il Palazzo Pubblico: difficile concentrarsi sul piatto."
+  ],
+  "punti": [
+   "Due camere e due bagni",
+   "Cucina attrezzata",
+   "Ascensore"
+  ],
+  "foto": [
+   [
+    "01",
+    "Il soggiorno"
+   ],
+   [
+    "12",
+    "Il tavolo alla finestra"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "Due camere, *due anime*",
+  "items": [
+   {
+    "nome": "Camera sul Campo",
+    "foto": "09",
+    "p": "La piazza è la prima cosa che vedete la mattina.",
+    "cat": "Matrimoniale"
+   },
+   {
+    "nome": "Camera sul Chiasso",
+    "foto": "03",
+    "p": "Affacciata sul Chiasso del Bargello.",
+    "cat": "Due letti unibili"
+   },
+   {
+    "nome": "La cucina",
+    "foto": "04",
+    "p": "Forno, frigorifero e tutto per cucinare."
+   },
+   {
+    "nome": "Il bagno con vasca",
+    "foto": "06",
+    "p": "Per il relax dopo una giornata a piedi."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Arte",
+  "t": "La casa *cambia quadri*",
+  "items": [
+   [
+    "Mostre",
+    "Arte alle pareti",
+    "Il palazzo ospita progetti di artisti senesi."
+   ],
+   [
+    "Palio",
+    "In prima fila",
+    "Due volte l’anno la piazza si trasforma."
+   ],
+   [
+    "Quiete",
+    "Siena d’inverno",
+    "Quando la città torna dei senesi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "13",
+   "Il soggiorno dal corridoio"
+  ],
+  [
+   "08",
+   "Una camera"
+  ],
+  [
+   "10",
+   "La camera azzurra"
+  ],
+  [
+   "18",
+   "La sala da pranzo"
+  ],
+  [
+   "11",
+   "Piazza del Campo la sera"
+  ]
+ ],
+ "chiusura": {
+  "foto": "11",
+  "t": "Affacciatevi *voi*",
+  "p": "Scriveteci le date: la finestra è una sola."
+ },
+ "contatti": {
+  "tel": "+393332272953",
+  "tel_testo": "+39 333 2272953",
+  "email": "info@palazzogiorgi.com",
+  "indirizzo": [
+   "Vicolo del Bargello 5",
+   "53100 Siena"
+  ]
+ }
+}

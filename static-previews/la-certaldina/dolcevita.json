@@ -1,0 +1,133 @@
+{
+ "nome": "La Certaldina",
+ "sigla": "C",
+ "comune": "Certaldo",
+ "palette": "ocra",
+ "font": "cormorant",
+ "lat": 43.5479,
+ "lng": 11.0416,
+ "tipo": "Villa",
+ "piva": "04344520483",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/lacertaldina2013/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "02",
+   "La piscina e la villa de La Certaldina"
+  ],
+  "t": "Tutta la villa, *o solo un angolo*",
+  "p": "Un’antica villa con fienile e grande piscina tra Certaldo e il Chianti fiorentino."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Prati, ulivi *e una lunga tavola*",
+  "p": [
+   "La Certaldina è un’antica villa affacciata sulla campagna del Chianti fiorentino. È circondata da prati e uliveti e il restauro è recente.",
+   "Accanto c’è il fienile, diviso in tre appartamenti. Arabella e il suo staff vi seguono per tutta la vacanza."
+  ],
+  "punti": [
+   "Grande piscina",
+   "Villa e fienile affittabili insieme",
+   "Certaldo a 6 km"
+  ],
+  "foto": [
+   [
+    "04",
+    "La sala da pranzo"
+   ],
+   [
+    "03",
+    "Il prato davanti alla villa"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Soggiorni",
+  "t": "Due modi *di stare qui*",
+  "items": [
+   {
+    "nome": "La villa e il fienile",
+    "foto": "08",
+    "p": "Per matrimoni, famiglie grandi e gruppi di amici.",
+    "cat": "Tutta la proprietà"
+   },
+   {
+    "nome": "Gli appartamenti del fienile",
+    "foto": "12",
+    "p": "Indipendenti, con cucina e accesso alla piscina.",
+    "cat": "Tre appartamenti"
+   },
+   {
+    "nome": "Il salotto della villa",
+    "foto": "06",
+    "p": "Travi, poltrone e finestre sul giardino.",
+    "cat": "Zona giorno"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Attività",
+  "t": "Oltre *la piscina*",
+  "items": [
+   [
+    "Mani in pasta",
+    "Corsi di cucina",
+    "La pasta tirata a mano."
+   ],
+   [
+    "All’aria",
+    "Bici, cavallo, golf",
+    "Itinerari nella campagna di Certaldo."
+   ],
+   [
+    "Dall’alto",
+    "In mongolfiera",
+    "Il Chianti visto da lassù."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "07",
+   "La piscina"
+  ],
+  [
+   "05",
+   "Aperitivo in giardino"
+  ],
+  [
+   "11",
+   "I giochi sul prato"
+  ],
+  [
+   "09",
+   "Il tramonto"
+  ],
+  [
+   "14",
+   "Un soggiorno con camino"
+  ]
+ ],
+ "chiusura": {
+  "foto": "10",
+  "t": "Quando *venite?*",
+  "p": "Scriveteci: Arabella vi risponde con disponibilità e proposta."
+ },
+ "contatti": {
+  "tel": "+390571660169",
+  "tel_testo": "+39 0571 660169",
+  "email": "info@lacertaldina.com",
+  "indirizzo": [
+   "Via Tavolese 2",
+   "50052 Certaldo (FI)"
+  ]
+ }
+}

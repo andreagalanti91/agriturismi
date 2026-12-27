@@ -1,0 +1,118 @@
+{
+ "nome": "La Coroncina Lodging",
+ "sigla": "CL",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Appartamenti",
+ "cin": "IT052032B4COQDW9T4",
+ "piva": "01427350523",
+ "hero": {
+  "foto": [
+   "09",
+   "Siena vista dalla Coroncina"
+  ],
+  "t": "La colazione *arriva nel cestino*",
+  "p": "Quattro appartamenti attrezzati a 2 km dal centro storico di Siena."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Lontano da casa, *a casa*",
+  "p": [
+   "La Coroncina ha quattro appartamenti con una camera, completi di tutto. Il centro è a 2 km, Piazza del Campo a 2,7.",
+   "La sera prima ci mandate un messaggio, e la mattina dopo la colazione è davanti alla porta in un cestino da picnic."
+  ],
+  "punti": [
+   "Wi-Fi in tutta la struttura",
+   "Giardino con tavoli",
+   "Tour e degustazioni su richiesta"
+  ],
+  "foto": [
+   [
+    "10",
+    "I tavoli in giardino"
+   ],
+   [
+    "14",
+    "Una colazione della Coroncina"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Quattro *melodie*",
+  "items": [
+   {
+    "nome": "Dolce",
+    "foto": "07",
+    "p": "Letto grande e colori riposanti.",
+    "cat": "Una camera"
+   },
+   {
+    "nome": "Allegro",
+    "foto": "06",
+    "p": "Soggiorno moderno e luminoso.",
+    "cat": "Una camera"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Basta *un messaggio*",
+  "items": [
+   [
+    "8:30 - 10:30",
+    "Colazione a domicilio",
+    "Ordine entro le 20 della sera prima."
+   ],
+   [
+    "Centro",
+    "Bus e consigli",
+    "Vi spieghiamo come muovervi."
+   ],
+   [
+    "Vino",
+    "Degustazioni",
+    "E passeggiate guidate, le prenotiamo noi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "15",
+   "La colazione all’aperto"
+  ],
+  [
+   "20",
+   "Un dolce"
+  ],
+  [
+   "12",
+   "Frutta fresca"
+  ],
+  [
+   "13",
+   "Un succo d’arancia"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Dolce *o salato?*",
+  "p": "Diteci le date, e magari anche questo."
+ },
+ "contatti": {
+  "tel": "+393394882887",
+  "tel_testo": "+39 339 4882887",
+  "wa": "393394882887",
+  "email": "lacoroncina62@gmail.com",
+  "indirizzo": [
+   "53100 Siena"
+  ]
+ }
+}

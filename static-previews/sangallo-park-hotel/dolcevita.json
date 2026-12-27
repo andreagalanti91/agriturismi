@@ -1,0 +1,119 @@
+{
+ "nome": "Sangallo Park Hotel",
+ "sigla": "SP",
+ "comune": "Siena",
+ "palette": "bosco",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Hotel",
+ "piva": "00925860520",
+ "hero": {
+  "foto": [
+   "13",
+   "La piscina e il parco del Sangallo Park Hotel"
+  ],
+  "t": "A Siena *anche per lavoro*",
+  "p": "Tre stelle con parco, piscina e parcheggio privato, a 1,7 km dal Policlinico Le Scotte."
+ },
+ "casa": {
+  "k": "L’hotel",
+  "t": "Verde, *e vicino a tutto*",
+  "p": [
+   "Il Sangallo Park Hotel è in strada di Vico Alto, tra olivi e giardino. Comodo per chi visita Siena e per chi ci viene per lavoro, per studio o per l’ospedale.",
+   "La reception è aperta 24 ore su 24."
+  ],
+  "punti": [
+   "Piscina e giardino",
+   "Parcheggio compreso, anche per furgoni",
+   "Tariffe per aziende, università e Policlinico"
+  ],
+  "foto": [
+   [
+    "08",
+    "Il parco dell’hotel"
+   ],
+   [
+    "09",
+    "L’edificio tra gli olivi"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Dormire bene, *ripartire presto*",
+  "items": [
+   {
+    "nome": "Matrimoniale",
+    "foto": "10",
+    "p": "Letto comodo e linee moderne."
+   },
+   {
+    "nome": "Doppia",
+    "foto": "11",
+    "p": "Tessuti pratici e luce calda."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Per chi viaggia",
+  "t": "La tariffa *giusta*",
+  "items": [
+   [
+    "Business",
+    "Aziende e partite IVA",
+    "Prezzi scontati e parcheggio incluso."
+   ],
+   [
+    "Università",
+    "Docenti e studenti",
+    "In convenzione con l’ateneo di Siena."
+   ],
+   [
+    "Salute",
+    "Policlinico",
+    "A 1,7 km, con tariffe dedicate."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "16",
+   "Il buffet della colazione"
+  ],
+  [
+   "00",
+   "Il prato e la piscina"
+  ],
+  [
+   "18",
+   "I croissant del mattino"
+  ],
+  [
+   "25",
+   "La sala"
+  ],
+  [
+   "20",
+   "Gli olivi"
+  ]
+ ],
+ "chiusura": {
+  "foto": "00",
+  "t": "Tariffa piena? *Non per forza*",
+  "p": "Diteci perché venite a Siena: c’è una convenzione adatta."
+ },
+ "contatti": {
+  "tel": "+390577334149",
+  "tel_testo": "+39 0577 334149",
+  "email": "info@sangalloparkhotel.it",
+  "indirizzo": [
+   "Strada di Vico Alto 2",
+   "53100 Siena"
+  ]
+ }
+}

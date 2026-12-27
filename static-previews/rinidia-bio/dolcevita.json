@@ -1,0 +1,121 @@
+{
+ "nome": "Rinidia Bio",
+ "sigla": "RB",
+ "comune": "Sovicille",
+ "palette": "bosco",
+ "font": "fraunces",
+ "lat": 43.2806,
+ "lng": 11.2286,
+ "tipo": "Agriturismo biologico",
+ "hero": {
+  "foto": [
+   "12",
+   "Il soggiorno di Rinidia Bio con le travi bianche"
+  ],
+  "t": "L’orto *è anche vostro*",
+  "p": "Appartamenti biologici con piscina a sfioro, a San Rocco a Pilli, vicino a Siena."
+ },
+ "casa": {
+  "k": "L’agriturismo",
+  "t": "Verdura fresca, *aria pulita*",
+  "p": [
+   "A Rinidia Bio c’è un orto biologico con verdura di stagione, a disposizione di tutti gli ospiti: si raccoglie e si cucina.",
+   "La piscina a sfioro guarda la campagna senese. C’è anche un’area fitness all’aperto."
+  ],
+  "punti": [
+   "Piscina a sfioro",
+   "Orto biologico a disposizione",
+   "Parcheggio e internet gratuiti"
+  ],
+  "foto": [
+   [
+    "08",
+    "Fiori e travi in soggiorno"
+   ],
+   [
+    "01",
+    "Una composizione di fiori"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Bianco, legno *e fiori*",
+  "items": [
+   {
+    "nome": "La zona giorno",
+    "foto": "16",
+    "p": "Divani chiari, luce e una cucina a vista."
+   },
+   {
+    "nome": "Le camere",
+    "foto": "04",
+    "p": "Letti in ferro battuto e finestre sulla campagna."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "02",
+    "p": "Pratica, per le verdure appena colte."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Attività",
+  "t": "Fermi *o in movimento*",
+  "items": [
+   [
+    "Sport",
+    "Golf a 4 km",
+    "Le 18 buche della Bagnaia, e il polo a pochi chilometri."
+   ],
+   [
+    "Strade",
+    "Bici, Vespa e scooter",
+    "A noleggio, per le crete e i borghi."
+   ],
+   [
+    "Corpo",
+    "Fitness all’aperto",
+    "Cyclette e tapis roulant nel verde."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "24",
+   "I fiori in finestra"
+  ],
+  [
+   "07",
+   "Un salotto"
+  ],
+  [
+   "15",
+   "La cucina rossa"
+  ],
+  [
+   "11",
+   "Una camera"
+  ],
+  [
+   "20",
+   "Un angolo soggiorno"
+  ]
+ ],
+ "chiusura": {
+  "foto": "19",
+  "t": "L’orto *è pronto*",
+  "p": "E voi? Scriveteci le date."
+ },
+ "contatti": {
+  "email": "info@rinidiabio.it",
+  "indirizzo": [
+   "Loc. Le Colombaie 219, San Rocco a Pilli",
+   "53018 Sovicille (SI)"
+  ]
+ }
+}

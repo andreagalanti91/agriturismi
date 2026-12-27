@@ -1,0 +1,125 @@
+{
+ "nome": "Casa Emilio",
+ "sigla": "E",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Casa vacanze",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/casaemiliosiena/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "00",
+   "Il soggiorno di Casa Emilio con le travi"
+  ],
+  "t": "Una casa *in via dei Servi*",
+  "p": "Un appartamento intero nel cuore gotico di Siena, a 500 metri da Piazza del Campo."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Il tempo *di viverla*",
+  "p": [
+   "Casa Emilio è in uno dei vicoli più veri del centro. Il Duomo, il Santa Maria della Scala e la Fortezza si raggiungono a piedi.",
+   "Per chi si ferma tre notti, la terza costa il 20% in meno."
+  ],
+  "punti": [
+   "Piazza del Campo a 500 metri",
+   "Terza notte scontata del 20%",
+   "Visite in cantina a Terrabianca"
+  ],
+  "foto": [
+   [
+    "04",
+    "Il vicolo"
+   ],
+   [
+    "05",
+    "Il portone di casa"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "Giorno *e notte*",
+  "items": [
+   {
+    "nome": "La zona giorno",
+    "foto": "16",
+    "p": "Travi, cotto e un tavolo per stare insieme."
+   },
+   {
+    "nome": "La zona notte",
+    "foto": "14",
+    "p": "Una camera chiara, silenziosa."
+   },
+   {
+    "nome": "Il salottino",
+    "foto": "07",
+    "p": "Libri, poltrona e luce bassa."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Consigli",
+  "t": "Arrivare *senza multe*",
+  "items": [
+   [
+    "Auto",
+    "Parcheggio Il Campo",
+    "Impostate questo sul navigatore, non via dei Servi: siamo in ZTL."
+   ],
+   [
+    "Vino",
+    "Terrabianca",
+    "Una visita in cantina, la organizziamo noi."
+   ],
+   [
+    "Natale",
+    "Luci e vicoli",
+    "Siena a dicembre è un’altra città."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "02",
+   "I tetti dalla finestra"
+  ],
+  [
+   "01",
+   "La camera"
+  ],
+  [
+   "20",
+   "La cantina"
+  ],
+  [
+   "17",
+   "Un dettaglio del bagno"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Un giorno *in più*",
+  "p": "Scrivete a Pamela e chiedete la terza notte."
+ },
+ "contatti": {
+  "tel": "+393391564013",
+  "tel_testo": "+39 339 1564013",
+  "email": "pamela@casaemiliosiena.it",
+  "indirizzo": [
+   "Via dei Servi 18",
+   "53100 Siena"
+  ]
+ }
+}

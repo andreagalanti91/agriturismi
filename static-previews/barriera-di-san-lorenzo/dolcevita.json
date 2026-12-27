@@ -1,0 +1,145 @@
+{
+ "nome": "La Barriera di San Lorenzo",
+ "sigla": "BS",
+ "comune": "Siena",
+ "palette": "pietra",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Dimora storica",
+ "cin": "IT052032B96DSFVHFS",
+ "piva": "01467440523",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/labarrieradisanlorenzo/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/barrieradisanlorenzo/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "Una camera della Barriera di San Lorenzo"
+  ],
+  "t": "Dal letto *si vede la cupola*",
+  "p": "Quattro camere con soppalco in una dimora storica dell’Ottocento, in via Garibaldi a Siena."
+ },
+ "casa": {
+  "k": "La dimora",
+  "t": "Una porta della città, *oggi casa*",
+  "p": [
+   "La Barriera di San Lorenzo è una dimora storica ottocentesca. Le docce sono rivestite con le graniglie dei pavimenti originali, recuperate una a una.",
+   "Le quattro camere hanno soppalchi luminosi, parquet in rovere e viste panoramiche sulla città."
+  ],
+  "punti": [
+   "Aria condizionata e Wi-Fi",
+   "Vicina a Piazza Gramsci e Piazza del Sale",
+   "Stazione a 2 km"
+  ],
+  "foto": [
+   [
+    "04",
+    "La facciata in mattoni"
+   ],
+   [
+    "11",
+    "La vista dal soppalco"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Quattro suite, *due livelli*",
+  "items": [
+   {
+    "nome": "Suite 41",
+    "foto": "02",
+    "p": "Letto a baldacchino sul soppalco, salottino e grande finestra.",
+    "cat": "Doppia o tripla"
+   },
+   {
+    "nome": "Suite 42",
+    "foto": "20",
+    "p": "Raffinata e luminosa, in bianco e rosso.",
+    "cat": "Doppia"
+   },
+   {
+    "nome": "Suite 43",
+    "foto": "18",
+    "p": "La cupola e il campanile del Duomo dalla camera da letto.",
+    "cat": "Doppia"
+   },
+   {
+    "nome": "Suite 44",
+    "foto": "01",
+    "p": "La più panoramica, con la zona relax in alto.",
+    "cat": "Doppia"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Comoda *da raggiungere*",
+  "items": [
+   [
+    "Auto",
+    "Parcheggi vicini",
+    "Diverse possibilità intorno alla dimora."
+   ],
+   [
+    "Bus",
+    "Due capolinea",
+    "A pochi passi da Piazza Gramsci."
+   ],
+   [
+    "Centro",
+    "A piedi",
+    "Il Duomo, Piazza del Campo e i musei."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "23",
+   "Una suite in giallo"
+  ],
+  [
+   "14",
+   "La doccia con le graniglie"
+  ],
+  [
+   "17",
+   "Il soppalco"
+  ],
+  [
+   "07",
+   "Il Duomo"
+  ],
+  [
+   "25",
+   "Il salottino"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Preferite la cupola *o i tetti?*",
+  "p": "Diteci la data e vi proponiamo la suite."
+ },
+ "contatti": {
+  "tel": "+393914292729",
+  "tel_testo": "+39 391 4292729",
+  "wa": "393914292729",
+  "email": "info@barrieradisanlorenzo.it",
+  "indirizzo": [
+   "Via Garibaldi 44",
+   "53100 Siena"
+  ]
+ }
+}

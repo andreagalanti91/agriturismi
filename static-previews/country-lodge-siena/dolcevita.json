@@ -1,0 +1,135 @@
+{
+ "nome": "Country Lodge Siena",
+ "sigla": "CL",
+ "comune": "Siena",
+ "palette": "bosco",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "B&B",
+ "cin": "IT052032B48TPESBVR",
+ "piva": "01017910520",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/CountryLodgeSiena/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "18",
+   "Il gazebo in giardino del Country Lodge"
+  ],
+  "t": "Un’oasi, *poi il centro*",
+  "p": "Un bed & breakfast nel verde e un appartamento dietro Piazza del Campo: scegliete voi."
+ },
+ "casa": {
+  "k": "Il lodge",
+  "t": "Verde *e parcheggio*",
+  "p": [
+   "Il Country Lodge è in via Fiorentina, immerso nel verde. Il parcheggio è gratuito e il Chianti comincia da qui.",
+   "Chi preferisce il centro può dormire nell’appartamento vicino all’Accademia Chigiana, in un antico palazzo."
+  ],
+  "punti": [
+   "Idromassaggio in giardino",
+   "Parcheggio gratuito",
+   "Miglior tariffa sul sito ufficiale"
+  ],
+  "foto": [
+   [
+    "02",
+    "La vasca idromassaggio"
+   ],
+   [
+    "01",
+    "La terrazza"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Campagna *o città*",
+  "items": [
+   {
+    "nome": "Country Lodge",
+    "foto": "20",
+    "p": "Camere chiare e curate, con arredi eleganti.",
+    "cat": "Nel verde"
+   },
+   {
+    "nome": "Suite del Lodge",
+    "foto": "21",
+    "p": "Più spazio e un angolo salotto.",
+    "cat": "Nel verde"
+   },
+   {
+    "nome": "Percennesi",
+    "foto": "08",
+    "p": "Soggiorno, cucina, travi antiche e mattoni a vista.",
+    "cat": "In centro",
+    "specs": "70 mq · fino a 3 persone"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Due indirizzi, *una famiglia*",
+  "items": [
+   [
+    "Relax",
+    "Il giardino",
+    "Gazebo, poltrone e idromassaggio."
+   ],
+   [
+    "Auto",
+    "Gratis",
+    "Anche per chi dorme in centro."
+   ],
+   [
+    "Viaggio",
+    "Verso il Chianti",
+    "La strada parte praticamente da casa."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "19",
+   "La sala colazioni"
+  ],
+  [
+   "07",
+   "La cucina Percennesi"
+  ],
+  [
+   "16",
+   "Il lodge"
+  ],
+  [
+   "17",
+   "Il lodge di sera"
+  ],
+  [
+   "06",
+   "Il vicolo di Percennesi"
+  ]
+ ],
+ "chiusura": {
+  "foto": "00",
+  "t": "Prato *o piazza?*",
+  "p": "Diteci dove volete svegliarvi."
+ },
+ "contatti": {
+  "tel": "+393341868098",
+  "tel_testo": "+39 334 1868098",
+  "email": "bnbsiena@gmail.com",
+  "indirizzo": [
+   "Via Fiorentina 35",
+   "53100 Siena"
+  ]
+ }
+}

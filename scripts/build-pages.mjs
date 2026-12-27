@@ -56,7 +56,7 @@ if (fs.existsSync(staticRoot)) {
     }
     fs.cpSync(from, `dist/demo/${entry.name}`, {
       recursive: true,
-      filter: (src) => !src.endsWith("content.json"),
+      filter: (src) => !src.endsWith("content.json") && !src.endsWith("dolcevita.json"),
     });
   }
 }

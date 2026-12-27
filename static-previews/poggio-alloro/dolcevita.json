@@ -1,0 +1,148 @@
+{
+ "nome": "Fattoria Poggio Alloro",
+ "sigla": "PA",
+ "comune": "San Gimignano",
+ "palette": "vino",
+ "font": "fraunces",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "cin": "IT052028B54YI5S47P",
+ "piva": "00929710523",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Fattoria-Poggio-Alloro/83580248038"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "San Gimignano all’alba nella nebbia, vista dalla fattoria"
+  ],
+  "t": "Tre fratelli, cento ettari, *una tavola*",
+  "p": "Vino, olio, zafferano di stagione e pasta fatta a mano: una fattoria biologica a 5 km da San Gimignano, con dieci camere e un appartamento."
+ },
+ "casa": {
+  "k": "La fattoria",
+  "t": "Biologica *per davvero*",
+  "p": [
+   "Oltre cento ettari coltivati con metodo biologico, ventiquattro dei quali a vigneto. Quello che si mangia e si beve qui nasce in gran parte intorno a casa.",
+   "Tutto è cominciato con tre fratelli. Poi sono arrivati i figli, e dal 1989 il vino di famiglia ha la sua etichetta."
+  ],
+  "punti": [
+   "Dieci camere e un appartamento",
+   "Piscina",
+   "Vista sulle torri di San Gimignano"
+  ],
+  "foto": [
+   [
+    "05",
+    "I tavoli apparecchiati all’aperto"
+   ],
+   [
+    "00",
+    "La vendemmia a mano"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Una stanza *in fattoria*",
+  "items": [
+   {
+    "nome": "Le camere",
+    "foto": "10",
+    "p": "Semplici, in stile toscano, con letto in ferro battuto e cotto.",
+    "cat": "Dieci camere"
+   },
+   {
+    "nome": "Il cortile",
+    "foto": "07",
+    "p": "Le camere si aprono sui mattoni e sui fiori della fattoria.",
+    "cat": "Ingresso indipendente"
+   },
+   {
+    "nome": "La piscina",
+    "foto": "08",
+    "p": "Aperta sulla campagna, con ombrelloni e siepi fiorite.",
+    "cat": "Per gli ospiti"
+   }
+  ],
+  "lead": "Tutte con bagno privato, Wi-Fi, aria condizionata e teli piscina."
+ },
+ "evidenza": {
+  "k": "La cucina",
+  "t": "Il pranzo *comincia nell’orto*",
+  "p": "Le ricette sono quelle toscane, i prodotti quelli della fattoria: si possono anche acquistare nel nostro negozio.",
+  "foto": [
+   "01",
+   "Una classe di cucina al lavoro"
+  ],
+  "inset": [
+   "24",
+   "Pappardelle appena tagliate"
+  ]
+ },
+ "servizi": {
+  "k": "Esperienze",
+  "t": "Le mani *in pasta*",
+  "items": [
+   [
+    "Cucina",
+    "Cooking class",
+    "Uova, farina e pazienza: la pasta si impara qui, al tavolo grande."
+   ],
+   [
+    "Cantina",
+    "Degustazioni e tour",
+    "I vini della fattoria raccontati da chi li fa."
+   ],
+   [
+    "Bambini",
+    "Fattoria didattica",
+    "Gli animali, l’orto e la terra visti da vicino."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "02",
+   "Una zuppa toscana"
+  ],
+  [
+   "04",
+   "Le mucche della fattoria"
+  ],
+  [
+   "17",
+   "L’impasto della pasta"
+  ],
+  [
+   "14",
+   "Il giardino di sera"
+  ],
+  [
+   "06",
+   "L’uva appena raccolta"
+  ]
+ ],
+ "chiusura": {
+  "foto": "03",
+  "t": "Venite *a tavola*",
+  "p": "Per un pranzo, una degustazione o qualche notte: scriveteci e vi teniamo un posto."
+ },
+ "contatti": {
+  "tel": "+390577950153",
+  "tel_testo": "+39 0577 950153",
+  "wa": "393455307767",
+  "email": "info@fattoriapoggioalloro.com",
+  "indirizzo": [
+   "Via Sant’Andrea 23",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

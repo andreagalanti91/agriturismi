@@ -1,0 +1,146 @@
+{
+ "nome": "Tenuta Sant'Ilario",
+ "sigla": "SI",
+ "comune": "Gambassi Terme",
+ "palette": "olivo",
+ "font": "playfair",
+ "lat": 43.5381,
+ "lng": 10.9538,
+ "tipo": "Agriturismo",
+ "cin": "IT048020B5I5J2M9L7",
+ "piva": "01019330529",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/tenutasantilario"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/tenuta_santilario/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "La piscina di Tenuta Sant’Ilario nel verde"
+  ],
+  "t": "Tre borghi antichi, *niente plastica*",
+  "p": "Camere, ville con piscina privata e un’osteria tra vigneti e boschi secolari, a Gambassi Terme."
+ },
+ "casa": {
+  "k": "La tenuta",
+  "t": "Sessantadue ettari *di respiro*",
+  "p": [
+   "Sant’Ilario è fatta di vigneti, oliveti e boschi secolari, con tre antichi borghi pronti ad accogliere chi viaggia.",
+   "La tenuta non usa plastica e ha impianti per il risparmio dell’acqua. La bellezza qui è una responsabilità."
+  ],
+  "punti": [
+   "Due ville con piscina privata",
+   "Osteria del Pane",
+   "Matrimoni ed eventi"
+  ],
+  "foto": [
+   [
+    "17",
+    "Una casa del borgo"
+   ],
+   [
+    "21",
+    "La piscina fiorita"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Torre, borgo *o villa*",
+  "items": [
+   {
+    "nome": "Camere nella Torre",
+    "foto": "07",
+    "p": "Travi, tessuti morbidi e finestre sulla campagna."
+   },
+   {
+    "nome": "Camere nel Borgo",
+    "foto": "22",
+    "p": "Alcune hanno un giardino privato."
+   },
+   {
+    "nome": "Le ville",
+    "foto": "06",
+    "p": "Cucina, soggiorno, giardino e piscina tutta vostra.",
+    "cat": "Due ville"
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "A cavallo",
+  "t": "La Toscana *va al passo*",
+  "p": "Sentieri nel bosco e strade bianche partono dalla tenuta.",
+  "foto": [
+   "14",
+   "Cavalli davanti alla tenuta"
+  ],
+  "inset": [
+   "08",
+   "Il pane fatto a mano"
+  ]
+ },
+ "servizi": {
+  "k": "Esperienze",
+  "t": "Le mani *occupate*",
+  "items": [
+   [
+    "Osteria del Pane",
+    "Corsi di cucina",
+    "Farina, lievito e tempo."
+   ],
+   [
+    "Cantina",
+    "Degustazioni",
+    "I vini della tenuta."
+   ],
+   [
+    "Feste",
+    "Matrimoni",
+    "Nei borghi, tra i vigneti."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "04",
+   "I tetti del borgo"
+  ],
+  [
+   "09",
+   "Un picnic"
+  ],
+  [
+   "25",
+   "Le olive"
+  ],
+  [
+   "18",
+   "Le colline"
+  ],
+  [
+   "24",
+   "La sala con gli archi"
+  ]
+ ],
+ "chiusura": {
+  "foto": "05",
+  "t": "Un giorno, *una settimana, un sì*",
+  "p": "Raccontateci che cosa avete in mente."
+ },
+ "contatti": {
+  "email": "booking@tenutasantilario.it",
+  "indirizzo": [
+   "50050 Gambassi Terme (FI)"
+  ]
+ }
+}

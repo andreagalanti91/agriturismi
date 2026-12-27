@@ -1,0 +1,137 @@
+{
+ "nome": "Podere Il Pero",
+ "sigla": "P",
+ "comune": "Siena",
+ "palette": "ocra",
+ "font": "newsreader",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Bed & Breakfast",
+ "cin": "IT052032B4V7MY7VRB",
+ "piva": "01002090528",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/podereilperosiena/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "05",
+   "Siena vista da Podere Il Pero"
+  ],
+  "t": "Siena *a colazione*",
+  "p": "Una casa colonica nel verde di Montalbuccio, con la città all’orizzonte."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Vecchie memorie, *letti nuovi*",
+  "p": [
+   "Podere Il Pero è una casa colonica ristrutturata rispettando lo stile dei poderi senesi.",
+   "Le camere portano nomi legati a vecchie memorie e sono tutte diverse: arte povera, tessuti in stile, letti in ferro battuto."
+  ],
+  "punti": [
+   "Parcheggio e Wi-Fi compresi",
+   "Aria condizionata e minibar",
+   "Appartamento La Mangiatoia"
+  ],
+  "foto": [
+   [
+    "01",
+    "La casa tra le bouganville"
+   ],
+   [
+    "03",
+    "Il podere nel verde"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Ognuna *ha un ricordo*",
+  "items": [
+   {
+    "nome": "Camera a righe",
+    "foto": "08",
+    "p": "Cotto, travi e una coperta di campagna."
+   },
+   {
+    "nome": "Camera verde",
+    "foto": "09",
+    "p": "Letto in ferro e pareti chiare."
+   },
+   {
+    "nome": "Camera sul giardino",
+    "foto": "07",
+    "p": "La finestra guarda gli alberi."
+   },
+   {
+    "nome": "La Mangiatoia",
+    "foto": "13",
+    "p": "Cucina, tavolo grande e spazio per la famiglia.",
+    "cat": "Appartamento"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Compreso",
+  "t": "Nel prezzo *c’è tutto*",
+  "items": [
+   [
+    "Ogni giorno",
+    "Pulizie",
+    "E biancheria cambiata ogni tre notti."
+   ],
+   [
+    "In camera",
+    "Comodità",
+    "Cassaforte, minibar, TV e asciugacapelli."
+   ],
+   [
+    "Fuori",
+    "Giardino",
+    "Con un tavolo sotto la pergola."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "02",
+   "La pergola"
+  ],
+  [
+   "16",
+   "Una camera"
+  ],
+  [
+   "12",
+   "La cucina"
+  ],
+  [
+   "23",
+   "Un dettaglio antico"
+  ],
+  [
+   "25",
+   "Il soggiorno"
+  ]
+ ],
+ "chiusura": {
+  "foto": "00",
+  "t": "La città *sta lì*",
+  "p": "Voi arrivate quando volete: scriveteci."
+ },
+ "contatti": {
+  "tel": "+393398861663",
+  "tel_testo": "+39 339 8861663",
+  "email": "info@podereilpero.it",
+  "indirizzo": [
+   "Strada di Montalbuccio 29",
+   "53100 Siena"
+  ]
+ }
+}

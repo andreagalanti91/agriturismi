@@ -1,0 +1,136 @@
+{
+ "nome": "La Rimessa",
+ "sigla": "R",
+ "comune": "Montaione",
+ "palette": "bosco",
+ "font": "playfair",
+ "lat": 43.5533,
+ "lng": 10.9117,
+ "tipo": "Casa vacanze",
+ "piva": "05907690480",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/larimessaexperience/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/larimessaexperience/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "La piscina della Rimessa tra gli alberi"
+  ],
+  "t": "Cigni neri, *asini e campioni*",
+  "p": "Sei appartamenti in una tenuta di Montaione, dove gli animali sono di casa."
+ },
+ "casa": {
+  "k": "La tenuta",
+  "t": "Natura che *rimette in moto*",
+  "p": [
+   "La Rimessa è una tenuta sulle colline di Montaione, con sei appartamenti indipendenti in stile toscano.",
+   "L’ha raccontata anche Luciano Spalletti. Qui la tranquillità è una cosa seria: ci pensano i cavalli, gli asini e i cigni."
+  ],
+  "punti": [
+   "Piscina",
+   "Sei appartamenti indipendenti",
+   "Animali della tenuta"
+  ],
+  "foto": [
+   [
+    "17",
+    "Un asinello nel prato"
+   ],
+   [
+    "10",
+    "Il viale della Rimessa"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Case",
+  "t": "Pietra fuori, *comfort dentro*",
+  "items": [
+   {
+    "nome": "Il casale",
+    "foto": "07",
+    "p": "Soggiorno con caminetto, sala da pranzo e veranda panoramica.",
+    "cat": "Su due livelli",
+    "specs": "250 mq"
+   },
+   {
+    "nome": "Gli appartamenti",
+    "foto": "13",
+    "p": "Cucina attrezzata, luce e linee pulite."
+   },
+   {
+    "nome": "Le camere",
+    "foto": "09",
+    "p": "Letti ampi e tessuti morbidi."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "In tenuta",
+  "t": "Una giornata *diversa*",
+  "items": [
+   [
+    "Animali",
+    "Il lago dei cigni",
+    "E poi cavalli, asini, galline."
+   ],
+   [
+    "Gioco",
+    "Il campo da calcio",
+    "Per la partita della sera."
+   ],
+   [
+    "Verde",
+    "Ecoturismo",
+    "Natura rispettata, non solo guardata."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "15",
+   "Un cavallo"
+  ],
+  [
+   "18",
+   "Il cigno nero"
+  ],
+  [
+   "12",
+   "La veranda"
+  ],
+  [
+   "02",
+   "Il tramonto"
+  ],
+  [
+   "08",
+   "La lunga tavola"
+  ]
+ ],
+ "chiusura": {
+  "foto": "11",
+  "t": "Rimettetevi *in forma*",
+  "p": "Scriveteci: diteci quanti siete e quanti bambini."
+ },
+ "contatti": {
+  "tel": "+393476117011",
+  "tel_testo": "+39 347 6117011",
+  "email": "info@larimessaexperience.com",
+  "indirizzo": [
+   "Via Pozzolo 7",
+   "50050 Montaione (FI)"
+  ]
+ }
+}

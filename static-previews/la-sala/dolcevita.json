@@ -1,0 +1,149 @@
+{
+ "nome": "La Sala",
+ "sigla": "S",
+ "comune": "Greve in Chianti",
+ "palette": "olivo",
+ "font": "fraunces",
+ "lat": 43.61,
+ "lng": 11.37,
+ "tipo": "Agriturismo",
+ "hero": {
+  "foto": [
+   "17",
+   "Il casale in pietra di La Sala con i tavoli in cortile"
+  ],
+  "t": "Il Chianti *più fresco*, a 550 metri",
+  "p": "Cinque appartamenti in pietra tra gli ulivi, con piscina e diciotto ettari di quiete. A gestione familiare dal 1993."
+ },
+ "casa": {
+  "k": "La fattoria",
+  "t": "Una casa di famiglia *tra gli ulivi*",
+  "p": [
+   "La Sala è un piccolo agriturismo a gestione familiare in località La Panca, sopra Greve in Chianti. Intorno, diciotto ettari di terra da cui nasce un olio extravergine d’oliva.",
+   "A 550 metri di altitudine l’aria resta leggera anche in piena estate, e Firenze è vicina quanto basta per andare e tornare in giornata."
+  ],
+  "punti": [
+   "Piscina con vista sulle colline",
+   "Cucina e ingresso indipendente in ogni appartamento",
+   "Greve in Chianti a 15 minuti"
+  ],
+  "foto": [
+   [
+    "16",
+    "Sedie a sdraio nel giardino"
+   ],
+   [
+    "06",
+    "La piscina illuminata al tramonto"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Cinque case, *cinque caratteri*",
+  "items": [
+   {
+    "nome": "Il Fienile",
+    "foto": "08",
+    "p": "Le mura antiche del fienile, la pietra a vista e le finestre a grigliato originali.",
+    "specs": "Con camino"
+   },
+   {
+    "nome": "La Terrazza",
+    "foto": "07",
+    "p": "Una terrazza privata con tavoli e sedie e un soggiorno con caminetto al piano superiore.",
+    "specs": "Vista piscina"
+   },
+   {
+    "nome": "La Loggia",
+    "foto": "18",
+    "p": "Un loft luminoso, con lo sguardo che corre su campagna e vigneti.",
+    "specs": "Circa 50 mq"
+   },
+   {
+    "nome": "Casa Anita",
+    "foto": "11",
+    "p": "Nella parte più vecchia della fattoria: camino secolare, cotto originale, legno e pietra.",
+    "specs": "Camino antico"
+   },
+   {
+    "nome": "La Loggetta",
+    "foto": "21",
+    "p": "Raccolta e silenziosa, con ingresso indipendente e spazio all’aperto."
+   }
+  ],
+  "lead": "Tutti con spazio esterno privato, angolo cottura o cucina completa e Wi-Fi."
+ },
+ "chi": {
+  "k": "La famiglia",
+  "t": "Vi accogliamo *noi*",
+  "p": [
+   "Siamo una famiglia, non una reception. Apriamo le porte di casa dal 1993 e vi aiutiamo a scegliere strade, borghi e cantine del Chianti."
+  ],
+  "foto": [
+   "02",
+   "La famiglia di La Sala"
+  ]
+ },
+ "servizi": {
+  "k": "Ospitalità",
+  "t": "Le giornate *a La Sala*",
+  "items": [
+   [
+    "All’aperto",
+    "Piscina e giardino",
+    "Ombra, sedie a sdraio e colline a perdita d’occhio."
+   ],
+   [
+    "In tavola",
+    "Olio di casa",
+    "L’extravergine viene dai nostri diciotto ettari."
+   ],
+   [
+    "Nei dintorni",
+    "Cavalli e golf",
+    "Un maneggio a 3 km e il Golf Ugolino a 12 km."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "25",
+   "Il cortile alberato"
+  ],
+  [
+   "10",
+   "Camera matrimoniale"
+  ],
+  [
+   "19",
+   "Soggiorno con credenza antica"
+  ],
+  [
+   "05",
+   "Il casale di sera"
+  ],
+  [
+   "23",
+   "Una cucina"
+  ]
+ ],
+ "chiusura": {
+  "foto": "00",
+  "t": "Una settimana *in collina*?",
+  "p": "Scriveteci le date: vi diciamo subito quale dei cinque appartamenti è libero."
+ },
+ "contatti": {
+  "tel": "+390558547962",
+  "tel_testo": "+39 0558 547962",
+  "email": "info@agriturismolasala.it",
+  "indirizzo": [
+   "Via Corrado Raspini 23, La Panca",
+   "50022 Greve in Chianti (FI)"
+  ]
+ }
+}

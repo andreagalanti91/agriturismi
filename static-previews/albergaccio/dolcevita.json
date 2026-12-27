@@ -1,0 +1,147 @@
+{
+ "nome": "L'Albergaccio",
+ "sigla": "A",
+ "comune": "Siena",
+ "palette": "terra",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "B&B e Casa Vacanze",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/albergaccio"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/albergaccio"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "luoghi/siena-g",
+   "Siena e la sua campagna"
+  ],
+  "t": "Le grate sono rimaste. *Voi siete liberi*.",
+  "p": "Un carcere medievale del Duecento, oggi casa di una famiglia senese: camere e sei appartamenti a pochi minuti dal centro di Siena."
+ },
+ "casa": {
+  "k": "La storia",
+  "t": "Da prigione *a casa*",
+  "p": [
+   "L’Albergaccio nasce nel XIII secolo come carcere, nella campagna più vicina alle mura di Siena. Oggi è ristrutturato, ma archi, mattoni e finestre con le grate raccontano ancora chi ci passava.",
+   "La nostra famiglia ci vive da quattro generazioni. Vi ospitiamo come ospiteremmo un amico."
+  ],
+  "punti": [
+   "Parcheggio gratuito",
+   "Centro in 5-10 minuti con il minibus",
+   "Giardino, frutteto e oliveto"
+  ],
+  "foto": [
+   [
+    "06",
+    "La facciata antica in mattoni"
+   ],
+   [
+    "05",
+    "Le case dell’Albergaccio"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Camere e *Casa Vacanze*",
+  "items": [
+   {
+    "nome": "La Cella",
+    "foto": "10",
+    "p": "Un grande salone, archi monumentali e quattro finestre con le grate originali del carcere.",
+    "cat": "Appartamento",
+    "specs": "70 mq"
+   },
+   {
+    "nome": "La Fune",
+    "foto": "12",
+    "p": "Al primo piano: una delle camere è ricavata in un’antica cella che conserva il suo arco.",
+    "cat": "Appartamento",
+    "specs": "65 mq · due camere"
+   },
+   {
+    "nome": "Le camere",
+    "foto": "13",
+    "p": "Ampie, con una o due finestre e un soggiorno separato per rilassarsi.",
+    "cat": "Bed & breakfast"
+   }
+  ],
+  "lead": "Sei appartamenti e camere con soggiorno in comune e vista sulla campagna."
+ },
+ "chi": {
+  "k": "La famiglia",
+  "t": "Quattro generazioni *di senesi*",
+  "p": [
+   "Siamo innamorati di Siena e ve la raccontiamo volentieri: le contrade, i vicoli, i posti dove mangiamo noi."
+  ],
+  "foto": [
+   "09",
+   "Foto di famiglia d’epoca"
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "L’auto *resta ferma*",
+  "items": [
+   [
+    "Minibus",
+    "In centro senza pensieri",
+    "Passa ogni 15 minuti e vi lascia vicino a Piazza del Campo."
+   ],
+   [
+    "In viaggio",
+    "Bici e Francigena",
+    "Un locale coperto per le bici e una sosta per chi cammina."
+   ],
+   [
+    "Rete",
+    "Wi-Fi anche in giardino",
+    "Gratuito negli appartamenti e all’aperto."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "16",
+   "Le colline al tramonto"
+  ],
+  [
+   "15",
+   "Il cielo della sera"
+  ],
+  [
+   "18",
+   "Una rosa del giardino"
+  ],
+  [
+   "19",
+   "I pomodori dell’orto"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Siena, *da vicino*",
+  "p": "Scriveteci: prenotando con noi avete il prezzo migliore."
+ },
+ "contatti": {
+  "tel": "+393494621729",
+  "tel_testo": "+39 349 4621729",
+  "wa": "393494621729",
+  "email": "info@albergaccio.com",
+  "indirizzo": [
+   "Strada Cassia Sud 158A-170",
+   "53100 Siena"
+  ]
+ }
+}

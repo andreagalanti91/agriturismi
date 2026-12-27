@@ -1,0 +1,113 @@
+{
+ "nome": "Hotel Alma Domus",
+ "sigla": "AD",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Hotel",
+ "cin": "IT052032A1LE8W45TD",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Hotel-Alma-Domus/94071106605"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "Il Duomo di Siena di sera visto dall’Alma Domus"
+  ],
+  "t": "La vostra finestra *su Siena*",
+  "p": "Nel complesso del Santuario di Santa Caterina, a cinque minuti a piedi da Piazza del Campo."
+ },
+ "casa": {
+  "k": "L’hotel",
+  "t": "Dove abitava *Caterina*",
+  "p": [
+   "L’Alma Domus fa parte dell’antico complesso del Santuario di Santa Caterina, nel territorio della Nobile Contrada dell’Oca.",
+   "Molte camere hanno un balcone o una finestra sul centro storico e sul Duomo."
+  ],
+  "punti": [
+   "Piazza del Campo in 5 minuti",
+   "Balconi con vista sul Duomo",
+   "Colazione a buffet"
+  ],
+  "foto": [
+   [
+    "08",
+    "La vista dal balcone"
+   ],
+   [
+    "04",
+    "La sala dell’hotel"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Svegliarsi *davanti al Duomo*",
+  "items": [
+   {
+    "nome": "Con balcone",
+    "foto": "06",
+    "p": "La porta si apre sui tetti e sulla cattedrale."
+   },
+   {
+    "nome": "Moderna",
+    "foto": "07",
+    "p": "Colori scuri, letto comodo e luce naturale."
+   },
+   {
+    "nome": "Classica",
+    "foto": "11",
+    "p": "Tranquilla, nella via più silenziosa del quartiere."
+   },
+   {
+    "nome": "Matrimoniale",
+    "foto": "12",
+    "p": "Pratica e luminosa."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Al mattino *c’è profumo di dolci*",
+  "items": [
+   [
+    "Colazione",
+    "Buffet",
+    "Croissant caldi, torte, yogurt e il caffè del nostro bar."
+   ],
+   [
+    "Auto",
+    "Parcheggi vicini",
+    "Liberi intorno alla Fortezza, a 300-400 metri."
+   ],
+   [
+    "Storia",
+    "Il Santuario",
+    "L’oratorio della Cucina, quello della Camera e la chiesa del Crocifisso."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "03",
+  "t": "Chiedete *la camera con vista*",
+  "p": "Scriveteci le date: vi diciamo se il balcone è libero."
+ },
+ "contatti": {
+  "tel": "+39057744177",
+  "tel_testo": "+39 0577 44177",
+  "email": "info@hotelalmadomus.it",
+  "indirizzo": [
+   "Via Camporegio 37",
+   "53100 Siena"
+  ]
+ }
+}

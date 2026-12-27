@@ -1,0 +1,77 @@
+{
+ "nome": "Hotel La Perla",
+ "sigla": "P",
+ "comune": "Siena",
+ "palette": "pietra",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Hotel",
+ "hero": {
+  "foto": [
+   "01",
+   "I tetti di Siena visti dall’alto"
+  ],
+  "t": "Un palazzo del Duecento *in Piazza Indipendenza*",
+  "p": "Un piccolo albergo nel centro storico di Siena, vicino a musei, chiese e università."
+ },
+ "casa": {
+  "k": "L’albergo",
+  "t": "Fuori dal tempo, *dentro la città*",
+  "p": [
+   "La Perla si trova in un edificio del tredicesimo secolo: una testimonianza della Siena medievale in cui si può dormire.",
+   "Siamo in Piazza Indipendenza. Monumenti, bar, ristoranti e l’università sono tutti a pochi passi."
+  ],
+  "punti": [
+   "Centro storico",
+   "Edificio del XIII secolo",
+   "Vicino all’università"
+  ],
+  "foto": [
+   [
+    "00",
+    "Una camera dell’albergo"
+   ],
+   [
+    "02",
+    "I mattoni delle strade di Siena"
+   ]
+  ]
+ },
+ "servizi": {
+  "k": "Arrivare",
+  "t": "Più facile *di quanto sembri*",
+  "items": [
+   [
+    "Parcheggio",
+    "Fortezza Medicea",
+    "Si lascia l’auto lungo Strada di Pescaia."
+   ],
+   [
+    "Parcheggio",
+    "Santa Caterina",
+    "Poi si sale verso il centro con la risalita."
+   ],
+   [
+    "A piedi",
+    "San Domenico",
+    "La basilica è a pochi minuti dall’albergo."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Siena comincia *dalla porta*",
+  "p": "Prenotate direttamente con noi."
+ },
+ "contatti": {
+  "tel": "+39057747144",
+  "tel_testo": "+39 0577 47144",
+  "email": "info@hotellaperlasiena.com",
+  "indirizzo": [
+   "Piazza Indipendenza",
+   "53100 Siena"
+  ],
+  "booking": "https://www.secure-reservation.cloud/booking-engine/?portal=albergolaperla-siena"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "nome": "BnB Paolina",
+ "sigla": "BP",
+ "comune": "Siena",
+ "palette": "rosa",
+ "font": "newsreader",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Bed & Breakfast",
+ "hero": {
+  "foto": [
+   "05",
+   "La campagna senese dalla finestra di Paolina"
+  ],
+  "t": "La finestra *di Paolina*",
+  "p": "Un piccolo b&b dentro le mura di Siena, in via delle Cerchia, con la campagna davanti."
+ },
+ "casa": {
+  "k": "Il b&b",
+  "t": "Dentro le mura, *davanti ai campi*",
+  "p": [
+   "Via delle Cerchia è uno di quei punti di Siena in cui la città finisce all’improvviso e comincia il verde.",
+   "Le camere hanno travi, tessuti curati e una luce che cambia tutto il giorno. Siamo in zona a traffico limitato: vi spieghiamo noi come arrivare."
+  ],
+  "punti": [
+   "Dentro le mura di Siena",
+   "Vista sulla campagna",
+   "Camere con travi e cotto"
+  ],
+  "foto": [
+   [
+    "01",
+    "La sala con le travi"
+   ],
+   [
+    "03",
+    "Una finestra sulla città"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Poche, *curate*",
+  "items": [
+   {
+    "nome": "La camera gialla",
+    "foto": "04",
+    "p": "Tessuti dorati e testiera antica."
+   },
+   {
+    "nome": "La camera verde",
+    "foto": "02",
+    "p": "Fresca, con finestra e soffitto in legno."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Arrivare",
+  "t": "La ZTL *spiegata bene*",
+  "items": [
+   [
+    "Auto",
+    "Parcheggio",
+    "Si lascia fuori, poi pochi passi."
+   ],
+   [
+    "A piedi",
+    "Il centro",
+    "Pinacoteca, Duomo e Piazza del Campo."
+   ],
+   [
+    "Consigli",
+    "Giuseppe",
+    "Una telefonata e siete già orientati."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "05",
+  "t": "La vista *è questa*",
+  "p": "Scriveteci e vi teniamo la camera."
+ },
+ "contatti": {
+  "tel": "+393406674300",
+  "tel_testo": "+39 340 6674300",
+  "email": "giuseppe@samond.it",
+  "indirizzo": [
+   "Via delle Cerchia 21",
+   "53100 Siena"
+  ]
+ }
+}

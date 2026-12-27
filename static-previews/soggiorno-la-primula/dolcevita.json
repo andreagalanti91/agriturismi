@@ -1,0 +1,121 @@
+{
+ "nome": "Soggiorno La Primula",
+ "sigla": "SP",
+ "comune": "Siena",
+ "palette": "bosco",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Affittacamere",
+ "cin": "IT052032B4P3YZVWXQ",
+ "hero": {
+  "foto": [
+   "02",
+   "Siena vista dalla valle dell’Orto dei Pecci"
+  ],
+  "t": "In centro, *con la valle davanti*",
+  "p": "Camere convenienti dietro al Palazzo Comunale, affacciate sull’Orto dei Pecci."
+ },
+ "casa": {
+  "k": "Il soggiorno",
+  "t": "Siena da un lato, *il verde dall’altro*",
+  "p": [
+   "La Primula è in via di Porta Giustizia, alle spalle del Palazzo Comunale e accanto a Piazza del Mercato. Dalle finestre si vede la valle dell’Orto dei Pecci.",
+   "Le camere sono state ristrutturate con cura e i prezzi restano convenienti tutto l’anno."
+  ],
+  "punti": [
+   "Piazza del Campo a piedi",
+   "Vista sulla valle",
+   "Bagagli in auto fino alla porta"
+  ],
+  "foto": [
+   [
+    "01",
+    "Una camera con vista"
+   ],
+   [
+    "00",
+    "La casa in mattoni"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Semplici, *luminose, curate*",
+  "items": [
+   {
+    "nome": "Con vista",
+    "foto": "06",
+    "p": "Una porta finestra sul verde."
+   },
+   {
+    "nome": "Matrimoniale",
+    "foto": "03",
+    "p": "Letto comodo, armadio e bagno."
+   },
+   {
+    "nome": "Rosa",
+    "foto": "10",
+    "p": "Una finestra ad arco e colori morbidi."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Posizione",
+  "t": "Tutto *in pochi minuti*",
+  "items": [
+   [
+    "A piedi",
+    "Duomo e Battistero",
+    "E il Museo dell’Opera, senza autobus."
+   ],
+   [
+    "A cena",
+    "Piazza del Mercato",
+    "I ristoranti del quartiere sono sotto casa."
+   ],
+   [
+    "In auto",
+    "Da Porta Romana",
+    "Si passa per lasciare i bagagli, poi parcheggio comunale."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "04",
+   "Piazza del Campo"
+  ],
+  [
+   "16",
+   "Un dettaglio della camera"
+  ],
+  [
+   "13",
+   "Il corridoio"
+  ],
+  [
+   "21",
+   "Il Palazzo Pubblico"
+  ]
+ ],
+ "chiusura": {
+  "foto": "18",
+  "t": "Contattateci *e risparmiate*",
+  "p": "Il prezzo migliore è quello che vi facciamo noi."
+ },
+ "contatti": {
+  "tel": "+39057740374",
+  "tel_testo": "+39 0577 40374",
+  "wa": "393289352867",
+  "email": "info@soggiornoprimula.com",
+  "indirizzo": [
+   "Via di Porta Giustizia 4",
+   "53100 Siena"
+  ]
+ }
+}

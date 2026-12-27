@@ -1,0 +1,138 @@
+{
+ "nome": "Il Nido di Anna",
+ "sigla": "NA",
+ "comune": "San Gimignano",
+ "palette": "rosa",
+ "font": "cormorant",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Bed & Breakfast",
+ "piva": "01327520522",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/IlNidodiAnna/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/il_nido_di_anna/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "09",
+   "Un letto a baldacchino del Nido di Anna"
+  ],
+  "t": "La casa *dove Anna è cresciuta*",
+  "p": "Quattro camere romantiche a San Gimignano, curate da chi ci è nata."
+ },
+ "casa": {
+  "k": "Il nido",
+  "t": "Stanze che *l’hanno vista bambina*",
+  "p": [
+   "«Chi nasce e vive, come me, in un paese meraviglioso come San Gimignano non può che considerarsi baciata dalla fortuna.»",
+   "Questa casa appartiene alla famiglia da sempre. È qui che Anna ha imparato l’amore per le cose belle e il rispetto per ciò che i nostri cari ci lasciano."
+  ],
+  "punti": [
+   "La proprietaria sempre presente all’arrivo",
+   "Camere con colazione",
+   "Consigli su ristoranti e itinerari"
+  ],
+  "foto": [
+   [
+    "04",
+    "Una lettera degli ospiti"
+   ],
+   [
+    "25",
+    "Fiori bianchi"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Quattro *piccoli rifugi*",
+  "items": [
+   {
+    "nome": "Cinguettio",
+    "foto": "05",
+    "p": "Tende leggere sul letto e tinte tenui."
+   },
+   {
+    "nome": "Charlotte",
+    "foto": "17",
+    "p": "Tessuti a fiori e travi in legno."
+   },
+   {
+    "nome": "Nella Primavera",
+    "foto": "07",
+    "p": "Toni caldi, per una pausa romantica."
+   },
+   {
+    "nome": "Le Miroir",
+    "foto": "08",
+    "p": "Blu profondo e bianco."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Accoglienza",
+  "t": "Come *in famiglia*",
+  "items": [
+   [
+    "Arrivo",
+    "Vi accoglie Anna",
+    "E vi saluta quando partite."
+   ],
+   [
+    "Dalle 8:30",
+    "Colazione",
+    "Con calma, al Nido."
+   ],
+   [
+    "Città",
+    "San Gimignano",
+    "Le torri, le piazze e gli angoli meno conosciuti."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "13",
+   "San Gimignano"
+  ],
+  [
+   "22",
+   "La finestra sul giardino"
+  ],
+  [
+   "18",
+   "Un cuore alla porta"
+  ],
+  [
+   "03",
+   "Il tramonto"
+  ],
+  [
+   "20",
+   "Tende leggere"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/san-gimignano-g",
+  "t": "Regalatevi *una pausa*",
+  "p": "Scrivete ad Anna: vi risponde di persona."
+ },
+ "contatti": {
+  "tel": "+393345865623",
+  "tel_testo": "+39 334 5865623",
+  "email": "info@ilnidodianna.it",
+  "indirizzo": [
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "nome": "Poggetto di Montese",
+ "sigla": "PM",
+ "comune": "San Gimignano",
+ "palette": "ocra",
+ "font": "playfair",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Casa vacanze",
+ "piva": "01177650528",
+ "hero": {
+  "foto": [
+   "07",
+   "Le torri di San Gimignano emergono dalla nebbia"
+  ],
+  "t": "Svegliarsi *davanti alle torri*",
+  "p": "Due appartamenti in un casolare a Cellole, con giardino e San Gimignano all’orizzonte."
+ },
+ "casa": {
+  "k": "Il casolare",
+  "t": "Il panorama *è in giardino*",
+  "p": [
+   "Al Poggetto di Montese le torri di San Gimignano si vedono dal prato: rosa all’alba, nere al tramonto, sospese sulla nebbia d’autunno.",
+   "Gli appartamenti sono al piano terra, luminosi e curati, con tutto quello che serve per cucinare e rilassarsi."
+  ],
+  "punti": [
+   "Forno a legna e barbecue in giardino",
+   "Consumi, biancheria e pulizie compresi",
+   "Animali benvenuti su richiesta"
+  ],
+  "foto": [
+   [
+    "16",
+    "Due sedie davanti a San Gimignano"
+   ],
+   [
+    "02",
+    "Il forno tra le rose"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Le Papere *e Le Rondini*",
+  "items": [
+   {
+    "nome": "Le Papere",
+    "foto": "17",
+    "p": "Soggiorno luminoso, cucina completa e uscita sul prato.",
+    "cat": "Piano terra",
+    "specs": "2 persone + 1 bambino"
+   },
+   {
+    "nome": "Le Rondini",
+    "foto": "25",
+    "p": "Una camera con letto matrimoniale e la porta finestra sul giardino.",
+    "cat": "Piano terra",
+    "specs": "2 persone"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Compreso",
+  "t": "Un prezzo, *senza aggiunte*",
+  "items": [
+   [
+    "Nel prezzo",
+    "Riscaldamento e consumi",
+    "Compresi, come la pulizia finale."
+   ],
+   [
+    "Con i bambini",
+    "Lettino e seggiolone",
+    "Su richiesta, senza problemi."
+   ],
+   [
+    "In casa",
+    "Lavanderia e Wi-Fi",
+    "E una piccola biblioteca per le ore lente."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "05",
+   "San Gimignano al tramonto"
+  ],
+  [
+   "14",
+   "Le poltrone in giardino"
+  ],
+  [
+   "15",
+   "La colazione all’aperto"
+  ],
+  [
+   "20",
+   "La cucina"
+  ],
+  [
+   "12",
+   "Il prato"
+  ]
+ ],
+ "chiusura": {
+  "foto": "05",
+  "t": "La vista *è compresa*",
+  "p": "Scriveteci le date, il soggiorno minimo è di tre notti."
+ },
+ "contatti": {
+  "tel": "+390577941673",
+  "tel_testo": "+39 0577 941673",
+  "email": "info@poggettodimontese.net",
+  "indirizzo": [
+   "Loc. Cellole-Montese 40A",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

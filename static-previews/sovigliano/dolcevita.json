@@ -1,0 +1,68 @@
+{
+ "nome": "Sovigliano",
+ "sigla": "S",
+ "comune": "Barberino Tavarnelle",
+ "palette": "ocra",
+ "font": "newsreader",
+ "lat": 43.5405,
+ "lng": 11.1719,
+ "tipo": "Agriturismo",
+ "cin": "IT048054B5W8E63J4H",
+ "piva": "03140000484",
+ "hero": {
+  "foto": [
+   "luoghi/chianti-g",
+   "Le colline del Chianti"
+  ],
+  "t": "Il vostro *buen ritiro*",
+  "p": "Un agriturismo di famiglia a Barberino Tavarnelle, dove si legge, si cucina e si dipinge la seta."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Amici, *prima che ospiti*",
+  "p": [
+   "Immaginate una casa nella campagna del Chianti dove una famiglia vi accoglie nel suo privato. È Sovigliano.",
+   "C’è tempo per la fotografia, per il disegno, per il libro che avevate messo da parte. Il paese è vicino e ben fornito."
+  ],
+  "punti": [
+   "Appartamenti e camere",
+   "Piscina",
+   "Parcheggio privato"
+  ]
+ },
+ "servizi": {
+  "k": "Soggiorno",
+  "t": "Camere, case *e botteghe*",
+  "items": [
+   [
+    "Appartamento",
+    "Aiale",
+    "4+1 persone, terrazza privata e vista sul giardino alberato."
+   ],
+   [
+    "Camere",
+    "Bed & breakfast",
+    "Tutte doppie, al primo piano, con una grande cucina con camino in comune."
+   ],
+   [
+    "Esperienza",
+    "Pittura su seta",
+    "Da un’artigiana di Barberino, a 2 km."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/chianti-g",
+  "t": "Che libro *vi portate?*",
+  "p": "Scriveteci: vi diciamo la poltrona migliore."
+ },
+ "contatti": {
+  "tel": "+390558076217",
+  "tel_testo": "+39 0558 076217",
+  "email": "info@sovigliano.com",
+  "indirizzo": [
+   "Strada Magliano 9",
+   "50028 Barberino Tavarnelle (FI)"
+  ]
+ }
+}

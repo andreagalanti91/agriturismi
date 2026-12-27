@@ -1,0 +1,135 @@
+{
+ "nome": "Domus Il Palio",
+ "sigla": "DP",
+ "comune": "Siena",
+ "palette": "pietra",
+ "font": "fraunces",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "B&B",
+ "piva": "01437390527",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/Domus-il-Palio-143716396230577/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "14",
+   "Una camera della Domus Il Palio"
+  ],
+  "t": "Bene per chi arriva *in treno, in bus, in fretta*",
+  "p": "Un b&b in viale Sardegna, vicino al Policlinico Le Scotte, per turismo, lavoro e studio."
+ },
+ "casa": {
+  "k": "Il b&b",
+  "t": "Comodo *per davvero*",
+  "p": [
+   "Domus Il Palio è in una posizione pratica per chi si muove in auto, in treno o in autobus. L’ospedale universitario e il polo di San Miniato sono vicinissimi.",
+   "C’è anche una camera senza barriere architettoniche."
+  ],
+  "punti": [
+   "Aria condizionata e Wi-Fi",
+   "Welcome Breakfast compresa",
+   "Camera accessibile"
+  ],
+  "foto": [
+   [
+    "05",
+    "Il pergolato nel cortile"
+   ],
+   [
+    "07",
+    "La sala colazioni"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Quattro *possibilità*",
+  "items": [
+   {
+    "nome": "Standard",
+    "foto": "01",
+    "p": "Tutto il necessario, ben fatto."
+   },
+   {
+    "nome": "Deluxe",
+    "foto": "13",
+    "p": "Più spazio e finiture curate."
+   },
+   {
+    "nome": "Suite",
+    "foto": "14",
+    "p": "La più ampia, per un’occasione."
+   },
+   {
+    "nome": "Accessibile",
+    "foto": "19",
+    "p": "Senza barriere architettoniche."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Per ogni *motivo di viaggio*",
+  "items": [
+   [
+    "Salute",
+    "Le Scotte",
+    "L’ospedale è a pochi minuti."
+   ],
+   [
+    "Lavoro",
+    "San Miniato",
+    "Il polo direzionale è vicino."
+   ],
+   [
+    "Città",
+    "Il centro",
+    "Con l’autobus, senza pensare al parcheggio."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "02",
+   "La colazione di benvenuto"
+  ],
+  [
+   "09",
+   "Il balcone"
+  ],
+  [
+   "08",
+   "La terrazza"
+  ],
+  [
+   "18",
+   "L’angolo del caffè"
+  ],
+  [
+   "03",
+   "Il set di cortesia"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Per quale motivo *venite a Siena?*",
+  "p": "Scrivetecelo: vi consigliamo la camera adatta."
+ },
+ "contatti": {
+  "tel": "+393483707648",
+  "tel_testo": "+39 348 3707648",
+  "email": "info@domusilpalio.it",
+  "indirizzo": [
+   "Viale Sardegna 25",
+   "53100 Siena"
+  ]
+ }
+}

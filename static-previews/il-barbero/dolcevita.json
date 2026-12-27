@@ -1,0 +1,135 @@
+{
+ "nome": "Il Barbero",
+ "sigla": "B",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "B&B",
+ "cin": "IT052032B45L6GNOIJ",
+ "piva": "01442030522",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/bbilbarbero/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "07",
+   "La vista sui tetti di Siena dal Barbero"
+  ],
+  "t": "Dormire *con Topolone*",
+  "p": "Camere moderne con i nomi dei cavalli del Palio, nel centro storico di Siena."
+ },
+ "casa": {
+  "k": "Il b&b",
+  "t": "Il barbero *è il cavallo del Palio*",
+  "p": [
+   "Ogni camera porta il nome di un cavallo: Baiardo, Brandano, Giove, Quarnero, Rimini, Topolone, Vittorio.",
+   "Siamo a pochi passi dal Duomo e da Piazza del Campo. C’è un giardino interno, aperto a tutti gli ospiti."
+  ],
+  "punti": [
+   "Giardino interno",
+   "Colazione con vista sui tetti",
+   "Wi-Fi gratuito"
+  ],
+  "foto": [
+   [
+    "04",
+    "La targa della camera Topolone"
+   ],
+   [
+    "08",
+    "La sala colazioni"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Sette nomi *da corsa*",
+  "items": [
+   {
+    "nome": "Sul giardino",
+    "foto": "01",
+    "p": "Tranquilla, con bagno privato."
+   },
+   {
+    "nome": "Rossa",
+    "foto": "06",
+    "p": "Un colore deciso, come le contrade."
+   },
+   {
+    "nome": "Design",
+    "foto": "20",
+    "p": "Testata trapuntata e luce morbida."
+   },
+   {
+    "nome": "Classica",
+    "foto": "19",
+    "p": "Grigi eleganti e finestra sulla città."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Al mattino *con calma*",
+  "items": [
+   [
+    "8:30 - 10:00",
+    "Colazione",
+    "Marmellate, croissant, torte e frutta fresca."
+   ],
+   [
+    "Verde",
+    "Il giardino",
+    "Al primo piano, per una pausa."
+   ],
+   [
+    "Palio",
+    "Siena",
+    "Due volte l’anno, i cavalli veri."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "09",
+   "La frutta della colazione"
+  ],
+  [
+   "12",
+   "Una camera"
+  ],
+  [
+   "21",
+   "Un dettaglio"
+  ],
+  [
+   "11",
+   "Un bagno"
+  ],
+  [
+   "10",
+   "I dolci"
+  ]
+ ],
+ "chiusura": {
+  "foto": "07",
+  "t": "Al canape *manca il vostro nome*",
+  "p": "Chiamateci e scegliete la camera."
+ },
+ "contatti": {
+  "tel": "+393929805037",
+  "tel_testo": "+39 392 9805037",
+  "indirizzo": [
+   "Centro storico",
+   "53100 Siena"
+  ]
+ }
+}

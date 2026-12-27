@@ -1,0 +1,107 @@
+{
+ "nome": "Hotel Le Renaie",
+ "sigla": "R",
+ "comune": "San Gimignano",
+ "palette": "olivo",
+ "font": "newsreader",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "piva": "00083630525",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/hotellerenaie"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "04",
+   "La piscina fiorita dell’Hotel Le Renaie"
+  ],
+  "t": "Ortensie, limoni *e un pellegrino ogni tanto*",
+  "p": "Hotel con piscina e ristorante a Pancole, sulla Via Francigena, a 5 km da San Gimignano."
+ },
+ "casa": {
+  "k": "L’hotel",
+  "t": "Semplice, *come si deve*",
+  "p": [
+   "Le Renaie è a Pancole, un piccolo borgo a 5 km da San Gimignano. L’ingresso è proprio sull’antica Via Francigena.",
+   "Il giardino è il nostro orgoglio: una collezione di ortensie, agrumi e pini altissimi."
+  ],
+  "punti": [
+   "Piscina appartata",
+   "Ristorante Leonetto",
+   "Parcheggio privato e Wi-Fi"
+  ],
+  "foto": [
+   [
+    "16",
+    "L’hotel tra i fiori"
+   ],
+   [
+    "03",
+    "Il portico"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Class *o Superior*",
+  "items": [
+   {
+    "nome": "Class",
+    "foto": "05",
+    "p": "Con vista sulle colline."
+   },
+   {
+    "nome": "Superior",
+    "foto": "09",
+    "p": "Bagno più grande e una terrazza sul giardino."
+   },
+   {
+    "nome": "Con terrazza",
+    "foto": "12",
+    "p": "Un tavolino, due sedie e il verde."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Il bello *di fermarsi*",
+  "items": [
+   [
+    "Tavola",
+    "Leonetto",
+    "Una tradizione di famiglia, con terrazza."
+   ],
+   [
+    "Musica",
+    "Giardino dei limoni",
+    "Serate dal vivo d’estate."
+   ],
+   [
+    "Cammino",
+    "Via Francigena",
+    "Tra Gambassi e San Gimignano."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "00",
+  "t": "Il giardino *è in fiore*",
+  "p": "Scriveteci: rispondiamo noi, nella vostra lingua."
+ },
+ "contatti": {
+  "tel": "+3905771607452",
+  "tel_testo": "+39 0577 1607452",
+  "email": "info@hotellerenaie.com",
+  "indirizzo": [
+   "Loc. Pancole",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

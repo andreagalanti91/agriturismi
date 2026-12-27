@@ -1,0 +1,139 @@
+{
+ "nome": "Casa al Bosco",
+ "sigla": "B",
+ "comune": "Volterra",
+ "palette": "pietra",
+ "font": "fraunces",
+ "lat": 43.4016,
+ "lng": 10.861,
+ "tipo": "Agriturismo",
+ "piva": "01332570504",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Agriturismo-CASA-AL-BOSCO/312491887024"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "15",
+   "La casa colonica di Casa al Bosco"
+  ],
+  "t": "In cima alla collina, *lontano da tutto*",
+  "p": "Quattro appartamenti in una casa colonica di fine Ottocento, con piscina e ristorante, nella campagna di Volterra."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Restaurata *senza cambiarla*",
+  "p": [
+   "Casa al Bosco sta sulla sommità di una collina, in un paesaggio ancora intatto. La casa è di fine Ottocento ed è stata restaurata mantenendo i suoi caratteri originali.",
+   "C’è anche il ristorante, con la cucina tipica toscana."
+  ],
+  "punti": [
+   "Piscina da fine aprile a metà ottobre",
+   "Ristorante toscano",
+   "Wi-Fi illimitato"
+  ],
+  "foto": [
+   [
+    "10",
+    "La piscina tra i fiori"
+   ],
+   [
+    "00",
+    "La casa in pietra"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Da quattro *a dieci persone*",
+  "items": [
+   {
+    "nome": "Roberto",
+    "foto": "03",
+    "p": "Pietra a vista e zona giorno con divano.",
+    "specs": "69 mq · 4+2 posti"
+   },
+   {
+    "nome": "Federico",
+    "foto": "23",
+    "p": "Il più grande, per due famiglie o un gruppo di amici.",
+    "specs": "160 mq · 8+2 posti"
+   },
+   {
+    "nome": "Granaio",
+    "foto": "01",
+    "p": "Archi in mattoni e cucina spaziosa.",
+    "specs": "95 mq · 6+2 posti"
+   },
+   {
+    "nome": "Cipresso",
+    "foto": "21",
+    "p": "Raccolto e luminoso.",
+    "specs": "50 mq · 4 posti"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Tutto *quassù*",
+  "items": [
+   [
+    "Estate",
+    "Piscina",
+    "Con lettini, ombrelloni e vista sui monti."
+   ],
+   [
+    "Tavola",
+    "Ristorante",
+    "Piatti toscani senza prendere l’auto."
+   ],
+   [
+    "Città",
+    "Volterra",
+    "Mura etrusche, teatro romano e alabastro."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "12",
+   "Gli ombrelloni"
+  ],
+  [
+   "07",
+   "Il viale"
+  ],
+  [
+   "22",
+   "Una camera"
+  ],
+  [
+   "02",
+   "Il camino"
+  ],
+  [
+   "19",
+   "Le piante sulla facciata"
+  ]
+ ],
+ "chiusura": {
+  "foto": "18",
+  "t": "Salite *in collina*",
+  "p": "Diteci quanti siete e vi indichiamo l’appartamento adatto."
+ },
+ "contatti": {
+  "tel": "+393312395415",
+  "tel_testo": "+39 331 2395415",
+  "email": "info@agriturismocasaalbosco.com",
+  "indirizzo": [
+   "Loc. Cozzano",
+   "56048 Volterra (PI)"
+  ]
+ }
+}

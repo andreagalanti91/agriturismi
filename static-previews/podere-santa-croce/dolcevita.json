@@ -1,0 +1,67 @@
+{
+ "nome": "Podere Santa Croce",
+ "sigla": "SC",
+ "comune": "San Gimignano",
+ "palette": "olivo",
+ "font": "fraunces",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Agriturismo",
+ "piva": "00526280524",
+ "hero": {
+  "foto": [
+   "luoghi/san-gimignano-g",
+   "Le torri di San Gimignano"
+  ],
+  "t": "A quattrocento metri *da Porta San Matteo*",
+  "p": "Tre camere, un appartamento e la colazione nel vecchio granaio. San Gimignano si raggiunge a piedi."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Pochi ospiti, *che amiamo incontrare*",
+  "p": [
+   "Al Podere Santa Croce ci sono dieci posti letto in tutto. È una scelta: con i nostri ospiti ci piace parlare, di giorno e la sera.",
+   "La colazione si serve nel vecchio granaio ristrutturato. Siamo aperti anche in inverno."
+  ],
+  "punti": [
+   "Porta San Matteo a 400 metri",
+   "Parcheggio per gli ospiti",
+   "Aperto anche d’inverno"
+  ]
+ },
+ "servizi": {
+  "k": "Soggiorno",
+  "t": "Camere *e appartamento*",
+  "items": [
+   [
+    "Tre camere",
+    "Doppie con bagno",
+    "Per due persone, con la colazione nel granaio."
+   ],
+   [
+    "Appartamento",
+    "Per quattro persone",
+    "Con cucina, per chi si ferma di più."
+   ],
+   [
+    "Colazione",
+    "Nel vecchio granaio",
+    "Ristrutturato e aperto tutto l’anno."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/san-gimignano-g",
+  "t": "Lasciate *l’auto da noi*",
+  "p": "E andate in centro a piedi. Scriveteci per le disponibilità."
+ },
+ "contatti": {
+  "tel": "+390577943073",
+  "tel_testo": "+39 0577 943073",
+  "email": "info@agriturismosantacroce.it",
+  "indirizzo": [
+   "Loc. Santa Croce",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

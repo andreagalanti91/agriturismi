@@ -1,0 +1,144 @@
+{
+ "nome": "Il Borghetto",
+ "sigla": "B",
+ "comune": "San Gimignano",
+ "palette": "vino",
+ "font": "playfair",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Country Resort",
+ "cin": "IT052028B4UXNI4C3R",
+ "piva": "00976400523",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/ilborghettotuscanholidays/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/ilborghetto_tuscanholidays/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "00",
+   "Il Borghetto dall’alto, tra le vigne"
+  ],
+  "t": "Una villa storica *con le porte aperte*",
+  "p": "Appartamenti in una dimora storica di Cortennano, alle porte di San Gimignano."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Da casa padronale *a casa di tutti*",
+  "p": [
+   "Il Borghetto è una dimora storica immersa nella campagna di San Gimignano. Oggi è divisa in appartamenti e ha un parco con piscina.",
+   "L’atmosfera è rimasta familiare. Il resto è cotto, travi e giardini."
+  ],
+  "punti": [
+   "Parco con piscina",
+   "Degustazioni di vino e olio",
+   "Prenotazione online"
+  ],
+  "foto": [
+   [
+    "05",
+    "La villa di sera"
+   ],
+   [
+    "14",
+    "La piscina tra gli alberi"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Tradition, Dépendance, *Elegance*",
+  "items": [
+   {
+    "nome": "Tradition",
+    "foto": "02",
+    "p": "Camera romantica e atmosfera di campagna.",
+    "specs": "3-4 persone"
+   },
+   {
+    "nome": "Dépendance",
+    "foto": "08",
+    "p": "Indipendente, per due famiglie amiche.",
+    "specs": "Fino a 6 persone"
+   },
+   {
+    "nome": "Elegance",
+    "foto": "07",
+    "p": "Tre camere con accesso al giardino.",
+    "specs": "Fino a 6 persone"
+   },
+   {
+    "nome": "Le cucine",
+    "foto": "04",
+    "p": "Tavoli grandi, travi e tutto il necessario."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Esperienze",
+  "t": "Il gusto *del posto*",
+  "items": [
+   [
+    "Calice",
+    "Degustazioni",
+    "Vino e olio delle colline intorno."
+   ],
+   [
+    "Grembiule",
+    "Cucina",
+    "Con gli chef, ai fornelli."
+   ],
+   [
+    "Campagna",
+    "Passeggiate",
+    "Tra vigneti e papaveri."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "01",
+   "La piscina in fiore"
+  ],
+  [
+   "10",
+   "Una tavola nel prato"
+  ],
+  [
+   "13",
+   "Un angolo del giardino"
+  ],
+  [
+   "03",
+   "Un antipasto"
+  ],
+  [
+   "18",
+   "Una passeggiata"
+  ]
+ ],
+ "chiusura": {
+  "foto": "19",
+  "t": "La campagna *è apparecchiata*",
+  "p": "Diteci quanti siete: vi proponiamo l’appartamento giusto."
+ },
+ "contatti": {
+  "tel": "+390577941780",
+  "tel_testo": "+39 0577 941780",
+  "email": "info@ilborghettotuscanholidays.com",
+  "indirizzo": [
+   "Loc. Cortennano 21/23",
+   "53037 San Gimignano (SI)"
+  ],
+  "booking": "https://www.simplebooking.it/ibe/search?hid=5893&lang=IT"
+ }
+}

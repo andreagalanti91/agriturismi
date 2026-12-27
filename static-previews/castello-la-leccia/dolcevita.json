@@ -1,0 +1,122 @@
+{
+ "nome": "Castello La Leccia",
+ "sigla": "CL",
+ "comune": "Castellina in Chianti",
+ "palette": "vino",
+ "font": "cormorant",
+ "lat": 43.4697,
+ "lng": 11.2887,
+ "cin": "IT052005B5UBC6JEW4",
+ "piva": "00520660523",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/castellolaleccia"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/castellolaleccia/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "04",
+   "Castello La Leccia tra i vigneti al tramonto"
+  ],
+  "t": "Dodici camere, *tre città all’orizzonte*",
+  "p": "Un castello biologico nel Chianti Classico: vino, olio, ristorante e piscina."
+ },
+ "casa": {
+  "k": "Il castello",
+  "t": "Benvenuti *a casa nostra*",
+  "p": [
+   "La Leccia è un’azienda agricola biologica con dodici camere, da 21 a 55 metri quadri. Tutte guardano la campagna.",
+   "Dal giardino all’italiana la vista arriva a Siena, San Gimignano e Monteriggioni."
+  ],
+  "punti": [
+   "Piscina panoramica",
+   "Vigneti biologici",
+   "Tour della cantina"
+  ],
+  "foto": [
+   [
+    "05",
+    "Il castello di sera"
+   ],
+   [
+    "03",
+    "La piscina sull’orizzonte"
+   ]
+  ]
+ },
+ "evidenza": {
+  "k": "Il ristorante",
+  "t": "Piccolo piatto, *grande panorama*",
+  "p": "Cucina toscana con i prodotti biologici del castello.",
+  "foto": [
+   "17",
+   "Lo chef al lavoro"
+  ],
+  "inset": [
+   "15",
+   "Un piatto davanti alla piscina"
+  ]
+ },
+ "servizi": {
+  "k": "Esperienze",
+  "t": "Giorni *pieni o vuoti*",
+  "items": [
+   [
+    "In sella",
+    "E-bike, Vespa, auto d’epoca",
+    "Le prenotiamo noi."
+   ],
+   [
+    "In cantina",
+    "Il tour",
+    "Comincia dal giardino, finisce nel bicchiere."
+   ],
+   [
+    "Con calma",
+    "Yoga e massaggi",
+    "Pacchetti per coppie e lune di miele."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "00",
+   "Una camera del castello"
+  ],
+  [
+   "16",
+   "Un assaggio in cantina"
+  ],
+  [
+   "23",
+   "L’auto d’epoca"
+  ],
+  [
+   "14",
+   "Un aperitivo in giardino"
+  ],
+  [
+   "20",
+   "La mongolfiera"
+  ]
+ ],
+ "chiusura": {
+  "foto": "04",
+  "t": "Il tramonto *è da questa parte*",
+  "p": "Scriveteci per una camera, una cena o una festa."
+ },
+ "contatti": {
+  "tel": "+390577743148",
+  "tel_testo": "+39 0577 743148",
+  "email": "info@castellolaleccia.com",
+  "indirizzo": [
+   "Loc. La Leccia",
+   "53011 Castellina in Chianti (SI)"
+  ]
+ }
+}

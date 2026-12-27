@@ -1,0 +1,133 @@
+{
+ "nome": "Locanda Il Gallo",
+ "sigla": "LG",
+ "comune": "Greve in Chianti",
+ "palette": "terra",
+ "font": "playfair",
+ "lat": 43.64,
+ "lng": 11.3,
+ "cin": "IT048021A1TC3PEOK5",
+ "piva": "04338900485",
+ "hero": {
+  "foto": [
+   "03",
+   "La facciata della Locanda Il Gallo illuminata di sera"
+  ],
+  "t": "Si cena *e si resta a dormire*",
+  "p": "Ristorante, pizzeria e camere a Chiocchio, sulla strada del Chianti tra Firenze e Greve."
+ },
+ "casa": {
+  "k": "La locanda",
+  "t": "Nata da una passione, *nel 1991*",
+  "p": [
+   "Alessio Pesucci ha rilevato questi locali nel 1991 e, un lavoro dopo l’altro, ne ha fatto una locanda caratteristica e informale. Genuinità e cortesia vengono prima di tutto il resto.",
+   "Si arriva facilmente in auto o con i mezzi pubblici: è una buona base per girare la Toscana."
+  ],
+  "punti": [
+   "Parcheggio privato",
+   "Ristorante e pizzeria al piano terra",
+   "Firenze a circa 15 km"
+  ],
+  "foto": [
+   [
+    "19",
+    "Il balcone fiorito"
+   ],
+   [
+    "12",
+    "La terrazza con le piante"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Pietra a vista *e luce calda*",
+  "items": [
+   {
+    "nome": "Con pietra a vista",
+    "foto": "21",
+    "p": "Una parete in pietra antica dietro il letto e pavimenti in cotto.",
+    "cat": "Matrimoniale"
+   },
+   {
+    "nome": "Con balcone",
+    "foto": "10",
+    "p": "Uno spazio all’aperto, tra le piante, per il caffè della mattina.",
+    "cat": "Matrimoniale"
+   },
+   {
+    "nome": "Classica",
+    "foto": "13",
+    "p": "Letto grande, scrittoio e bagno privato.",
+    "cat": "Matrimoniale"
+   },
+   {
+    "nome": "Doppia",
+    "foto": "11",
+    "p": "Finestra sul verde e tutto quello che serve.",
+    "cat": "Due letti"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Intorno",
+  "t": "Che cosa fare *in Chianti*",
+  "items": [
+   [
+    "Sport",
+    "Tennis, golf, maneggio",
+    "A poca distanza dalla locanda."
+   ],
+   [
+    "Su due ruote",
+    "Bici e scooter",
+    "A noleggio nei dintorni, per le strade del Chianti."
+   ],
+   [
+    "Dall’alto",
+    "Mongolfiera",
+    "E poi cantine ed escursioni: vi diciamo noi dove."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "08",
+   "Camera con arco in pietra"
+  ],
+  [
+   "17",
+   "La scala interna"
+  ],
+  [
+   "16",
+   "Camera matrimoniale"
+  ],
+  [
+   "23",
+   "Il bar della locanda"
+  ],
+  [
+   "05",
+   "Camera con finestra"
+  ]
+ ],
+ "chiusura": {
+  "foto": "03",
+  "t": "Un tavolo *o una camera*?",
+  "p": "O tutti e due. Scriveteci e pensiamo noi al resto."
+ },
+ "contatti": {
+  "tel": "+390558572266",
+  "tel_testo": "+39 0558 572266",
+  "email": "mail@locandailgallo.it",
+  "indirizzo": [
+   "Via Lando Conti 18, Chiocchio",
+   "50027 Greve in Chianti (FI)"
+  ]
+ }
+}

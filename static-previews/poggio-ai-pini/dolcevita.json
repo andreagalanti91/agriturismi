@@ -1,0 +1,128 @@
+{
+ "nome": "Poggio ai Pini",
+ "sigla": "PA",
+ "comune": "Certaldo",
+ "palette": "bosco",
+ "font": "newsreader",
+ "lat": 43.5479,
+ "lng": 11.0416,
+ "tipo": "Agricampeggio",
+ "piva": "04927720484",
+ "hero": {
+  "foto": [
+   "03",
+   "Il viale di cipressi di Poggio ai Pini"
+  ],
+  "t": "La tenda *all’ombra dei pini*",
+  "p": "Un agricampeggio nella pineta di un’azienda agricola, a pochi minuti da Certaldo."
+ },
+ "casa": {
+  "k": "Il campeggio",
+  "t": "Piazzole larghe, *aria buona*",
+  "p": [
+   "Poggio ai Pini è il campeggio dell’Azienda Agricola Falisca II: piazzole ampie per le tende e area sosta per i camper, sotto la pineta.",
+   "Certaldo è a pochi minuti, con il borgo di Boccaccio nella parte alta e tutti i servizi in quella bassa."
+  ],
+  "punti": [
+   "Tende e camper",
+   "Ombra della pineta",
+   "Prodotti dell’azienda in vendita diretta"
+  ],
+  "foto": [
+   [
+    "18",
+    "Gli ospiti nella pineta"
+   ],
+   [
+    "10",
+    "Le verdure dell’orto"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Il posto",
+  "t": "Vita *all’aperto*",
+  "items": [
+   {
+    "nome": "La pineta",
+    "foto": "04",
+    "p": "Spazio e ombra naturale per tutta la giornata.",
+    "cat": "Tende"
+   },
+   {
+    "nome": "L’area camper",
+    "foto": "13",
+    "p": "Una sosta comoda in mezzo al verde.",
+    "cat": "Camper"
+   },
+   {
+    "nome": "Lo spazio comune",
+    "foto": "11",
+    "p": "Tavoli, luci e chiacchiere quando fa sera.",
+    "cat": "Per tutti"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Le serate",
+  "t": "Qui *ci si conosce*",
+  "items": [
+   [
+    "Cibo",
+    "Agrifood e relax",
+    "Quello che raccogliamo finisce in tavola."
+   ],
+   [
+    "Musica",
+    "Serate insieme",
+    "Una tastiera, la brace e un po’ di compagnia."
+   ],
+   [
+    "Certaldo",
+    "Boccaccio e Mercantia",
+    "Il borgo alto e il festival degli artisti di strada."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "17",
+   "La brace"
+  ],
+  [
+   "16",
+   "Musica dal vivo"
+  ],
+  [
+   "06",
+   "La pineta di sera"
+  ],
+  [
+   "23",
+   "Bandiere al vento"
+  ],
+  [
+   "24",
+   "Il giardino"
+  ]
+ ],
+ "chiusura": {
+  "foto": "03",
+  "t": "C’è posto *per la vostra tenda*",
+  "p": "Diteci se arrivate in tenda o in camper e per quante notti."
+ },
+ "contatti": {
+  "tel": "+393899564156",
+  "tel_testo": "+39 389 9564156",
+  "wa": "393899564156",
+  "email": "info@poggioaipini.it",
+  "indirizzo": [
+   "Loc. Aia Murata, Strada Provinciale 50",
+   "50052 Certaldo (FI)"
+  ]
+ }
+}

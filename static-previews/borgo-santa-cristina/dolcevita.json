@@ -1,0 +1,135 @@
+{
+ "nome": "Borgo Santa Cristina",
+ "sigla": "SC",
+ "comune": "Gambassi Terme",
+ "palette": "olivo",
+ "font": "newsreader",
+ "lat": 43.5381,
+ "lng": 10.9538,
+ "tipo": "Agriturismo",
+ "piva": "07352560481",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/agriturismo.borgo.santacristina"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/borgo.santacristina"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "Borgo Santa Cristina tra vigne e boschi"
+  ],
+  "t": "Cento ettari di bosco, *dodici case*",
+  "p": "Un vecchio borgo ristrutturato con due piscine, a Gambassi Terme."
+ },
+ "casa": {
+  "k": "Il borgo",
+  "t": "Pietra, glicine *e silenzio*",
+  "p": [
+   "Santa Cristina è circondata da 160 ettari: cento di bosco, sessanta di vigneti e oliveti.",
+   "I dodici appartamenti sono ricavati nel vecchio borgo, ristrutturato con le caratteristiche delle coloniche toscane."
+  ],
+  "punti": [
+   "Piscina idromassaggio",
+   "Piscina per i bambini",
+   "Accoglienza familiare e discreta"
+  ],
+  "foto": [
+   [
+    "04",
+    "Una casa coperta di verde"
+   ],
+   [
+    "01",
+    "La piscina"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Nomi *di siepe e di bosco*",
+  "items": [
+   {
+    "nome": "Melograno",
+    "foto": "23",
+    "p": "Pietra chiara e ingresso sul borgo."
+   },
+   {
+    "nome": "Biancospino",
+    "foto": "20",
+    "p": "Nel cortile fiorito."
+   },
+   {
+    "nome": "Rododendro",
+    "foto": "17",
+    "p": "Tra le case più antiche."
+   },
+   {
+    "nome": "Corbezzolo",
+    "foto": "16",
+    "p": "Coperto di foglie, fresco d’estate."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Al borgo",
+  "t": "Tempo *per tutti*",
+  "items": [
+   [
+    "Acqua",
+    "Due piscine",
+    "Una con idromassaggio, una per i piccoli."
+   ],
+   [
+    "Vista",
+    "Terrazza panoramica",
+    "Per l’aperitivo e il tramonto."
+   ],
+   [
+    "Bosco",
+    "Passeggiate",
+    "Cento ettari da esplorare."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "25",
+   "La piscina tra gli alberi"
+  ],
+  [
+   "06",
+   "Il tramonto"
+  ],
+  [
+   "24",
+   "I fiori del borgo"
+  ],
+  [
+   "12",
+   "Le colline"
+  ]
+ ],
+ "chiusura": {
+  "foto": "18",
+  "t": "Il borgo *vi aspetta*",
+  "p": "Scriveteci: vi proponiamo la casa giusta."
+ },
+ "contatti": {
+  "tel": "+390571638913",
+  "tel_testo": "+39 0571 638913",
+  "email": "info@agriturismosantacristina.net",
+  "indirizzo": [
+   "Via Volterrana 56",
+   "50050 Gambassi Terme (FI)"
+  ]
+ }
+}

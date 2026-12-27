@@ -1,0 +1,153 @@
+{
+ "nome": "Villa Ducci",
+ "sigla": "D",
+ "comune": "San Gimignano",
+ "palette": "rosa",
+ "font": "playfair",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Hotel",
+ "piva": "01026940526",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/VillaDucci"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/hotel_villa_ducci/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "La piscina di Villa Ducci e le colline di San Gimignano"
+  ],
+  "t": "Le torri *a tavola con voi*",
+  "p": "Hotel con piscina e ristorante panoramico sulle colline di San Gimignano."
+ },
+ "casa": {
+  "k": "L’hotel",
+  "t": "Una villa *affacciata sulle vigne*",
+  "p": [
+   "Villa Ducci è a San Biagio, appena fuori San Gimignano. Dalla piscina e dalla terrazza lo sguardo passa sopra i vigneti e arriva alle torri.",
+   "Si può prenotare anche la mezza pensione: dopo una giornata in giro, la cena è già pronta."
+  ],
+  "punti": [
+   "Piscina panoramica",
+   "Ristorante con terrazza",
+   "Mezza pensione"
+  ],
+  "foto": [
+   [
+    "02",
+    "La terrazza apparecchiata"
+   ],
+   [
+    "13",
+    "I lettini al sole"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Ogni camera *una tinta*",
+  "items": [
+   {
+    "nome": "Camera blu",
+    "foto": "10",
+    "p": "Tessuti scuri e una luce morbida."
+   },
+   {
+    "nome": "Camera rosa",
+    "foto": "11",
+    "p": "Travi bianche, toni pastello e scrittoio."
+   },
+   {
+    "nome": "Camera verde",
+    "foto": "12",
+    "p": "Silenziosa, con vista sulla campagna."
+   },
+   {
+    "nome": "Camera classica",
+    "foto": "14",
+    "p": "Bianca e rossa, con soffitto in legno."
+   }
+  ],
+  "lead": "Verde salvia, rosa, blu notte: pareti colorate e travi chiare."
+ },
+ "evidenza": {
+  "k": "Il ristorante",
+  "t": "Cucina toscana, *vista compresa*",
+  "p": "Pasta, carne e verdure di stagione, serviti in veranda o in terrazza.",
+  "foto": [
+   "19",
+   "La sala panoramica"
+  ],
+  "inset": [
+   "17",
+   "Un primo piatto della casa"
+  ]
+ },
+ "servizi": {
+  "k": "Esperienze",
+  "t": "Vernaccia, *feste e cammini*",
+  "items": [
+   [
+    "Degustazioni",
+    "La Vernaccia in hotel",
+    "Il bianco di San Gimignano assaggiato dove nasce."
+   ],
+   [
+    "Eventi",
+    "Feste e matrimoni",
+    "Una sala luminosa e il giardino sulle colline."
+   ],
+   [
+    "Cammini",
+    "Via Francigena",
+    "Una tappa comoda per chi arriva a piedi o in bici."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "24",
+   "La sala in fiore"
+  ],
+  [
+   "23",
+   "Un tavolo per le feste"
+  ],
+  [
+   "09",
+   "Il soggiorno"
+  ],
+  [
+   "25",
+   "La tavola in giardino"
+  ],
+  [
+   "22",
+   "Un secondo di carne"
+  ]
+ ],
+ "chiusura": {
+  "foto": "03",
+  "t": "Un tuffo *e poi a cena*",
+  "p": "Chiedeteci la mezza pensione: vi mandiamo il prezzo per le vostre date."
+ },
+ "contatti": {
+  "tel": "+390577907024",
+  "tel_testo": "+39 0577 907024",
+  "email": "info@villaducci.com",
+  "indirizzo": [
+   "Loc. San Biagio",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

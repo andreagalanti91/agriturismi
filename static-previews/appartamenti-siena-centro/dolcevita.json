@@ -1,0 +1,102 @@
+{
+ "nome": "Appartamenti Siena Centro",
+ "sigla": "AS",
+ "comune": "Siena",
+ "palette": "pietra",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Case vacanza",
+ "cin": "IT052032C2EM5E95RO",
+ "hero": {
+  "foto": [
+   "luoghi/siena-g",
+   "Piazza del Campo a Siena"
+  ],
+  "t": "Soffitti affrescati, *Siena sotto casa*",
+  "p": "Appartamenti in un palazzo signorile del Settecento, a pochi minuti da Piazza del Campo e dal Duomo."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Vivere *nel Settecento*",
+  "p": [
+   "Gli appartamenti sono in palazzi del centro storico, in zona pedonale. I soffitti sono alti, affrescati a mano e rifiniti con travicelli antichi.",
+   "Parcheggi liberi e a pagamento distano meno di 100 metri."
+  ],
+  "punti": [
+   "Zona pedonale",
+   "Cucina completa",
+   "Adatti a pochi giorni o a qualche settimana"
+  ],
+  "foto": [
+   [
+    "09",
+    "Il soffitto affrescato"
+   ],
+   [
+    "01",
+    "Camera con travi"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Come *a casa propria*",
+  "items": [
+   {
+    "nome": "Camere affrescate",
+    "foto": "10",
+    "p": "Letti comodi sotto soffitti dipinti a mano."
+   },
+   {
+    "nome": "Cucina e pranzo",
+    "foto": "08",
+    "p": "Attrezzata di tutto, con una credenza d’epoca."
+   },
+   {
+    "nome": "Zona giorno",
+    "foto": "00",
+    "p": "Un salotto per fermarsi con calma, tra una visita e l’altra."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Posizione",
+  "t": "A piedi *ovunque*",
+  "items": [
+   [
+    "Campo",
+    "Piazza del Campo",
+    "A pochi minuti."
+   ],
+   [
+    "Arte",
+    "Il Duomo",
+    "Subito dopo, in salita."
+   ],
+   [
+    "Auto",
+    "Parcheggio vicino",
+    "Meno di 100 metri, anche libero."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Le chiavi *di Siena*",
+  "p": "Scriveteci le date e quante persone siete."
+ },
+ "contatti": {
+  "tel": "+393391270016",
+  "tel_testo": "+39 339 1270016",
+  "email": "apartmentssiena@gmail.com",
+  "indirizzo": [
+   "Piazza dell'Abbadia 4",
+   "53100 Siena"
+  ]
+ }
+}

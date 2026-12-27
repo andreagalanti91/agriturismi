@@ -1,0 +1,134 @@
+{
+ "nome": "Palazzo del Magnifico",
+ "sigla": "M",
+ "comune": "Siena",
+ "palette": "vino",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "B&B",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/palazzodelmagnifico/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/bb_palazzo_del_magnifico_siena/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "08",
+   "I tetti di Siena e il Duomo"
+  ],
+  "t": "A casa *del signore di Siena*",
+  "p": "Camere in centro nella residenza di Pandolfo Petrucci, detto il Magnifico."
+ },
+ "casa": {
+  "k": "Il palazzo",
+  "t": "Pandolfo, *l’astuto*",
+  "p": [
+   "Pandolfo Petrucci fu, dal 1487 al 1512, una specie di signore della città. Pacificò le fazioni e si ispirò a Lorenzo de’ Medici: per questo lo chiamarono il Magnifico.",
+   "Questo era il suo palazzo. Oggi ci sono camere chiare, soffitti decorati e una campanella da suonare all’arrivo."
+  ],
+  "punti": [
+   "Centro storico",
+   "Wi-Fi in tutta la struttura",
+   "Self check-in possibile"
+  ],
+  "foto": [
+   [
+    "25",
+    "I soffitti decorati"
+   ],
+   [
+    "23",
+    "Una finestra sulla città"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Dolci, *di nome*",
+  "items": [
+   {
+    "nome": "Panforte",
+    "foto": "04",
+    "p": "Velluti arancio e testiera imbottita."
+   },
+   {
+    "nome": "Ricciarelli",
+    "foto": "02",
+    "p": "Rosa antico e luce morbida."
+   },
+   {
+    "nome": "Cantucci",
+    "foto": "03",
+    "p": "Verde e avorio."
+   },
+   {
+    "nome": "Cavallucci",
+    "foto": "24",
+    "p": "Azzurro, con specchio e scrittoio."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Accoglienza",
+  "t": "Vi facciamo *conoscere Siena*",
+  "items": [
+   [
+    "A tavola",
+    "Ristoranti e pub",
+    "Quelli giusti per voi, non per tutti."
+   ],
+   [
+    "Auto",
+    "Garage con ritiro",
+    "Un servizio convenzionato, oppure i parcheggi vicini."
+   ],
+   [
+    "Arrivo",
+    "Quando volete",
+    "Anche in autonomia."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "01",
+   "Il tavolino alla finestra"
+  ],
+  [
+   "10",
+   "La campanella"
+  ],
+  [
+   "18",
+   "La sala colazioni"
+  ],
+  [
+   "05",
+   "La piazza"
+  ]
+ ],
+ "chiusura": {
+  "foto": "07",
+  "t": "Panforte *o Ricciarelli?*",
+  "p": "Scegliete la camera, noi vi raccontiamo il resto."
+ },
+ "contatti": {
+  "tel": "+393897853750",
+  "tel_testo": "+39 389 7853750",
+  "email": "info@palazzodelmagnifico.it",
+  "indirizzo": [
+   "Centro storico",
+   "53100 Siena"
+  ]
+ }
+}

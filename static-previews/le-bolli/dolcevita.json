@@ -1,0 +1,147 @@
+{
+ "nome": "Villa Le Bolli",
+ "sigla": "B",
+ "comune": "Radicondoli",
+ "palette": "olivo",
+ "font": "cormorant",
+ "lat": 43.26,
+ "lng": 11.04,
+ "tipo": "Agriturismo",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/agriturismo.lebolli"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/agriturismovillalebolli/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "00",
+   "Villa Le Bolli tra le colline di Radicondoli"
+  ],
+  "t": "Una villa intera *per il vostro sì*",
+  "p": "Matrimoni, feste e gruppi in un casolare che risale al 1200, appena fuori Radicondoli."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Ottocento anni *di tavolate*",
+  "p": [
+   "Di Villa Le Bolli si ha traccia dal 1200. Oggi è un casolare ristrutturato con cura, appena fuori dal borgo di Radicondoli.",
+   "Da molti anni ospitiamo gruppi e organizziamo eventi, soprattutto matrimoni."
+  ],
+  "punti": [
+   "Sala da pranzo fino a 60 persone",
+   "Oltre 120 posti con la terrazza",
+   "Sala biliardo e camino"
+  ],
+  "foto": [
+   [
+    "15",
+    "La villa tra le ortensie"
+   ],
+   [
+    "05",
+    "I tavoli in giardino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "Una casa *per tutti*",
+  "items": [
+   {
+    "nome": "Le camere con baldacchino",
+    "foto": "16",
+    "p": "Legno scuro, tende leggere e travi."
+   },
+   {
+    "nome": "Le camere romantiche",
+    "foto": "22",
+    "p": "Tessuti rossi e veli bianchi."
+   },
+   {
+    "nome": "La sala da pranzo",
+    "foto": "23",
+    "p": "Collegata a una terrazza che guarda il tramonto.",
+    "specs": "Fino a 60 ospiti"
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "Matrimoni",
+  "t": "Una cena *tra gli ulivi*",
+  "p": "Luci appese, tavoli lunghi e la villa tutta per voi.",
+  "foto": [
+   "17",
+   "La tavola degli sposi tra gli alberi"
+  ],
+  "inset": [
+   "02",
+   "Gli sposi nel parco"
+  ]
+ },
+ "servizi": {
+  "k": "Green",
+  "t": "Rispetto *per la terra*",
+  "items": [
+   [
+    "Energia",
+    "Fonti rinnovabili",
+    "La villa usa energia pulita."
+   ],
+   [
+    "Campi",
+    "Oliveti biologici",
+    "Il nostro olio nasce intorno a casa."
+   ],
+   [
+    "Risorse",
+    "Zero sprechi",
+    "Raccolta differenziata e piccoli gesti quotidiani."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "19",
+   "Il lago e la collina"
+  ],
+  [
+   "18",
+   "La villa dall’alto"
+  ],
+  [
+   "12",
+   "Una passeggiata"
+  ],
+  [
+   "11",
+   "La strada bianca"
+  ],
+  [
+   "20",
+   "Il giardino dalla loggia"
+  ]
+ ],
+ "chiusura": {
+  "foto": "14",
+  "t": "Raccontateci *il vostro giorno*",
+  "p": "Data, numero di ospiti e un’idea: partiamo da qui."
+ },
+ "contatti": {
+  "tel": "+393355309086",
+  "tel_testo": "+39 335 5309086",
+  "email": "info@lebolli.it",
+  "indirizzo": [
+   "Podere Bolli 63",
+   "53030 Radicondoli (SI)"
+  ]
+ }
+}

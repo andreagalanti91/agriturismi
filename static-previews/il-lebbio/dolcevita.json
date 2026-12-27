@@ -1,0 +1,115 @@
+{
+ "nome": "Il Lebbio",
+ "sigla": "L",
+ "comune": "San Gimignano",
+ "palette": "vino",
+ "font": "fraunces",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Azienda agricola",
+ "piva": "00726770522",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/IlLebbiowinery"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/illebbiowinery/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "02",
+   "La vigna del Lebbio"
+  ],
+  "t": "Solatìo: *la parola giusta*",
+  "p": "I vigneti della famiglia Niccolini guardano a sud, a pochi passi da San Gimignano."
+ },
+ "casa": {
+  "k": "L’azienda",
+  "t": "Il nome *di una pianticella*",
+  "p": [
+   "Il Lebbio è una pianticella che cresce spontanea da queste parti. L’azienda ha preso il suo nome.",
+   "La famiglia Niccolini fa vino da generazioni. I vigneti sono quasi tutti esposti a sud: è così che l’uva matura bene."
+  ],
+  "punti": [
+   "Vernaccia di San Gimignano",
+   "Sangiovese, Canaiolo, Colorino e Ciliegiolo",
+   "Olio extravergine"
+  ],
+  "foto": [
+   [
+    "08",
+    "Grappoli di uva nera"
+   ],
+   [
+    "04",
+    "Un vecchio trattore"
+   ]
+  ]
+ },
+ "chi": {
+  "k": "La famiglia",
+  "t": "Mani *esperte*",
+  "p": [
+   "Più generazioni nella stessa vigna. Ci si passa il mestiere guardando."
+  ],
+  "foto": [
+   "12",
+   "La famiglia Niccolini"
+  ]
+ },
+ "servizi": {
+  "k": "I prodotti",
+  "t": "Dalla famiglia *alla bottiglia*",
+  "items": [
+   [
+    "Bianco",
+    "Vernaccia",
+    "Giallo paglierino, fruttata e floreale, con un finale di mandorla."
+   ],
+   [
+    "Rosso",
+    "Sangiovese",
+    "Con i vitigni antichi della zona."
+   ],
+   [
+    "Terra",
+    "Olio e vino",
+    "Vendita diretta e online."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "07",
+   "Uva Vernaccia"
+  ],
+  [
+   "11",
+   "Le bottiglie in cantina"
+  ],
+  [
+   "05",
+   "La terra"
+  ],
+  [
+   "00",
+   "Una botte del Lebbio"
+  ]
+ ],
+ "chiusura": {
+  "foto": "02",
+  "t": "Un assaggio *di sole*",
+  "p": "Scriveteci per una visita o per i nostri vini."
+ },
+ "contatti": {
+  "tel": "+393387706379",
+  "tel_testo": "+39 338 7706379",
+  "email": "info@illebbio.it",
+  "indirizzo": [
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

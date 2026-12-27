@@ -1,0 +1,140 @@
+{
+ "nome": "Il Torrione",
+ "sigla": "T",
+ "comune": "Certaldo",
+ "palette": "bosco",
+ "font": "newsreader",
+ "lat": 43.5479,
+ "lng": 11.0416,
+ "tipo": "Agriturismo",
+ "piva": "07098980480",
+ "hero": {
+  "foto": [
+   "20",
+   "La strada tra i filari del Torrione"
+  ],
+  "t": "Nel laghetto *cantano le rane*",
+  "p": "Un agriturismo di famiglia a Certaldo, con piscina, orto e quattro alloggi dai nomi di casa."
+ },
+ "casa": {
+  "k": "L’agriturismo",
+  "t": "Una famiglia, *un orto, uno spaventapasseri*",
+  "p": [
+   "Il Torrione è a Quercitella, nella campagna di Certaldo. C’è una famiglia che ci vive e lavora, un laghetto che innaffia l’orto e uno spaventapasseri che si chiama Birichino.",
+   "La sera, dal laghetto, si sentono le rane."
+  ],
+  "punti": [
+   "Piscina con vista sul tramonto",
+   "Orto e conserve di casa",
+   "Punteggio 9,5 su Booking nel 2020"
+  ],
+  "foto": [
+   [
+    "18",
+    "La piscina tra i fiori"
+   ],
+   [
+    "17",
+    "Le conserve fatte in casa"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Quattro *nomi di casa*",
+  "items": [
+   {
+    "nome": "Il Gelso",
+    "foto": "08",
+    "p": "La cucina di campagna e il tavolo in legno."
+   },
+   {
+    "nome": "Il Glicine",
+    "foto": "09",
+    "p": "Luminoso, con cucina e zona pranzo."
+   },
+   {
+    "nome": "Il Pozzo",
+    "foto": "10",
+    "p": "La tavola apparecchiata davanti al verde."
+   },
+   {
+    "nome": "La Loggia",
+    "foto": "11",
+    "p": "Una camera sui toni caldi del cotto."
+   }
+  ]
+ },
+ "chi": {
+  "k": "La famiglia",
+  "t": "Tutti *insieme*",
+  "p": [
+   "Gli ospiti ci hanno dato tante soddisfazioni. Ogni anno proviamo a fare un po’ meglio."
+  ],
+  "foto": [
+   "07",
+   "La famiglia del Torrione"
+  ]
+ },
+ "servizi": {
+  "k": "La campagna",
+  "t": "Vita *di podere*",
+  "items": [
+   [
+    "Api",
+    "Il miele",
+    "Le arnie sono a due passi, le curiamo noi."
+   ],
+   [
+    "Orto",
+    "Verdure e conserve",
+    "Dai barattoli alla tavola."
+   ],
+   [
+    "Acqua",
+    "Il laghetto",
+    "Carpe, rospi e rane."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "05",
+   "Mazzi appesi a seccare"
+  ],
+  [
+   "12",
+   "La vigna"
+  ],
+  [
+   "14",
+   "I cipressi"
+  ],
+  [
+   "25",
+   "Il gatto di casa"
+  ],
+  [
+   "19",
+   "Un telaino di miele"
+  ]
+ ],
+ "chiusura": {
+  "foto": "18",
+  "t": "Prendete *un lettino*",
+  "p": "Il tramonto è compreso. Scriveteci le date."
+ },
+ "contatti": {
+  "tel": "+390571664770",
+  "tel_testo": "+39 0571 664770",
+  "email": "info@agriturismotoscanailtorrione.it",
+  "indirizzo": [
+   "Loc. Torrione Quercitella 52",
+   "50052 Certaldo (FI)"
+  ]
+ }
+}

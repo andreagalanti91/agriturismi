@@ -1,0 +1,143 @@
+{
+ "nome": "Tenuta di Sticciano",
+ "sigla": "S",
+ "comune": "Certaldo",
+ "palette": "olivo",
+ "font": "playfair",
+ "lat": 43.5479,
+ "lng": 11.0416,
+ "piva": "01887410973",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/tenutadisticcianoreal"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/tenutadisticciano"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "luoghi/chianti-g",
+   "Le colline tra Certaldo e il Chianti"
+  ],
+  "t": "Una villa, quattro casali, *un orto vero*",
+  "p": "Camere e appartamenti in una tenuta di Certaldo che porta in tavola il proprio olio, il vino e le verdure."
+ },
+ "casa": {
+  "k": "La tenuta",
+  "t": "Quello che cresce *arriva in tavola*",
+  "p": [
+   "Sticciano produce olio, vino e verdure, e anche prodotti biologici per la cura del corpo. Li ritrovate al ristorante, al bar e nello shop.",
+   "Al piano terra della villa ci sono i saloni; intorno, i casali con gli appartamenti e il giardino panoramico."
+  ],
+  "punti": [
+   "Piscine",
+   "Ristorante e bar",
+   "Shop dei prodotti della tenuta"
+  ],
+  "foto": [
+   [
+    "10",
+    "La tenuta dall’alto"
+   ],
+   [
+    "20",
+    "Il giardino e la piscina"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "In villa *o nei casali*",
+  "items": [
+   {
+    "nome": "Superior",
+    "foto": "11",
+    "p": "Finestre ad arco e bagno in marmo con idromassaggio.",
+    "cat": "Camera in villa"
+   },
+   {
+    "nome": "Classica",
+    "foto": "04",
+    "p": "Tinte chiare e tanta luce.",
+    "cat": "Camera in villa"
+   },
+   {
+    "nome": "Deluxe",
+    "foto": "15",
+    "p": "Tre camere matrimoniali, due bagni e un grande camino.",
+    "cat": "Appartamento",
+    "specs": "Oltre 110 mq"
+   },
+   {
+    "nome": "Nei casali",
+    "foto": "22",
+    "p": "Cucina, soppalco e colori della campagna.",
+    "cat": "Appartamento"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Esperienze",
+  "t": "Giornate *in tenuta*",
+  "items": [
+   [
+    "Cantina",
+    "Vino e olio",
+    "Prodotti qui, da assaggiare e portare a casa."
+   ],
+   [
+    "Eventi",
+    "Feste in villa",
+    "Saloni con arredi di pregio e un ristorante dedicato."
+   ],
+   [
+    "Relax",
+    "Le piscine",
+    "Con vista sulla distesa di ulivi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "09",
+   "Una camera"
+  ],
+  [
+   "17",
+   "La sala da pranzo"
+  ],
+  [
+   "24",
+   "Camera con arco"
+  ],
+  [
+   "23",
+   "Una cucina"
+  ],
+  [
+   "05",
+   "Il camino"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/chianti-g",
+  "t": "La tenuta *vi aspetta*",
+  "p": "Camera, appartamento o evento: scriveteci e vi rispondiamo con una proposta."
+ },
+ "contatti": {
+  "tel": "+390571669032",
+  "tel_testo": "+39 0571 669032",
+  "email": "reception@tenutadisticciano.it",
+  "indirizzo": [
+   "50052 Certaldo (FI)"
+  ],
+  "booking": "https://www.simplebooking.it/ibe/hotelbooking/search?hid=7106&lang=it"
+ }
+}
