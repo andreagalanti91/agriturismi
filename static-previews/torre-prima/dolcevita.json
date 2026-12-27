@@ -54,6 +54,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/olive-piatto",
+   "Olive verdi in un piatto"
+  ],
+  "t": "Olio, vino, *niente orologio*",
+  "p": "Si assaggiano i prodotti delle colline intorno."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Capanna, Rosmarino, *Girasole*",
@@ -124,6 +132,13 @@
    "L’uva"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-autunno",
+   "San Gimignano oltre i campi"
+  ],
+  "t": "Tre chilometri *da San Gimignano*"
+ },
  "chiusura": {
   "foto": "20",
   "t": "Un posto *in prima fila*",

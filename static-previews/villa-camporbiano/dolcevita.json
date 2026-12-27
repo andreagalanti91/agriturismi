@@ -15,8 +15,8 @@
  ],
  "hero": {
   "foto": [
-   "luoghi/san-gimignano-g",
-   "La campagna di San Gimignano"
+   "video/cielo",
+   "La Via Lattea"
   ],
   "t": "Tre camere, *un camino, le stelle*",
   "p": "La Canonica di Camporbiano: camere in un edificio storico con giardino, a dieci minuti da San Gimignano."
@@ -32,7 +32,25 @@
    "Tre camere matrimoniali con bagno",
    "Giardino con lettini e barbecue",
    "Parcheggio e ingresso indipendente"
+  ],
+  "foto": [
+   [
+    "repertorio/sg-alba",
+    "L’alba dai tetti di San Gimignano"
+   ],
+   [
+    "video/fiori",
+    "Fiori di campo"
+   ]
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/camino",
+   "Il fuoco in un camino"
+  ],
+  "t": "Dopo le stelle, *il camino*",
+  "p": "È grande, è in cucina, e i divani sono lì accanto."
  },
  "servizi": {
   "k": "Si può fare",
@@ -60,8 +78,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/sg-tramonto",
+   "San Gimignano al tramonto"
+  ],
+  "t": "A dieci minuti *da San Gimignano*"
+ },
  "chiusura": {
-  "foto": "luoghi/san-gimignano-g",
+  "foto": "repertorio/sg-notte",
   "t": "Portate *un maglione*",
   "p": "Per guardare le stelle. Al resto pensiamo noi."
  },

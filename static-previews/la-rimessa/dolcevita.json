@@ -53,6 +53,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/cavallo-nebbia",
+   "Cavalli al pascolo nella nebbia"
+  ],
+  "t": "I primi a svegliarsi *sono loro*",
+  "p": "Cavalli, asini, galline, cigni: alla Rimessa gli animali sono di casa."
+ },
  "alloggi": {
   "k": "Case",
   "t": "Pietra fuori, *comfort dentro*",
@@ -119,6 +127,13 @@
    "La lunga tavola"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-nebbia",
+   "Colline nella nebbia intorno a San Gimignano"
+  ],
+  "t": "Colline *a perdita d’occhio*"
+ },
  "chiusura": {
   "foto": "11",
   "t": "Rimettetevi *in forma*",

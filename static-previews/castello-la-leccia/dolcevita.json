@@ -49,6 +49,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "video/uva-nera",
+   "Grappoli di uva nera"
+  ],
+  "t": "Cresce piano, *cresce biologica*",
+  "p": "I vigneti sono intorno al castello. In cantina vi portiamo noi."
+ },
  "evidenza": {
   "k": "Il ristorante",
   "t": "Piccolo piatto, *grande panorama*",
@@ -105,6 +113,13 @@
    "La mongolfiera"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-oro",
+   "Una vigna toscana in autunno"
+  ],
+  "t": "Tre città *in un solo sguardo*"
+ },
  "chiusura": {
   "foto": "04",
   "t": "Il tramonto *è da questa parte*",

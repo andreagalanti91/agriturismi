@@ -28,3 +28,23 @@ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const fc=document.querySelector('.float-cta'),onS=()=>fc.classList.toggle('show',scrollY>innerHeight*.85);
 lenis?lenis.on('scroll',onS):addEventListener('scroll',onS,{passive:true});
+
+/* Titoli divisi in parole: entrano una alla volta */
+document.querySelectorAll('[data-parole]').forEach(h=>{let i=0;h.setAttribute('aria-label',h.textContent);
+  const cut=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.data.split(/(\s+)/).forEach(w=>{if(!w.trim())f.append(w);else{const s=document.createElement('span');s.className='parola';s.style.setProperty('--i',i++);s.ariaHidden='true';s.textContent=w;f.append(s)}});c.replaceWith(f)}else cut(c)});
+  cut(h);h.dataset.parole=i});
+/* I video si scaricano quando stanno per comparire e si fermano fuori vista */
+const poco=reduce||(navigator.connection&&navigator.connection.saveData);
+if(!poco){const vo=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{
+  if(on){if(!v.src)v.src=v.dataset.src;v.muted=true;v.play().catch(()=>{})}else if(v.src)v.pause()}),{rootMargin:'300px 0px'});
+  document.querySelectorAll('video[data-src]').forEach(v=>vo.observe(v))}
+/* Movimenti legati allo scorrimento */
+if(!reduce){const cl=(x)=>Math.max(0,Math.min(1,x)),ease=x=>1-Math.pow(1-x,3);
+  const scene=document.querySelector('.scena'),pano=document.querySelector('.pano__frame'),par=[...document.querySelectorAll('.duo figure,.split figure,.feature__frame,.closing__box')];
+  const h=scene&&scene.querySelector('[data-parole]');
+  const tick=()=>{const vh=innerHeight;
+    if(scene){const r=scene.getBoundingClientRect();if(r.bottom>-50&&r.top<vh+50){const run=r.height-vh,t=(-r.top+vh*.55)/(run*.62+vh*.55),x=cl((-r.top-run*.22)/(run*.45));
+      scene.style.setProperty('--k',ease(cl(t)).toFixed(4));scene.style.setProperty('--r',(x*(+h.dataset.parole+1)).toFixed(3));scene.style.setProperty('--q',cl((-r.top-run*.62)/(run*.16)).toFixed(3))}}
+    if(pano){const r=pano.getBoundingClientRect();if(r.bottom>0&&r.top<vh)pano.style.setProperty('--k',cl((vh-r.top)/(vh+r.height)).toFixed(4))}
+    par.forEach(e=>{const r=e.getBoundingClientRect();if(r.bottom>0&&r.top<vh)e.style.setProperty('--p',cl((vh-r.top)/(vh+r.height)).toFixed(4))})};
+  tick();lenis?lenis.on('scroll',tick):addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick)}

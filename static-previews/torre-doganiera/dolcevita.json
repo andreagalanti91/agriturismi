@@ -48,6 +48,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/cielo",
+   "La Via Lattea"
+  ],
+  "t": "Spegnete *la luce*",
+  "p": "Lontano dalle città le notti sono scure, e piene di stelle."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Dormire *a Pievescola*",
@@ -118,6 +126,13 @@
    "Camera matrimoniale"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/crete-blu",
+   "Le Crete Senesi prima del giorno"
+  ],
+  "t": "Pievescola, *tra Siena e Casole*"
+ },
  "chiusura": {
   "foto": "10",
   "t": "La torre *vi aspetta*",

@@ -49,6 +49,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/siena-stelle",
+   "La cupola del Duomo di Siena dall’interno"
+  ],
+  "t": "Il cielo *del Duomo*",
+  "p": "La cattedrale è davanti ai balconi. Dentro, vi aspetta questa cupola piena di stelle."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Svegliarsi *davanti al Duomo*",
@@ -95,6 +103,13 @@
     "L’oratorio della Cucina, quello della Camera e la chiesa del Crocifisso."
    ]
   ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-duomo",
+   "Il Duomo di Siena sopra le case"
+  ],
+  "t": "Nel quartiere *dell’Oca*"
  },
  "chiusura": {
   "foto": "03",

@@ -53,6 +53,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/nebbia",
+   "Nebbia sopra un bosco"
+  ],
+  "t": "Cento ettari *di bosco*",
+  "p": "La mattina presto è tutto vostro: silenzio, foglie e sentieri da esplorare."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Nomi *di siepe e di bosco*",
@@ -118,6 +126,13 @@
    "Le colline"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-campagna",
+   "La campagna intorno a San Gimignano"
+  ],
+  "t": "Fuori dal bosco, *i borghi*"
+ },
  "chiusura": {
   "foto": "18",
   "t": "Il borgo *vi aspetta*",

@@ -48,6 +48,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/vino",
+   "Vino rosso versato in un calice"
+  ],
+  "t": "Il vino *va ascoltato*",
+  "p": "La vigna è biologica, la cena è per chi dorme da noi. Il resto lo racconta il bicchiere."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Colori *di campagna*",
@@ -117,6 +125,13 @@
    "Un ospite dell’orto"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-vigne",
+   "Vigneti nella campagna senese"
+  ],
+  "t": "Due chilometri *e cambia tutto*"
+ },
  "chiusura": {
   "foto": "01",
   "t": "Si cena *alle otto?*",

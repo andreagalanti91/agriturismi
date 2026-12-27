@@ -53,6 +53,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/siena-cupola",
+   "La cupola della Cappella Chigi nel Duomo di Siena"
+  ],
+  "t": "Il vicino *ha bei soffitti*",
+  "p": "Il Duomo si raggiunge a piedi da via Stalloreggi. Entrate e guardate in alto."
+ },
  "alloggi": {
   "k": "Spazi",
   "t": "Mattoni, travi *e poltrone*",
@@ -113,8 +121,15 @@
    "I barattoli"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-alba",
+   "Il Duomo di Siena alle prime luci"
+  ],
+  "t": "Musei, contrade, *vicoli*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-duomo",
   "t": "Suona la campana, *siete arrivati*",
   "p": "Prenotate direttamente la camera con vista."
  },

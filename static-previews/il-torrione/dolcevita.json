@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/miele",
+   "Miele versato da un vasetto"
+  ],
+  "t": "Il miele *è di casa*",
+  "p": "Le arnie sono a due passi e le curiamo noi."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Quattro *nomi di casa*",
@@ -67,7 +75,8 @@
     "foto": "11",
     "p": "Una camera sui toni caldi del cotto."
    }
-  ]
+  ],
+  "largo": true
  },
  "chi": {
   "k": "La famiglia",
@@ -123,6 +132,13 @@
    "Un telaino di miele"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/certaldo-vigne",
+   "Vigneti vicino a Certaldo"
+  ],
+  "t": "Quercitella, *poi Certaldo*"
+ },
  "chiusura": {
   "foto": "18",
   "t": "Prendete *un lettino*",

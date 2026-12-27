@@ -11,8 +11,8 @@
  "piva": "03140000484",
  "hero": {
   "foto": [
-   "luoghi/chianti-g",
-   "Le colline del Chianti"
+   "repertorio/chianti-vigne",
+   "Vigneti del Chianti prima della vendemmia"
   ],
   "t": "Il vostro *buen ritiro*",
   "p": "Un agriturismo di famiglia a Barberino Tavarnelle, dove si legge, si cucina e si dipinge la seta."
@@ -28,7 +28,25 @@
    "Appartamenti e camere",
    "Piscina",
    "Parcheggio privato"
+  ],
+  "foto": [
+   [
+    "repertorio/chianti-colline",
+    "Cipressi e vigne sulle colline del Chianti"
+   ],
+   [
+    "video/pomodori",
+    "Pomodori appena raccolti"
+   ]
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/camino",
+   "Il fuoco in un camino"
+  ],
+  "t": "Il camino *è in cucina*",
+  "p": "È una grande cucina in comune: il posto giusto per diventare amici."
  },
  "servizi": {
   "k": "Soggiorno",
@@ -51,8 +69,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-alba",
+   "Vigneti toscani all’alba"
+  ],
+  "t": "Barberino, *poi il Chianti*"
+ },
  "chiusura": {
-  "foto": "luoghi/chianti-g",
+  "foto": "repertorio/chianti-oro",
   "t": "Che libro *vi portate?*",
   "p": "Scriveteci: vi diciamo la poltrona migliore."
  },

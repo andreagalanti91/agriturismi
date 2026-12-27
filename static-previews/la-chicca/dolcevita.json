@@ -45,6 +45,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "video/caffe",
+   "Caffè versato in una tazza"
+  ],
+  "t": "Un caffè, *il Duomo*",
+  "p": "Dalle otto alle dieci, con il pane e i dolci fatti in casa."
+ },
  "servizi": {
   "k": "Accoglienza",
   "t": "Dalle otto *alle dieci*",
@@ -66,8 +74,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-duomo",
+   "Il Duomo di Siena sopra le case"
+  ],
+  "t": "In centro *a piedi*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-alba",
   "t": "Tagliate *gli intermediari*",
   "p": "Prenotate direttamente con noi: avete la tariffa migliore."
  },

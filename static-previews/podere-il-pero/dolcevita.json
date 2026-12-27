@@ -17,8 +17,8 @@
  ],
  "hero": {
   "foto": [
-   "05",
-   "Siena vista da Podere Il Pero"
+   "repertorio/siena-mattina",
+   "Siena al mattino"
   ],
   "t": "Siena *a colazione*",
   "p": "Una casa colonica nel verde di Montalbuccio, con la città all’orizzonte."
@@ -49,6 +49,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/albero",
+   "Un albero al tramonto"
+  ],
+  "t": "Sotto *la pergola*",
+  "p": "Un tavolo in giardino, gli alberi, e la città all’orizzonte."
  },
  "alloggi": {
   "k": "Alloggi",
@@ -100,6 +108,10 @@
  },
  "galleria": [
   [
+   "05",
+   "Siena vista da Podere Il Pero"
+  ],
+  [
    "02",
    "La pergola"
   ],
@@ -120,6 +132,13 @@
    "Il soggiorno"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-verde",
+   "Siena oltre i campi verdi"
+  ],
+  "t": "Montalbuccio, *poi la città*"
+ },
  "chiusura": {
   "foto": "00",
   "t": "La città *sta lì*",

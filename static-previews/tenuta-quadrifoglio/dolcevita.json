@@ -48,6 +48,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/girasoli",
+   "Un campo di girasoli"
+  ],
+  "t": "Spazio *per correre*",
+  "p": "Piscine, un parco giochi e una terrazza per i grandi."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Casolare *o residence*",
@@ -115,6 +123,13 @@
    "Il viale"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-alba",
+   "L’alba dai tetti di San Gimignano"
+  ],
+  "t": "A dieci chilometri *dalle torri*"
+ },
  "chiusura": {
   "foto": "01",
   "t": "Quanti *costumi da bagno?*",

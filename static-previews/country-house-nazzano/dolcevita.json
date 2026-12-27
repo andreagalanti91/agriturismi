@@ -14,8 +14,8 @@
  ],
  "hero": {
   "foto": [
-   "03",
-   "Vigneti e olivi verso San Gimignano"
+   "repertorio/ulivi",
+   "Un oliveto dall’alto"
   ],
   "t": "Due case, due ville, *una collina*",
   "p": "Appartamenti con giardino e villini con piscina tra olivi e boschi, a Gambassi Terme."
@@ -34,18 +34,22 @@
   ],
   "foto": [
    [
-    "08",
-    "La loggia in pietra"
-   ],
-   [
-    "11",
-    "La piscina nel verde"
+    "03",
+    "Vigneti e olivi verso San Gimignano"
    ]
   ],
   "cta": [
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/albero",
+   "Un albero al tramonto"
+  ],
+  "t": "Dai grandi archi *si vede la sera*",
+  "p": "Le colline verso Certaldo e San Gimignano si spengono una alla volta."
  },
  "alloggi": {
   "k": "Alloggi",
@@ -99,6 +103,23 @@
     "Comode in giornata, e poi il mare."
    ]
   ]
+ },
+ "galleria": [
+  [
+   "08",
+   "La loggia in pietra"
+  ],
+  [
+   "11",
+   "La piscina nel verde"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-alba",
+   "L’alba dai tetti di San Gimignano"
+  ],
+  "t": "Sulla Via Francigena, *tra due borghi*"
  },
  "chiusura": {
   "foto": "01",

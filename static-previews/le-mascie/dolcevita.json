@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/fuoco",
+   "Legna che arde"
+  ],
+  "t": "Intorno *al fuoco*",
+  "p": "Il barbecue in giardino d’estate, il camino in casa d’inverno."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Nomi *di uccelli*, posto per sei",
@@ -114,6 +122,13 @@
    "Il tagliere"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-vigne",
+   "Vigneti nella campagna senese"
+  ],
+  "t": "La campagna *di Siena*"
+ },
  "chiusura": {
   "foto": "13",
   "t": "Prenotate *direttamente*",

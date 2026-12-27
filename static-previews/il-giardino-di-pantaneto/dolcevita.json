@@ -21,8 +21,8 @@
  ],
  "hero": {
   "foto": [
-   "02",
-   "Un salotto del Giardino di Pantaneto"
+   "repertorio/siena-torre",
+   "La Torre del Mangia sopra i tetti"
   ],
   "t": "Un giardino segreto *a trecento metri dal Campo*",
   "p": "Dodici camere in una residenza d’epoca del centro di Siena."
@@ -41,18 +41,22 @@
   ],
   "foto": [
    [
-    "09",
-    "La finestra sul giardino"
-   ],
-   [
-    "11",
-    "Le finestre della residenza"
+    "02",
+    "Un salotto del Giardino di Pantaneto"
    ]
   ],
   "cta": [
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/fiori",
+   "Fiori di campo"
+  ],
+  "t": "Dietro la facciata, *un giardino*",
+  "p": "In centro a Siena è una rarità: colazione all’aperto, con la valle davanti."
  },
  "alloggi": {
   "k": "Camere",
@@ -101,8 +105,25 @@
    ]
   ]
  },
+ "galleria": [
+  [
+   "09",
+   "La finestra sul giardino"
+  ],
+  [
+   "11",
+   "Le finestre della residenza"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-largo",
+   "Panorama di Siena con la Torre del Mangia"
+  ],
+  "t": "Trecento metri *dal Campo*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-tetti",
   "t": "Il cancello *è socchiuso*",
   "p": "Chiamateci o scriveteci per la vostra camera."
  },

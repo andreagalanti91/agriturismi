@@ -52,6 +52,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/ceri",
+   "Candele accese"
+  ],
+  "t": "In casa *di Pandolfo*",
+  "p": "Dal 1487 al 1512 fu il signore della città, e questo era il suo palazzo."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Dolci, *di nome*",
@@ -117,6 +125,13 @@
    "La piazza"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-notte",
+   "I tetti di Siena di notte"
+  ],
+  "t": "Nella città *di Petrucci*"
+ },
  "chiusura": {
   "foto": "07",
   "t": "Panforte *o Ricciarelli?*",

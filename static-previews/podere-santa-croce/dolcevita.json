@@ -10,8 +10,8 @@
  "piva": "00526280524",
  "hero": {
   "foto": [
-   "luoghi/san-gimignano-g",
-   "Le torri di San Gimignano"
+   "repertorio/sg-torri",
+   "Le torri di San Gimignano al tramonto"
   ],
   "t": "A quattrocento metri *da Porta San Matteo*",
   "p": "Tre camere, un appartamento e la colazione nel vecchio granaio. San Gimignano si raggiunge a piedi."
@@ -27,7 +27,25 @@
    "Porta San Matteo a 400 metri",
    "Parcheggio per gli ospiti",
    "Aperto anche d’inverno"
+  ],
+  "foto": [
+   [
+    "repertorio/sg-autunno",
+    "San Gimignano oltre i campi"
+   ],
+   [
+    "video/croissant",
+    "Colazione con croissant"
+   ]
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/pane",
+   "Una pagnotta tagliata a mano"
+  ],
+  "t": "La colazione *nel granaio*",
+  "p": "Si comincia qui, estate e inverno. Poi si va in città a piedi."
  },
  "servizi": {
   "k": "Soggiorno",
@@ -50,8 +68,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/sg-cisterna",
+   "Le torri e i tetti di San Gimignano"
+  ],
+  "t": "Porta San Matteo, *a piedi*"
+ },
  "chiusura": {
-  "foto": "luoghi/san-gimignano-g",
+  "foto": "repertorio/sg-tramonto",
   "t": "Lasciate *l’auto da noi*",
   "p": "E andate in centro a piedi. Scriveteci per le disponibilità."
  },

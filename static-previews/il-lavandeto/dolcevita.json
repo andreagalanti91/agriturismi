@@ -38,6 +38,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "video/lavanda",
+   "Lavanda mossa dal vento"
+  ],
+  "t": "Chiudete gli occhi *e respirate*",
+  "p": "La lavanda si coltiva intorno alla casa. Il centro è a otto minuti di autobus."
+ },
  "servizi": {
   "k": "L’azienda",
   "t": "Lavanda, ulivi *e galline*",
@@ -77,6 +85,13 @@
    "Una bottiglia di benvenuto"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-campagna",
+   "Siena vista dalla campagna"
+  ],
+  "t": "La città, *oltre i campi*"
+ },
  "chiusura": {
   "foto": "16",
   "t": "Respirate *la lavanda*",

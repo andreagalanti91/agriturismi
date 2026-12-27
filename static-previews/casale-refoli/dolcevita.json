@@ -42,6 +42,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/girasoli",
+   "Un campo di girasoli"
+  ],
+  "t": "Quindicimila metri *di verde*",
+  "p": "Cinque appartamenti, un pergolato, e intorno soltanto campagna."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Ognuno *ha un nome*",
@@ -121,6 +129,13 @@
    "La casa"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/papaveri",
+   "Papaveri in Val d’Orcia"
+  ],
+  "t": "La Val d’Elsa *senza programma*"
+ },
  "chiusura": {
   "foto": "01",
   "t": "Quale *dei cinque*?",

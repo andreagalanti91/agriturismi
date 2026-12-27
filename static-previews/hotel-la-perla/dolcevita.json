@@ -38,6 +38,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/siena-notte",
+   "I tetti di Siena di notte"
+  ],
+  "t": "La città *dopo cena*",
+  "p": "Monumenti, bar, ristoranti e università sono tutti qui intorno. Si rientra a piedi."
+ },
  "servizi": {
   "k": "Arrivare",
   "t": "Più facile *di quanto sembri*",
@@ -59,8 +67,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-nuvole",
+   "Siena sotto un cielo di nuvole"
+  ],
+  "t": "Da Piazza Indipendenza *si va ovunque*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-sera",
   "t": "Siena comincia *dalla porta*",
   "p": "Prenotate direttamente con noi."
  },

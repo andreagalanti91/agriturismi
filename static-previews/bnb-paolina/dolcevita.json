@@ -42,6 +42,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/tende",
+   "Tende aperte sulla luce del mattino"
+  ],
+  "t": "Aprite *le tende*",
+  "p": "La città finisce qui e comincia il verde. La luce cambia tutto il giorno, e con lei la stanza."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Poche, *curate*",
@@ -78,6 +86,13 @@
     "Una telefonata e siete già orientati."
    ]
   ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-campagna",
+   "Siena vista dalla campagna"
+  ],
+  "t": "Da via delle Cerchia *si parte a piedi*"
  },
  "chiusura": {
   "foto": "05",

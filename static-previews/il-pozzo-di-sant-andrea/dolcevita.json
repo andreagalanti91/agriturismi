@@ -38,6 +38,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "video/croissant",
+   "Colazione con croissant"
+  ],
+  "t": "Torte, dolci, *due chiacchiere*",
+  "p": "La tovaglia è a quadri. E c’è sempre Stefano."
+ },
  "evidenza": {
   "k": "La camera",
   "t": "Ci si sveglia *con calma*",
@@ -68,8 +76,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-verde",
+   "Siena oltre i campi verdi"
+  ],
+  "t": "Stefano *vi segna la strada*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-campagna",
   "t": "Un consiglio *su Siena?*",
   "p": "Scrivete a Stefano: miglior tariffa garantita."
  },

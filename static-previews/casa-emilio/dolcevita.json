@@ -15,8 +15,8 @@
  ],
  "hero": {
   "foto": [
-   "00",
-   "Il soggiorno di Casa Emilio con le travi"
+   "repertorio/siena-lampione",
+   "Siena al tramonto"
   ],
   "t": "Una casa *in via dei Servi*",
   "p": "Un appartamento intero nel cuore gotico di Siena, a 500 metri da Piazza del Campo."
@@ -47,6 +47,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/vino",
+   "Vino rosso versato in un calice"
+  ],
+  "t": "Un calice *a Terrabianca*",
+  "p": "Una visita in cantina tra una passeggiata e l’altra: la organizziamo noi."
  },
  "alloggi": {
   "k": "Spazi",
@@ -92,6 +100,10 @@
  },
  "galleria": [
   [
+   "00",
+   "Il soggiorno di Casa Emilio con le travi"
+  ],
+  [
    "02",
    "I tetti dalla finestra"
   ],
@@ -108,8 +120,15 @@
    "Un dettaglio del bagno"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-largo",
+   "Panorama di Siena con la Torre del Mangia"
+  ],
+  "t": "Dai Servi *al Duomo, a piedi*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-notte",
   "t": "Un giorno *in più*",
   "p": "Scrivete a Pamela e chiedete la terza notte."
  },

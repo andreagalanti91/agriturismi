@@ -11,8 +11,8 @@
  "piva": "00342050523",
  "hero": {
   "foto": [
-   "luoghi/san-gimignano-g",
-   "San Gimignano al tramonto"
+   "repertorio/sg-vigna",
+   "San Gimignano vista da una vigna"
   ],
   "t": "Una casa sola. *Tutta vostra*.",
   "p": "Un appartamento indipendente nella campagna di San Gimignano, con giardino, camino e la famiglia Pierantozzi a due passi."
@@ -43,6 +43,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/camino",
+   "Il fuoco in un camino"
+  ],
+  "t": "Per le sere *d’inverno*",
+  "p": "Un caminetto, una casa sola e nessun altro ospite."
  },
  "alloggi": {
   "k": "La casa",
@@ -107,8 +115,15 @@
    "Le colline"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-nebbia",
+   "Colline nella nebbia intorno a San Gimignano"
+  ],
+  "t": "Le torri, *oltre le colline*"
+ },
  "chiusura": {
-  "foto": "luoghi/san-gimignano-g",
+  "foto": "repertorio/sg-oro",
   "t": "Il villino *è libero?*",
   "p": "Scriveteci: rispondiamo entro 48 ore."
  },

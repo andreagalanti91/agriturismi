@@ -20,8 +20,8 @@
  ],
  "hero": {
   "foto": [
-   "09",
-   "Un letto a baldacchino del Nido di Anna"
+   "repertorio/sg-oro",
+   "Le torri di San Gimignano nella luce del tramonto"
   ],
   "t": "La casa *dove Anna è cresciuta*",
   "p": "Quattro camere romantiche a San Gimignano, curate da chi ci è nata."
@@ -52,6 +52,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/tende",
+   "Tende aperte sulla luce del mattino"
+  ],
+  "t": "Svegliarsi *nel nido*",
+  "p": "Quattro camere, la colazione dalle otto e mezza e Anna che vi aspetta."
  },
  "alloggi": {
   "k": "Camere",
@@ -102,6 +110,10 @@
  },
  "galleria": [
   [
+   "09",
+   "Un letto a baldacchino del Nido di Anna"
+  ],
+  [
    "13",
    "San Gimignano"
   ],
@@ -122,8 +134,15 @@
    "Tende leggere"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-fiori",
+   "San Gimignano tra i rami in fiore"
+  ],
+  "t": "Dove Anna *è cresciuta*"
+ },
  "chiusura": {
-  "foto": "luoghi/san-gimignano-g",
+  "foto": "repertorio/sg-notte",
   "t": "Regalatevi *una pausa*",
   "p": "Scrivete ad Anna: vi risponde di persona."
  },

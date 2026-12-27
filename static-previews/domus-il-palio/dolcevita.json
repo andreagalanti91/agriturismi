@@ -16,8 +16,8 @@
  ],
  "hero": {
   "foto": [
-   "14",
-   "Una camera della Domus Il Palio"
+   "repertorio/siena-domenico",
+   "La basilica di San Domenico a Siena"
   ],
   "t": "Bene per chi arriva *in treno, in bus, in fretta*",
   "p": "Un b&b in viale Sardegna, vicino al Policlinico Le Scotte, per turismo, lavoro e studio."
@@ -48,6 +48,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/caffe",
+   "Caffè versato in una tazza"
+  ],
+  "t": "Un caffè, *poi si va*",
+  "p": "La colazione è compresa: per l’ospedale, l’ufficio o il centro, si parte bene."
  },
  "alloggi": {
   "k": "Camere",
@@ -118,8 +126,15 @@
    "Il set di cortesia"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-nuvole",
+   "Siena sotto un cielo di nuvole"
+  ],
+  "t": "Siena, *in autobus*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-tetti",
   "t": "Per quale motivo *venite a Siena?*",
   "p": "Scrivetecelo: vi consigliamo la camera adatta."
  },

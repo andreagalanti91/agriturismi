@@ -48,6 +48,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "video/vino",
+   "Vino rosso versato in un calice"
+  ],
+  "t": "Un’ora *ben versata*",
+  "p": "Visita e degustazione in cantina, dal lunedì al venerdì, su prenotazione."
+ },
  "evidenza": {
   "k": "La cantina",
   "t": "Sotto le volte *il vino riposa*",
@@ -96,6 +104,13 @@
    "Un filare"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-oro",
+   "Una vigna toscana in autunno"
+  ],
+  "t": "Tra Poggibonsi *e Castellina*"
+ },
  "chiusura": {
   "foto": "05",
   "t": "Prenotate *la visita*",

@@ -42,6 +42,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/uva-nera",
+   "Grappoli di uva nera"
+  ],
+  "t": "I filari *alla finestra*",
+  "p": "Un borgo, le cantine e le case in mezzo alle vigne."
+ },
  "alloggi": {
   "k": "Ospitalità",
   "t": "Una villa *per ogni compagnia*",
@@ -122,6 +130,13 @@
    "I filari"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-vigne",
+   "Vigneti del Chianti prima della vendemmia"
+  ],
+  "t": "Nel cuore *del Chianti Classico*"
+ },
  "chiusura": {
   "foto": "02",
   "t": "In villa *o in cantina?*",

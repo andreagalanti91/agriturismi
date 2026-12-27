@@ -44,6 +44,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/fiori",
+   "Fiori di campo"
+  ],
+  "t": "È primavera *anche di nome*",
+  "p": "Un giardino di pini, le margherite, e il Chianti intorno."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Essenziali, *con luce*",
@@ -110,6 +118,13 @@
    "La ginestra"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-colline",
+   "Cipressi e vigne sulle colline del Chianti"
+  ],
+  "t": "A metà strada *tra Firenze e Siena*"
+ },
  "chiusura": {
   "foto": "06",
   "t": "È sempre *primavera*",

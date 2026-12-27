@@ -9,8 +9,8 @@
  "tipo": "Affittacamere",
  "hero": {
   "foto": [
-   "03",
-   "Il tramonto dalle Camerine di Silvia"
+   "repertorio/siena-duomo",
+   "Il Duomo di Siena sopra le case"
   ],
   "t": "Bomboniere *con giardino*",
   "p": "Camere piccole e curate nel centro di Siena, a casa di una famiglia, quattro gatti e un cane."
@@ -41,6 +41,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-lampione",
+   "Siena al tramonto"
+  ],
+  "t": "Dentro *Porta San Marco*",
+  "p": "Si esce dal cancello con il cedro del Libano e si è già in città."
  },
  "alloggi": {
   "k": "Camere",
@@ -81,6 +89,10 @@
  },
  "galleria": [
   [
+   "03",
+   "Il tramonto dalle Camerine di Silvia"
+  ],
+  [
    "12",
    "Una rosa del giardino"
   ],
@@ -101,8 +113,15 @@
    "Il parco"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-mattina",
+   "Siena al mattino"
+  ],
+  "t": "Il centro, *un passo alla volta*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-notte",
   "t": "Suonate *al grande cancello*",
   "p": "Quello con il cedro del Libano. Ma prima scriveteci!"
  },

@@ -36,7 +36,25 @@
    "Due camere",
    "Parcheggi gratuiti a pochi minuti",
    "Lavatrice compresa da 5 notti in su"
+  ],
+  "foto": [
+   [
+    "repertorio/siena-tetti",
+    "Piazza del Campo e la Torre del Mangia dall’alto"
+   ],
+   [
+    "repertorio/siena-mattina",
+    "Siena al mattino"
+   ]
   ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-alba",
+   "Il Duomo di Siena alle prime luci"
+  ],
+  "t": "L’alba *sopra i tetti*",
+  "p": "Un tavolo, due sedie e la città che si sveglia."
  },
  "servizi": {
   "k": "L’appartamento",
@@ -59,8 +77,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-campagna",
+   "Siena vista dalla campagna"
+  ],
+  "t": "Città da una parte, *campagna dall’altra*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-sera",
   "t": "L’alba *vi aspetta*",
   "p": "Scrivete a Francesco per le date libere."
  },

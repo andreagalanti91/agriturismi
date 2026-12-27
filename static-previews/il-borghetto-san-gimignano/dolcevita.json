@@ -21,8 +21,8 @@
  ],
  "hero": {
   "foto": [
-   "00",
-   "Il Borghetto dall’alto, tra le vigne"
+   "repertorio/sg-ulivi",
+   "Ulivi davanti a San Gimignano"
   ],
   "t": "Una villa storica *con le porte aperte*",
   "p": "Appartamenti in una dimora storica di Cortennano, alle porte di San Gimignano."
@@ -53,6 +53,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/impasto",
+   "Mani che lavorano l’impasto"
+  ],
+  "t": "Le mani *in pasta*",
+  "p": "Con gli chef, ai fornelli: in villa si impara cucinando."
  },
  "alloggi": {
   "k": "Appartamenti",
@@ -106,6 +114,10 @@
  },
  "galleria": [
   [
+   "00",
+   "Il Borghetto dall’alto, tra le vigne"
+  ],
+  [
    "01",
    "La piscina in fiore"
   ],
@@ -126,6 +138,13 @@
    "Una passeggiata"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-autunno",
+   "San Gimignano oltre i campi"
+  ],
+  "t": "Cortennano, *tra i vigneti*"
+ },
  "chiusura": {
   "foto": "19",
   "t": "La campagna *è apparecchiata*",

@@ -49,6 +49,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/pomodori",
+   "Pomodori appena raccolti"
+  ],
+  "t": "Dal mercato *alla vostra cucina*",
+  "p": "Un grande tavolo all’aperto, le colline davanti, nessun vicino."
+ },
  "alloggi": {
   "k": "Le case",
   "t": "Il Fienile *e il Casale*",
@@ -110,6 +118,13 @@
    "Il vialetto"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/cipressi",
+   "Un viale di cipressi al tramonto in Toscana"
+  ],
+  "t": "Due case, *mille curve*"
+ },
  "chiusura": {
   "foto": "05",
   "t": "La finestra *è già aperta*",

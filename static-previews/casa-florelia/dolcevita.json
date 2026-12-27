@@ -11,8 +11,8 @@
  "piva": "00812710523",
  "hero": {
   "foto": [
-   "luoghi/san-gimignano-g",
-   "San Gimignano e le sue torri"
+   "repertorio/sg-tramonto",
+   "San Gimignano al tramonto"
   ],
   "t": "Seicento metri *dalle torri*",
   "p": "Due appartamenti con terrazza sulla vecchia Via Francigena, appena fuori San Gimignano."
@@ -28,7 +28,25 @@
    "Parcheggio privato",
    "Supermercato a 150 metri",
    "Animali di piccola e media taglia ammessi"
+  ],
+  "foto": [
+   [
+    "repertorio/sg-fiori",
+    "San Gimignano tra i rami in fiore"
+   ],
+   [
+    "repertorio/sg-campagna",
+    "La campagna intorno a San Gimignano"
+   ]
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/albero",
+   "Un albero al tramonto"
+  ],
+  "t": "Il tramonto *è in terrazza*",
+  "p": "Ogni appartamento ha la sua, privata. Le torri sono a seicento metri."
  },
  "servizi": {
   "k": "Appartamenti",
@@ -51,8 +69,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/sg-ulivi",
+   "Ulivi davanti a San Gimignano"
+  ],
+  "t": "Sulla vecchia *Via Francigena*"
+ },
  "chiusura": {
-  "foto": "luoghi/san-gimignano-g",
+  "foto": "repertorio/sg-notte",
   "t": "In centro *a piedi*",
   "p": "E il parcheggio non lo cercate più. Scriveteci."
  },

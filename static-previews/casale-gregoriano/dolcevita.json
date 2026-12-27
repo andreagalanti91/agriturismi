@@ -8,8 +8,8 @@
  "lng": 11.0433,
  "hero": {
   "foto": [
-   "17",
-   "Gli ombrelloni nel giardino del Casale Gregoriano"
+   "repertorio/sg-nebbia",
+   "Colline nella nebbia intorno a San Gimignano"
   ],
   "t": "San Gimignano *a un chilometro e mezzo*",
   "p": "Un casale di famiglia con piscina e camere color terra, sulla collina di Santa Lucia."
@@ -40,6 +40,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/nuoto",
+   "Una nuotata in piscina vista dall’alto"
+  ],
+  "t": "Un tuffo, *poi le torri*",
+  "p": "La piscina è tra gli alberi. San Gimignano è a un chilometro e mezzo."
  },
  "alloggi": {
   "k": "Camere",
@@ -92,6 +100,10 @@
  },
  "galleria": [
   [
+   "17",
+   "Gli ombrelloni nel giardino del Casale Gregoriano"
+  ],
+  [
    "11",
    "Camera rossa"
   ],
@@ -112,6 +124,13 @@
    "San Gimignano di notte"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-campagna",
+   "La campagna intorno a San Gimignano"
+  ],
+  "t": "In giornata *si va ovunque*"
+ },
  "chiusura": {
   "foto": "02",
   "t": "Quante persone *siete?*",

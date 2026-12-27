@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/tenda",
+   "Una tenda sotto gli alberi"
+  ],
+  "t": "Buonanotte, *pineta*",
+  "p": "Piazzole larghe, aria buona e una zip da chiudere."
+ },
  "alloggi": {
   "k": "Il posto",
   "t": "Vita *all’aperto*",
@@ -110,6 +118,13 @@
    "Il giardino"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/certaldo-vigne",
+   "Vigneti vicino a Certaldo"
+  ],
+  "t": "Certaldo, *in alto e in basso*"
+ },
  "chiusura": {
   "foto": "03",
   "t": "C’è posto *per la vostra tenda*",

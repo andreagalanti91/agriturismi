@@ -49,6 +49,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "video/uva-bianca",
+   "Grappoli di uva bianca al sole"
+  ],
+  "t": "Il sole *fa il resto*",
+  "p": "I vigneti guardano quasi tutti a sud. L’uva matura così."
+ },
  "chi": {
   "k": "La famiglia",
   "t": "Mani *esperte*",
@@ -99,6 +107,13 @@
    "Una botte del Lebbio"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-vigna",
+   "San Gimignano vista da una vigna"
+  ],
+  "t": "Davanti ai filari, *le torri*"
+ },
  "chiusura": {
   "foto": "02",
   "t": "Un assaggio *di sole*",

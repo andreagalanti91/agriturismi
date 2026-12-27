@@ -44,6 +44,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/vassoio",
+   "Un vassoio della colazione"
+  ],
+  "t": "Toc toc, *è pronta*",
+  "p": "La sera prima un messaggio, la mattina dopo il cestino è davanti alla porta."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Quattro *melodie*",
@@ -101,8 +109,15 @@
    "Un succo d’arancia"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-nuvole",
+   "Siena sotto un cielo di nuvole"
+  ],
+  "t": "A due chilometri *dal centro*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-sera",
   "t": "Dolce *o salato?*",
   "p": "Diteci le date, e magari anche questo."
  },
