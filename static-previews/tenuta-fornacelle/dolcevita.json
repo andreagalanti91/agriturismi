@@ -1,0 +1,133 @@
+{
+ "nome": "Tenuta Fornacelle",
+ "sigla": "F",
+ "comune": "San Gimignano",
+ "palette": "vino",
+ "font": "newsreader",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Agriturismo",
+ "cin": "IT052028B5GPIU9DX3",
+ "piva": "06380700481",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Tenuta-Fornacelle/416988301782426"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "09",
+   "I vigneti della Tenuta Fornacelle"
+  ],
+  "t": "La vigna *arriva in piscina*",
+  "p": "Appartamento e camere in una tenuta che produce Vernaccia e Chianti, a San Gimignano."
+ },
+ "casa": {
+  "k": "La tenuta",
+  "t": "Si dorme *dove nasce il vino*",
+  "p": [
+   "Fornacelle è un’azienda agricola di San Gimignano: filari a perdita d’occhio, una casa in mezzo e la piscina con vista sulle colline.",
+   "Il vino si compra direttamente da chi lo fa: Vernaccia, Chianti e olio."
+  ],
+  "punti": [
+   "Piscina panoramica",
+   "Vendita diretta di vino e olio",
+   "Pergole per mangiare all’aperto"
+  ],
+  "foto": [
+   [
+    "10",
+    "Il gazebo della piscina"
+   ],
+   [
+    "13",
+    "Il tavolo sotto la pergola"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "La Rosa *e la Casina*",
+  "items": [
+   {
+    "nome": "La Rosa",
+    "foto": "12",
+    "p": "Tra le piante e il cortile, con uno spazio coperto all’aperto."
+   },
+   {
+    "nome": "La Casina",
+    "foto": "05",
+    "p": "Una casa tra i cipressi, sulla strada della tenuta."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La vendemmia",
+  "t": "A mano, *tra i filari*",
+  "p": "A settembre la tenuta si sveglia presto.",
+  "foto": [
+   "06",
+   "I filari della tenuta"
+  ],
+  "inset": [
+   "03",
+   "La raccolta dell’uva"
+  ]
+ },
+ "servizi": {
+  "k": "In azienda",
+  "t": "Dalla vigna *al bicchiere*",
+  "items": [
+   [
+    "Bianco",
+    "Vernaccia",
+    "Il vino simbolo di San Gimignano."
+   ],
+   [
+    "Rosso",
+    "Chianti",
+    "Dai filari che vedete dalla piscina."
+   ],
+   [
+    "Olio",
+    "Extravergine",
+    "Imbottigliato in tenuta."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "11",
+   "La piscina"
+  ],
+  [
+   "04",
+   "La tenuta dall’alto"
+  ],
+  [
+   "07",
+   "Grappoli di Vernaccia"
+  ],
+  [
+   "01",
+   "Il tramonto"
+  ]
+ ],
+ "chiusura": {
+  "foto": "25",
+  "t": "Un calice *a bordo piscina*",
+  "p": "Scriveteci per l’appartamento, le camere o una visita in cantina."
+ },
+ "contatti": {
+  "email": "info@fornacelle.com",
+  "indirizzo": [
+   "Tenuta Fornacelle",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

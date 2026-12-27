@@ -1,0 +1,101 @@
+{
+ "nome": "Podere Le Vigne",
+ "sigla": "V",
+ "comune": "Siena",
+ "palette": "terra",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "cin": "IT052032B44HR5U7IA",
+ "piva": "01037290523",
+ "hero": {
+  "foto": [
+   "00",
+   "La casa colonica di Podere Le Vigne"
+  ],
+  "t": "Porta Tufi, *poi i campi*",
+  "p": "Una casa colonica appena fuori le mura di Siena, con giardino e parcheggio."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Cinque minuti *e siete in centro*",
+  "p": [
+   "Podere Le Vigne è una casa colonica ristrutturata, nel verde ma a pochi passi da Porta Tufi.",
+   "L’autobus passa ogni quindici minuti e in cinque arriva in centro. Oppure si va a piedi."
+  ],
+  "punti": [
+   "Parcheggio",
+   "Giardino con tavoli e patio",
+   "Wi-Fi"
+  ],
+  "foto": [
+   [
+    "02",
+    "L’ingresso tra le piante"
+   ],
+   [
+    "03",
+    "Il giardino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Rustiche, *con bagno*",
+  "items": [
+   {
+    "nome": "Doppia rosa",
+    "foto": "05",
+    "p": "Letto in ferro e tessuti a fiori."
+   },
+   {
+    "nome": "Doppia ocra",
+    "foto": "07",
+    "p": "Travi, legno e finestra sulla campagna."
+   },
+   {
+    "nome": "Tripla",
+    "foto": "04",
+    "p": "Per chi viaggia in tre, con due poltrone per la sera."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Comodità",
+  "t": "Campagna *con la fermata*",
+  "items": [
+   [
+    "Ogni 15 minuti",
+    "Autobus",
+    "Fino al centro."
+   ],
+   [
+    "Gratis",
+    "Parcheggio",
+    "L’auto dorme qui."
+   ],
+   [
+    "Sera",
+    "Il patio",
+    "Tavolo, sedie e silenzio."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Siena *dietro la curva*",
+  "p": "Scriveteci per una doppia o una tripla."
+ },
+ "contatti": {
+  "tel": "+390577286952",
+  "tel_testo": "+39 0577 286952",
+  "email": "info@poderelevigne.it",
+  "indirizzo": [
+   "53100 Siena"
+  ]
+ }
+}

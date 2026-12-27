@@ -1,0 +1,150 @@
+{
+ "nome": "Borgo Il Castagno",
+ "sigla": "C",
+ "comune": "Gambassi Terme",
+ "palette": "bosco",
+ "font": "cormorant",
+ "lat": 43.5381,
+ "lng": 10.9538,
+ "tipo": "Agriturismo",
+ "cin": "IT048020B5NEFDV4WO",
+ "social": [
+  [
+   "Instagram",
+   "https://www.instagram.com/borgoilcastagno/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "11",
+   "Il laghetto di Borgo Il Castagno"
+  ],
+  "t": "Un borgo, un lago, *una villa del Seicento*",
+  "p": "Appartamenti, camere e piscina tra i campi di lavanda, a Gambassi Terme."
+ },
+ "casa": {
+  "k": "Il borgo",
+  "t": "Respirate, *camminate, nuotate*",
+  "p": [
+   "Borgo Il Castagno è in mezzo alle colline, tra prati, sentieri e campi di lavanda. Intorno alla piazzetta ci sono gli appartamenti; più in alto, la villa.",
+   "La villa è del 1600, ha otto camere doppie, saloni ampi e una piscina privata per cerimonie e incontri."
+  ],
+  "punti": [
+   "Piscina con solarium e idromassaggio",
+   "Parco giochi",
+   "Ristorante nel borgo"
+  ],
+  "foto": [
+   [
+    "10",
+    "La casa in pietra"
+   ],
+   [
+    "13",
+    "Un picnic sul lago"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Case *con un nome*",
+  "items": [
+   {
+    "nome": "La Villa",
+    "foto": "05",
+    "p": "Saloni, giardino e piscina privata.",
+    "cat": "Otto camere doppie",
+    "specs": "Del 1600"
+   },
+   {
+    "nome": "Il Forno",
+    "foto": "09",
+    "p": "Cucina in muratura e travi.",
+    "cat": "Appartamento",
+    "specs": "4+2 persone"
+   },
+   {
+    "nome": "L’Arco",
+    "foto": "16",
+    "p": "Un grande arco divide cucina e soggiorno.",
+    "cat": "Appartamento",
+    "specs": "4+2 persone"
+   },
+   {
+    "nome": "Il Laghetto",
+    "foto": "18",
+    "p": "Raccolto, con il legno e il cotto.",
+    "cat": "Appartamento",
+    "specs": "4+2 persone"
+   },
+   {
+    "nome": "Il Castagneto",
+    "foto": "19",
+    "p": "Camera sotto le travi antiche.",
+    "cat": "Appartamento",
+    "specs": "4+2 persone"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Al borgo",
+  "t": "Senza *annoiarsi*",
+  "items": [
+   [
+    "Acqua",
+    "Piscina 10 x 5",
+    "Recintata, immersa nel verde."
+   ],
+   [
+    "Tavola",
+    "Pranzo in agriturismo",
+    "La cucina toscana, al borgo."
+   ],
+   [
+    "Feste",
+    "Cerimonie in villa",
+    "Con giardino e spazi riservati."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "03",
+   "La nebbia sulle colline"
+  ],
+  [
+   "24",
+   "La piscina panoramica"
+  ],
+  [
+   "08",
+   "La terrazza del ristorante"
+  ],
+  [
+   "14",
+   "La villa di sera"
+  ],
+  [
+   "21",
+   "Un tavolo nel borgo"
+  ]
+ ],
+ "chiusura": {
+  "foto": "12",
+  "t": "Trovate il vostro *angolo di verde*",
+  "p": "Diteci quanti siete e quando."
+ },
+ "contatti": {
+  "tel": "+390571678079",
+  "tel_testo": "+39 0571 678079",
+  "email": "info@ilcastagno.net",
+  "indirizzo": [
+   "S.P. Volterrana Sud 25, Il Castagno",
+   "50050 Gambassi Terme (FI)"
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "nome": "Villa Agostoli",
+ "sigla": "A",
+ "comune": "Siena",
+ "palette": "terra",
+ "font": "fraunces",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Agriturismo",
+ "piva": "00783200520",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/Villa-Agostoli-Siena-103779593292985/"
+  ],
+  [
+   "Instagram",
+   "https://instagram.com/villa.agostoli/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "05",
+   "Il giardino di Villa Agostoli"
+  ],
+  "t": "Tre generazioni *di Stasi*",
+  "p": "Appartamenti con piscina tra vigneti e ulivi, a 3 km dal centro di Siena."
+ },
+ "casa": {
+  "k": "L’agriturismo",
+  "t": "L’azienda è secolare, *l’accoglienza pure*",
+  "p": [
+   "Villa Agostoli è un’antica azienda agricola della famiglia Stasi, oggi alla terza generazione.",
+   "Gli appartamenti sono immersi in giardini profumati, circondati da vigneti e uliveti, ma Siena è a soli 3 km."
+  ],
+  "punti": [
+   "Piscina e barbecue",
+   "Parcheggio coperto e Wi-Fi",
+   "Lenzuola in puro cotone"
+  ],
+  "foto": [
+   [
+    "07",
+    "La piscina nel verde"
+   ],
+   [
+    "14",
+    "Gli ulivi"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Serra, Oliveta, *Boschetto*",
+  "items": [
+   {
+    "nome": "Serra",
+    "foto": "06",
+    "p": "Affacciata sui vigneti, con mobili antichi e due bagni.",
+    "cat": "Villetta indipendente",
+    "specs": "115 mq · 3 camere"
+   },
+   {
+    "nome": "Oliveta",
+    "foto": "09",
+    "p": "Un soggiorno verde tra gli ulivi.",
+    "cat": "Appartamento"
+   },
+   {
+    "nome": "Boschetto",
+    "foto": "10",
+    "p": "All’ombra, silenzioso e fresco.",
+    "cat": "Appartamento"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "In azienda",
+  "t": "La terra *non va in vacanza*",
+  "items": [
+   [
+    "Vino",
+    "Chianti Colli Senesi",
+    "Dai vigneti intorno alla casa."
+   ],
+   [
+    "Olio",
+    "Extravergine",
+    "Spremuto dalle nostre olive."
+   ],
+   [
+    "Orto",
+    "Biologico",
+    "Verdure di stagione."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "21",
+   "Il trattore al lavoro"
+  ],
+  [
+   "18",
+   "I girasoli"
+  ],
+  [
+   "13",
+   "La colazione"
+  ],
+  [
+   "00",
+   "La villa dall’alto"
+  ],
+  [
+   "08",
+   "Una casa nel verde"
+  ]
+ ],
+ "chiusura": {
+  "foto": "03",
+  "t": "Tre motivi *per scriverci*",
+  "p": "Il primo è che vi risponde la famiglia."
+ },
+ "contatti": {
+  "tel": "+39057744392",
+  "tel_testo": "+39 0577 44392",
+  "email": "info@villaagostoli.it",
+  "indirizzo": [
+   "53100 Siena"
+  ]
+ }
+}

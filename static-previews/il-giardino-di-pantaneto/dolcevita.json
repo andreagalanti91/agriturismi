@@ -1,0 +1,118 @@
+{
+ "nome": "Il Giardino di Pantaneto",
+ "sigla": "GP",
+ "comune": "Siena",
+ "palette": "bosco",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Residenza d’epoca",
+ "cin": "IT052032B9R6SCO2H",
+ "piva": "15165381003",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/Il-Giardino-di-Pantaneto-105265514642111"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/ilgiardinodipantaneto/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "02",
+   "Un salotto del Giardino di Pantaneto"
+  ],
+  "t": "Un giardino segreto *a trecento metri dal Campo*",
+  "p": "Dodici camere in una residenza d’epoca del centro di Siena."
+ },
+ "casa": {
+  "k": "La residenza",
+  "t": "Facciata medievale, *cuore verde*",
+  "p": [
+   "Il Giardino di Pantaneto è in un palazzetto dalla facciata neomedievale, su tre piani, restaurato mantenendo la struttura originale.",
+   "La sorpresa è dietro: un giardino privato sulla vallata di Follonica. In centro a Siena è una vera rarità."
+  ],
+  "punti": [
+   "Colazione all’aperto",
+   "Aria condizionata e minifrigo",
+   "Piazza del Campo a 300 metri"
+  ],
+  "foto": [
+   [
+    "09",
+    "La finestra sul giardino"
+   ],
+   [
+    "11",
+    "Le finestre della residenza"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Dodici, *una diversa dall’altra*",
+  "items": [
+   {
+    "nome": "Con divano",
+    "foto": "04",
+    "p": "Soffitti alti e un angolo per leggere."
+   },
+   {
+    "nome": "Con poltrone",
+    "foto": "03",
+    "p": "Mobili d’epoca e luce calda."
+   },
+   {
+    "nome": "Romantica",
+    "foto": "07",
+    "p": "Una testiera chiara e silenzio."
+   },
+   {
+    "nome": "Classica",
+    "foto": "08",
+    "p": "Bagno privato con doccia o vasca."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Accoglienza",
+  "t": "Città colta, *città golosa*",
+  "items": [
+   [
+    "Mattina",
+    "Colazione in giardino",
+    "Con la valle davanti."
+   ],
+   [
+    "Pomeriggio",
+    "Un po’ di sole",
+    "Senza uscire dal centro."
+   ],
+   [
+    "Sera",
+    "Pantaneto",
+    "Osterie e botteghe, appena fuori."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Il cancello *è socchiuso*",
+  "p": "Chiamateci o scriveteci per la vostra camera."
+ },
+ "contatti": {
+  "tel": "+393356306949",
+  "tel_testo": "+39 335 6306949",
+  "wa": "393356306949",
+  "indirizzo": [
+   "Via di Pantaneto",
+   "53100 Siena"
+  ]
+ }
+}

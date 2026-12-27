@@ -1,0 +1,75 @@
+{
+ "nome": "Villa Camporbiano",
+ "sigla": "C",
+ "comune": "Gambassi Terme",
+ "palette": "olivo",
+ "font": "newsreader",
+ "lat": 43.5381,
+ "lng": 10.9538,
+ "tipo": "Affittacamere",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/VILLA-CAMPORBIANO-1-LA-CANONICA/109116485852817"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "luoghi/san-gimignano-g",
+   "La campagna di San Gimignano"
+  ],
+  "t": "Tre camere, *un camino, le stelle*",
+  "p": "La Canonica di Camporbiano: camere in un edificio storico con giardino, a dieci minuti da San Gimignano."
+ },
+ "casa": {
+  "k": "La Canonica",
+  "t": "Al primo piano, *con ingresso vostro*",
+  "p": [
+   "Villa Camporbiano 1 «La Canonica» è un edificio storico su due piani, da poco ristrutturato. San Gimignano è a dieci minuti, Gambassi Terme a quindici.",
+   "Gli arredi sono in arte povera toscana. La cucina-soggiorno ha un grande camino, divani e tutto per cucinare."
+  ],
+  "punti": [
+   "Tre camere matrimoniali con bagno",
+   "Giardino con lettini e barbecue",
+   "Parcheggio e ingresso indipendente"
+  ]
+ },
+ "servizi": {
+  "k": "Si può fare",
+  "t": "Più di *quanto pensiate*",
+  "items": [
+   [
+    "Sera",
+    "Serate astronomiche",
+    "Il cielo di Camporbiano è buio davvero."
+   ],
+   [
+    "Corpo",
+    "Yoga e shiatsu",
+    "Su richiesta, come le lezioni di pittura."
+   ],
+   [
+    "Tavola",
+    "Cene toscane",
+    "Anche grigliate e merende."
+   ],
+   [
+    "A piedi",
+    "Il sentiero del parco",
+    "Porta al minigolf e al laghetto naturale."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/san-gimignano-g",
+  "t": "Portate *un maglione*",
+  "p": "Per guardare le stelle. Al resto pensiamo noi."
+ },
+ "contatti": {
+  "email": "info@camporbiano.it",
+  "indirizzo": [
+   "Loc. Camporbiano 1",
+   "50050 Gambassi Terme (FI)"
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "nome": "Country House Nazzano",
+ "sigla": "CH",
+ "comune": "Gambassi Terme",
+ "palette": "bosco",
+ "font": "fraunces",
+ "lat": 43.5381,
+ "lng": 10.9538,
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/Country-House-Nazzano-2058336164446061"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "Vigneti e olivi verso San Gimignano"
+  ],
+  "t": "Due case, due ville, *una collina*",
+  "p": "Appartamenti con giardino e villini con piscina tra olivi e boschi, a Gambassi Terme."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Pietra, archi *e panorama*",
+  "p": [
+   "Country House Nazzano è un casale in pietra restaurato con cura, a Sant’Andrea a Gavignalla. I grandi archi guardano le colline verso Certaldo e San Gimignano.",
+   "Gli appartamenti hanno ingresso e giardino indipendenti: si possono anche unire, per avere una villa tutta per voi."
+  ],
+  "punti": [
+   "Giardino esclusivo per ogni alloggio",
+   "Villini con piscina",
+   "Sulla Via Francigena"
+  ],
+  "foto": [
+   [
+    "08",
+    "La loggia in pietra"
+   ],
+   [
+    "11",
+    "La piscina nel verde"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Scegliete *il vostro*",
+  "items": [
+   {
+    "nome": "La Lucciola",
+    "foto": "08",
+    "p": "Una loggia con grandi archi e un ampio giardino.",
+    "cat": "Appartamento"
+   },
+   {
+    "nome": "La Rondine",
+    "foto": "09",
+    "p": "Romantico, con terrazza panoramica e giardino privato.",
+    "cat": "Appartamento"
+   },
+   {
+    "nome": "Il Gelsomino 1",
+    "foto": "10",
+    "p": "Giardino privato in un piccolo residence con piscina.",
+    "cat": "Villino",
+    "specs": "4 persone"
+   },
+   {
+    "nome": "Il Gelsomino 2",
+    "foto": "11",
+    "p": "Il gemello, accanto: perfetti insieme per due famiglie.",
+    "cat": "Villino",
+    "specs": "4 persone"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Intorno",
+  "t": "Tutto *a portata*",
+  "items": [
+   [
+    "Borghi",
+    "Certaldo e San Gimignano",
+    "I più vicini, da vedere al tramonto."
+   ],
+   [
+    "Natura",
+    "Castelfalfi e Montaione",
+    "Boschi, sentieri e strade bianche."
+   ],
+   [
+    "Città",
+    "Firenze, Siena e Pisa",
+    "Comode in giornata, e poi il mare."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "01",
+  "t": "La casa intera *o un appartamento*?",
+  "p": "Diteci quanti siete: vi proponiamo la soluzione giusta."
+ },
+ "contatti": {
+  "tel": "+393477520860",
+  "tel_testo": "+39 347 7520860",
+  "email": "info@countrydomus.com",
+  "indirizzo": [
+   "Loc. Nazzano 24/B, Sant'Andrea a Gavignalla",
+   "50050 Gambassi Terme (FI)"
+  ]
+ }
+}

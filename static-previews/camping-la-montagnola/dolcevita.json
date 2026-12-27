@@ -1,0 +1,66 @@
+{
+ "nome": "Camping La Montagnola",
+ "sigla": "CM",
+ "comune": "Sovicille",
+ "palette": "bosco",
+ "font": "fraunces",
+ "lat": 43.2806,
+ "lng": 11.2286,
+ "tipo": "Campeggio",
+ "hero": {
+  "foto": [
+   "luoghi/chianti-g",
+   "Le colline verdi della provincia di Siena"
+  ],
+  "t": "Il bosco *prima di Siena*",
+  "p": "Un campeggio sotto le querce secolari di Sovicille, con bar, market e sentieri che partono da qui."
+ },
+ "casa": {
+  "k": "Il campeggio",
+  "t": "Querce, *e aria buona*",
+  "p": [
+   "La Montagnola è un campeggio dentro un bosco di querce secolari. Si viene per il fresco, per il silenzio e per il canto degli animali.",
+   "I sentieri cominciano appena fuori: a piedi o in bici, facili o impegnativi."
+  ],
+  "punti": [
+   "Bar con colazioni e snack",
+   "Market con i beni essenziali",
+   "Percorsi per famiglie e per biker"
+  ]
+ },
+ "servizi": {
+  "k": "Sentieri",
+  "t": "Tre idee *per domani*",
+  "items": [
+   [
+    "12 km",
+    "La Pieve di Pernina",
+    "Un anello di 3-4 ore tra campi, boschi e pievi."
+   ],
+   [
+    "10 km",
+    "Il fiume Merse",
+    "Facile, circa 3 ore, tra le carbonaie."
+   ],
+   [
+    "In bici",
+    "Val di Merse",
+    "Pianura per i bambini, tornanti per gli altri."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/chianti-g",
+  "t": "C’è ombra *per tutti*",
+  "p": "Diteci se venite in tenda, in camper o in furgone."
+ },
+ "contatti": {
+  "tel": "+390577314473",
+  "tel_testo": "+39 0577 314473",
+  "email": "info@campinglamontagnola.it",
+  "indirizzo": [
+   "Strada della Montagnola 139",
+   "53018 Sovicille (SI)"
+  ]
+ }
+}

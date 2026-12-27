@@ -1,0 +1,135 @@
+{
+ "nome": "Antica Residenza Il Palazzetto",
+ "sigla": "AR",
+ "comune": "Siena",
+ "palette": "ocra",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/ANTICA-RESIDENZA-IL-PALAZZETTO-Siena/48035003591"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "09",
+   "La piscina del Palazzetto tra i cipressi"
+  ],
+  "t": "Un crinale, *Siena di fronte*",
+  "p": "Cinque appartamenti in un casolare del Seicento, tra olivi e vigneti, a 4 km dal centro."
+ },
+ "casa": {
+  "k": "La residenza",
+  "t": "Seicento, *rimesso a nuovo*",
+  "p": [
+   "Il Palazzetto è sul crinale di una collina verde. Da una parte si vede Siena, dall’altra la campagna corre verso le Crete e la Maremma.",
+   "Il casolare è del ’600 ed è stato ristrutturato rispettando lo stile rurale senese."
+  ],
+  "punti": [
+   "Piscina 7 x 14 con solarium",
+   "Barbecue e forno a legna",
+   "Parcheggio privato e parco"
+  ],
+  "foto": [
+   [
+    "07",
+    "Il casolare tra i cipressi"
+   ],
+   [
+    "03",
+    "La tavola sotto il portico"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Quattro standard, *uno superior*",
+  "items": [
+   {
+    "nome": "Limonaia",
+    "foto": "13",
+    "p": "Con camino e luce del giardino.",
+    "specs": "2+1 persone"
+   },
+   {
+    "nome": "Superior",
+    "foto": "12",
+    "p": "Il più ampio, con colori caldi."
+   },
+   {
+    "nome": "Standard",
+    "foto": "20",
+    "p": "Letto comodo e soffitto a travi."
+   },
+   {
+    "nome": "Con salotto",
+    "foto": "16",
+    "p": "Un divano letto per chi viaggia in tre."
+   }
+  ],
+  "lead": "Wi-Fi, TV, biancheria e linea di cortesia in tutti."
+ },
+ "servizi": {
+  "k": "Fuori",
+  "t": "Il meglio *è all’aperto*",
+  "items": [
+   [
+    "Acqua",
+    "La piscina",
+    "Affacciata sulla campagna."
+   ],
+   [
+    "Fuoco",
+    "Forno a legna",
+    "Pizza e pane, se vi va."
+   ],
+   [
+    "Ombra",
+    "Il solarium",
+    "Lettini, tavoli e una grande tettoia."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "00",
+   "Il crinale"
+  ],
+  [
+   "25",
+   "Il salotto all’aperto"
+  ],
+  [
+   "21",
+   "Le colline"
+  ],
+  [
+   "24",
+   "La piscina"
+  ],
+  [
+   "05",
+   "Il giardino"
+  ]
+ ],
+ "chiusura": {
+  "foto": "08",
+  "t": "Quattro chilometri *di differenza*",
+  "p": "Scriveteci: la vista ve la mostriamo noi."
+ },
+ "contatti": {
+  "tel": "+393394144353",
+  "tel_testo": "+39 339 4144353",
+  "email": "info@ilpalazzetto.net",
+  "indirizzo": [
+   "Strada del Lucherino 31",
+   "53100 Siena"
+  ]
+ }
+}

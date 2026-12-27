@@ -1,0 +1,102 @@
+{
+ "nome": "Al Mercato",
+ "sigla": "M",
+ "comune": "Siena",
+ "palette": "terra",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "B&B",
+ "piva": "00751050527",
+ "hero": {
+  "foto": [
+   "01",
+   "La Torre del Mangia dalle finestre di Al Mercato"
+  ],
+  "t": "La Torre del Mangia *alla finestra*",
+  "p": "Un bed & breakfast in un palazzo del XII secolo, affacciato su Piazza del Mercato."
+ },
+ "casa": {
+  "k": "Il b&b",
+  "t": "Il restauro? *Lo abbiamo seguito noi*",
+  "p": [
+   "Fabio e Carla hanno seguito di persona i lavori, nel pieno rispetto di quest’antico palazzo del XII secolo.",
+   "Le camere guardano Piazza del Mercato, il Palazzo Pubblico e la Torre del Mangia."
+  ],
+  "punti": [
+   "Piazza del Campo a pochi passi",
+   "Aria condizionata e Wi-Fi",
+   "Frigobar in camera"
+  ],
+  "foto": [
+   [
+    "04",
+    "La sala con la finestra sulla piazza"
+   ],
+   [
+    "02",
+    "Piazza del Mercato"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Da uno *a quattro letti*",
+  "items": [
+   {
+    "nome": "Doppia",
+    "foto": "00",
+    "p": "Sulla piazza, con la Torre del Mangia e la campagna."
+   },
+   {
+    "nome": "Quadrupla",
+    "foto": "05",
+    "p": "Due grandi finestre, ideale per famiglie."
+   },
+   {
+    "nome": "Singola",
+    "foto": "03",
+    "p": "La scelta economica, comoda come le altre."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Arrivare",
+  "t": "Facile, *se si sa come*",
+  "items": [
+   [
+    "Minibus",
+    "S51",
+    "Ferma a 100 metri, in Piazza del Mercato."
+   ],
+   [
+    "Auto",
+    "Via Roma",
+    "Strisce blu a 900 metri."
+   ],
+   [
+    "A piedi",
+    "Il Duomo",
+    "Per vicoli, senza autobus."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "06",
+  "t": "La finestra *è libera?*",
+  "p": "Scrivete a Fabio e Carla."
+ },
+ "contatti": {
+  "tel": "+393333580290",
+  "tel_testo": "+39 333 3580290",
+  "email": "info@almercatobb.it",
+  "indirizzo": [
+   "Via Giovanni Duprè 11",
+   "53100 Siena"
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "nome": "Renai e Monte",
+ "sigla": "RM",
+ "comune": "Gambassi Terme",
+ "palette": "olivo",
+ "font": "fraunces",
+ "lat": 43.5381,
+ "lng": 10.9538,
+ "tipo": "Agriturismo",
+ "cin": "IT048020B58LPB5AH9",
+ "piva": "07352560481",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/renaiemonte/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "02",
+   "La piscina a mosaico di Renai e Monte"
+  ],
+  "t": "Dalla vigna *al grembiule*",
+  "p": "Appartamenti, ristorante e corsi di cucina in una fattoria di Gambassi Terme."
+ },
+ "casa": {
+  "k": "La fattoria",
+  "t": "Tra Certaldo *e Volterra*",
+  "p": [
+   "Renai e Monte è tra le colline di Gambassi Terme. Si viene per la piscina a mosaico, si torna per la cucina e per chi ci abita.",
+   "San Gimignano è a 20 km, Volterra a 34, Firenze a 50."
+  ],
+  "punti": [
+   "Piscina a mosaico",
+   "Ristorante e degustazioni",
+   "A piedi, in bici o a cavallo"
+  ],
+  "foto": [
+   [
+    "00",
+    "La loggia sugli ulivi"
+   ],
+   [
+    "04",
+    "La casa in pietra"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Il Granaio *e la Casa Vecchia*",
+  "items": [
+   {
+    "nome": "Granaio",
+    "foto": "21",
+    "p": "Zona pranzo, travi e un tavolo nel giardino davanti alla casa."
+   },
+   {
+    "nome": "Casa Vecchia",
+    "foto": "22",
+    "p": "Un soggiorno chiaro e comodo."
+   },
+   {
+    "nome": "Le camere",
+    "foto": "25",
+    "p": "Semplici, fresche, con vista sul verde."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "Il ristorante",
+  "t": "A tavola *con la fattoria*",
+  "p": "Antipasti, olio nuovo e vino di casa.",
+  "foto": [
+   "06",
+   "La sala del ristorante"
+  ],
+  "inset": [
+   "09",
+   "Un piatto appena servito"
+  ]
+ },
+ "servizi": {
+  "k": "In cucina",
+  "t": "Si impara *facendo*",
+  "items": [
+   [
+    "Corsi",
+    "Mani infarinate",
+    "La pasta fresca, passo dopo passo."
+   ],
+   [
+    "Tavola",
+    "Ristorante",
+    "I prodotti della fattoria e del territorio."
+   ],
+   [
+    "Assaggi",
+    "Vino e olio",
+    "Dalle nostre vigne e dai nostri ulivi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "03",
+   "La vendemmia"
+  ],
+  [
+   "11",
+   "Mani in pasta"
+  ],
+  [
+   "08",
+   "L’olio della fattoria"
+  ],
+  [
+   "12",
+   "Gli antipasti"
+  ],
+  [
+   "10",
+   "La piscina la sera"
+  ]
+ ],
+ "chiusura": {
+  "foto": "17",
+  "t": "Affamati *di Toscana?*",
+  "p": "Scriveteci per un appartamento, un corso o una cena."
+ },
+ "contatti": {
+  "tel": "+390571638486",
+  "tel_testo": "+39 0571 638486",
+  "email": "info@renaiemonte.com",
+  "indirizzo": [
+   "Via Varna 38/a",
+   "50050 Gambassi Terme (FI)"
+  ]
+ }
+}

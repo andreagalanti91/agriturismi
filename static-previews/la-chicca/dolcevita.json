@@ -1,0 +1,83 @@
+{
+ "nome": "La Chicca",
+ "sigla": "C",
+ "comune": "Siena",
+ "palette": "ocra",
+ "font": "fraunces",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Bed & Breakfast",
+ "cin": "IT052032B447N4SK26",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/lachiccasiena"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "00",
+   "La Chicca di sera"
+  ],
+  "t": "Un caffè *guardando il Duomo*",
+  "p": "Un b&b con giardino e terrazza, fuori dalla ZTL e a pochi passi dal centro di Siena."
+ },
+ "casa": {
+  "k": "Il b&b",
+  "t": "Piccola, *come una chicca*",
+  "p": [
+   "La Chicca è in via Pannilunghi, fuori dalla zona a traffico limitato: si parcheggia gratis e si va in centro a piedi.",
+   "C’è un giardino tutto intorno alla casa, un gazebo e una terrazza da cui si vede il Duomo."
+  ],
+  "punti": [
+   "Giardino e terrazza",
+   "Parcheggi gratuiti intorno",
+   "Dolci e pane fatti in casa"
+  ],
+  "foto": [
+   [
+    "06",
+    "L’interno della casa"
+   ],
+   [
+    "07",
+    "Il tavolo in giardino"
+   ]
+  ]
+ },
+ "servizi": {
+  "k": "Accoglienza",
+  "t": "Dalle otto *alle dieci*",
+  "items": [
+   [
+    "Colazione",
+    "Dolce e salata",
+    "Formaggi, salumi, frutta fresca e torte di casa."
+   ],
+   [
+    "Giardino",
+    "Un bicchiere di vino",
+    "Sotto il gazebo, nel pomeriggio."
+   ],
+   [
+    "Cena",
+    "I nostri indirizzi",
+    "Il Carroccio, Campo Cedro e gli altri che amiamo."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Tagliate *gli intermediari*",
+  "p": "Prenotate direttamente con noi: avete la tariffa migliore."
+ },
+ "contatti": {
+  "tel": "+390577280215",
+  "tel_testo": "+39 0577 280215",
+  "email": "lachiccasiena@gmail.com",
+  "indirizzo": [
+   "Via A. Pannilunghi 9",
+   "53100 Siena"
+  ]
+ }
+}

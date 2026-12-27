@@ -1,0 +1,142 @@
+{
+ "nome": "Le Aquile",
+ "sigla": "A",
+ "comune": "Siena",
+ "palette": "pietra",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Residenza d’epoca",
+ "piva": "01478490525",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/bnbleaquilesiena/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/bnbleaquile.siena/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "13",
+   "Un soffitto decorato della residenza Le Aquile"
+  ],
+  "t": "Cinquanta metri *da Piazza del Campo*",
+  "p": "Residenza d’epoca e bed & breakfast in un palazzo del Seicento, nel centro di Siena."
+ },
+ "casa": {
+  "k": "Il palazzo",
+  "t": "Primo piano, *secondo piano*",
+  "p": [
+   "Le Aquile occupa due piani di un palazzo storico del 1600, in uno dei punti più eleganti della città.",
+   "La Torre del Mangia è a 50 metri, l’Accademia Chigiana a 100, il Duomo a 150 e la Pinacoteca a 300."
+  ],
+  "punti": [
+   "Aria condizionata e Wi-Fi",
+   "Mobili d’epoca",
+   "Giardino d’inverno"
+  ],
+  "foto": [
+   [
+    "07",
+    "Il palazzo di sera"
+   ],
+   [
+    "23",
+    "Il giardino d’inverno"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Due stili, *lo stesso palazzo*",
+  "items": [
+   {
+    "nome": "Residenza d’epoca",
+    "foto": "01",
+    "p": "Toni chiari, soffitti decorati e bagni moderni.",
+    "cat": "Primo piano"
+   },
+   {
+    "nome": "Le Rose",
+    "foto": "05",
+    "p": "Un letto sotto gli stucchi.",
+    "cat": "Residenza d’epoca"
+   },
+   {
+    "nome": "Bed & breakfast",
+    "foto": "08",
+    "p": "Travi a vista e mobili antichi.",
+    "cat": "Doppia"
+   },
+   {
+    "nome": "Tripla",
+    "foto": "12",
+    "p": "Per tre, con lo stesso calore.",
+    "cat": "Bed & breakfast"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Posizione",
+  "t": "Siena *in passi*",
+  "items": [
+   [
+    "50 m",
+    "Piazza del Campo",
+    "Con il Palazzo Pubblico."
+   ],
+   [
+    "150 m",
+    "Duomo",
+    "E il Santa Maria della Scala."
+   ],
+   [
+    "300 m",
+    "Pinacoteca",
+    "Il Quattrocento senese."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "21",
+   "La sala colazioni"
+  ],
+  [
+   "10",
+   "Il soggiorno antico"
+  ],
+  [
+   "02",
+   "Un bagno"
+  ],
+  [
+   "09",
+   "Una camera dorata"
+  ],
+  [
+   "22",
+   "I tavoli"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "La piazza *sotto casa*",
+  "p": "Scriveteci: residenza o b&b, scegliete voi."
+ },
+ "contatti": {
+  "tel": "+393280994807",
+  "tel_testo": "+39 328 0994807",
+  "email": "info@bnbleaquilesiena.it",
+  "indirizzo": [
+   "53100 Siena"
+  ]
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "nome": "Il Refugio",
+ "sigla": "R",
+ "comune": "Siena",
+ "palette": "bosco",
+ "font": "newsreader",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Casa per ferie",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/fondazioneconservatoririunitisiena"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/fondazioneconservatoririuniti/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "00",
+   "La facciata del Refugio a Siena"
+  ],
+  "t": "Un antico convitto *per chi studia*",
+  "p": "Quaranta camere vicino a Porta Romana, per studenti, ricercatori e professori. Anche per una notte."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Dove le ragazze *imparavano la botanica*",
+  "p": [
+   "Nell’Ottocento le ospiti del convitto curavano il giardino per imparare: le piante erano la loro aula all’aperto.",
+   "Oggi Il Refugio accoglie chi viene a Siena per studio e ricerca, per brevi o lunghi periodi."
+  ],
+  "punti": [
+   "40 camere da almeno 20 mq",
+   "Vicino ai dipartimenti e al San Niccolò",
+   "Spazi per eventi e congressi"
+  ],
+  "foto": [
+   [
+    "19",
+    "La finestra sul giardino"
+   ],
+   [
+    "17",
+    "Una camera"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Ampie *e ordinate*",
+  "items": [
+   {
+    "nome": "Deluxe",
+    "foto": "20",
+    "p": "La più grande, con letto matrimoniale."
+   },
+   {
+    "nome": "Superior",
+    "foto": "21",
+    "p": "Comoda per due, essenziale."
+   },
+   {
+    "nome": "Foresteria",
+    "foto": "12",
+    "p": "Per i soggiorni lunghi."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Vicino",
+  "t": "La città *che studia*",
+  "items": [
+   [
+    "Università",
+    "Lettere, Fisica, Ingegneria",
+    "I dipartimenti sono a pochi passi."
+   ],
+   [
+    "Libri",
+    "Biblioteca Umanistica",
+    "In via Fieravecchia."
+   ],
+   [
+    "Incontri",
+    "Eventi e congressi",
+    "Sale con la storia intorno."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Quanto *vi fermate?*",
+  "p": "Una notte, un semestre: scriveteci."
+ },
+ "contatti": {
+  "tel": "+390577236363",
+  "tel_testo": "+39 0577 236363",
+  "email": "info@ilrefugio.com",
+  "indirizzo": [
+   "Via del Refugio 4",
+   "53100 Siena"
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "nome": "Villa Humbourg",
+ "sigla": "H",
+ "comune": "Certaldo",
+ "palette": "notte",
+ "font": "cormorant",
+ "lat": 43.5479,
+ "lng": 11.0416,
+ "piva": "06095720485",
+ "social": [
+  [
+   "Facebook",
+   "https://facebook.com/Villa.Humbourg"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "luoghi/chianti-g",
+   "Le colline tra Certaldo e il Chianti"
+  ],
+  "t": "Una villa, un giardino all’italiana, *un grande olio*",
+  "p": "Due appartamenti al primo piano di una villa nobiliare sulle colline di Certaldo. Aperti da aprile a ottobre."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Abitare *al piano nobile*",
+  "p": [
+   "Gli appartamenti Mirtillo e Albicocca sono al primo piano della villa: si sale dallo scalone dell’ingresso principale.",
+   "Sono stati restaurati secondo la tradizione nobiliare toscana, con pavimenti in cocciopesto, pareti in marmorino e alti soffitti a travi verniciate."
+  ],
+  "punti": [
+   "Grande giardino all’italiana con sedute",
+   "Parcheggio nel perimetro della villa",
+   "Colazione continentale su richiesta"
+  ],
+  "foto": [
+   [
+    "03",
+    "Il soggiorno con le travi dipinte"
+   ]
+  ]
+ },
+ "evidenza": {
+  "k": "L’olio",
+  "t": "IGP Toscano, *bottiglia per bottiglia*",
+  "p": "L’extravergine è il nostro prodotto d’eccellenza, certificato e numerato. Lo facciamo anche al peperoncino e al rosmarino, senza aromi artificiali.",
+  "foto": [
+   "09",
+   "L’olio tra gli olivi della villa"
+  ]
+ },
+ "servizi": {
+  "k": "Soggiorno",
+  "t": "Quello *che trovate*",
+  "items": [
+   [
+    "Appartamento",
+    "Mirtillo",
+    "Quattro posti letto, TV satellitare e Wi-Fi gratuito."
+   ],
+   [
+    "Appartamento",
+    "Albicocca",
+    "Marmorino, cocciopesto e finestre sul giardino."
+   ],
+   [
+    "Vicino",
+    "Certaldo a 7 km",
+    "Barberino a 7, Tavarnelle a 9, Poggibonsi a 11."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/chianti-g",
+  "t": "Il giardino *è fiorito*",
+  "p": "Scriveteci per le disponibilità da aprile a ottobre."
+ },
+ "contatti": {
+  "tel": "+393396427525",
+  "tel_testo": "+39 339 6427525",
+  "email": "ludovica.profous@villahumbourg.it",
+  "indirizzo": [
+   "Via Bagnano 205",
+   "50052 Certaldo (FI)"
+  ]
+ }
+}

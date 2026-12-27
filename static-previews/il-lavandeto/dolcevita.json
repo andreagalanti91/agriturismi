@@ -1,0 +1,94 @@
+{
+ "nome": "Il Lavandeto",
+ "sigla": "L",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "newsreader",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Agriturismo",
+ "hero": {
+  "foto": [
+   "24",
+   "Il giardino di lavanda del Lavandeto"
+  ],
+  "t": "Campagna *a otto minuti dal Campo*",
+  "p": "Un piccolo agriturismo tra lavanda e ulivi, a Siena sud, con l’autobus davanti a casa."
+ },
+ "casa": {
+  "k": "L’agriturismo",
+  "t": "La città *non si sente*",
+  "p": [
+   "Il Lavandeto è stato ristrutturato di recente. È in una zona tranquilla di Siena sud, immerso nel verde ma vicino ai servizi.",
+   "Il centro è a 2 km: due fermate dell’autobus sono a pochi passi e il viaggio dura circa otto minuti."
+  ],
+  "punti": [
+   "Giardino riservato agli ospiti",
+   "Piccoli animali ammessi senza costi",
+   "Lettino o culla su richiesta"
+  ],
+  "foto": [
+   [
+    "03",
+    "La terrazza tra gli alberi"
+   ],
+   [
+    "02",
+    "Il gazebo in giardino"
+   ]
+  ]
+ },
+ "servizi": {
+  "k": "L’azienda",
+  "t": "Lavanda, ulivi *e galline*",
+  "items": [
+   [
+    "Campi",
+    "Lavanda e olivi",
+    "Si coltivano intorno alla casa."
+   ],
+   [
+    "Bambini",
+    "Animali da cortile",
+    "In un’area tutta per loro."
+   ],
+   [
+    "Vino",
+    "Degustazioni",
+    "Prenotiamo noi visite e cantine."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "10",
+   "La casetta in giardino"
+  ],
+  [
+   "11",
+   "L’ombrellone sul prato"
+  ],
+  [
+   "12",
+   "Le rose"
+  ],
+  [
+   "13",
+   "Una bottiglia di benvenuto"
+  ]
+ ],
+ "chiusura": {
+  "foto": "16",
+  "t": "Respirate *la lavanda*",
+  "p": "Scriveteci e vi teniamo una camera."
+ },
+ "contatti": {
+  "tel": "+393356779667",
+  "tel_testo": "+39 335 6779667",
+  "email": "illavandetosiena@gmail.com",
+  "indirizzo": [
+   "Siena sud",
+   "53100 Siena"
+  ]
+ }
+}

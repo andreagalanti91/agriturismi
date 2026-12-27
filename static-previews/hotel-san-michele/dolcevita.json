@@ -1,0 +1,137 @@
+{
+ "nome": "Hotel San Michele",
+ "sigla": "SM",
+ "comune": "San Gimignano",
+ "palette": "olivo",
+ "font": "fraunces",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Hotel",
+ "cin": "IT052028A1P64WG7VB",
+ "piva": "00753990522",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Hotel-San-Michele-San-Gimignano/164590833598573"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/san_michele_hotel/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "00",
+   "Hotel San Michele tra le colline di San Gimignano"
+  ],
+  "t": "Venti minuti a piedi, *e sono le torri*",
+  "p": "Un tre stelle di campagna con piscina, sulla Via Francigena, a 1,5 km da San Gimignano."
+ },
+ "casa": {
+  "k": "L’hotel",
+  "t": "In campagna, *con il marciapiede*",
+  "p": [
+   "L’Hotel San Michele è a 1,5 km da San Gimignano. In centro si va a piedi, su un marciapiede illuminato lungo la Via Francigena.",
+   "La fermata dell’autobus è a 50 metri e l’auto resta in un parcheggio gratuito, chiuso di notte."
+  ],
+  "punti": [
+   "Piscina panoramica",
+   "Parcheggio gratuito e custodito dal cancello",
+   "Colazione in giardino"
+  ],
+  "foto": [
+   [
+    "24",
+    "L’ingresso dell’hotel"
+   ],
+   [
+    "17",
+    "La lavanda in giardino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Classiche, *con vista*",
+  "items": [
+   {
+    "nome": "Matrimoniale",
+    "foto": "07",
+    "p": "Luminosa, con smart TV e aria condizionata."
+   },
+   {
+    "nome": "Tripla per famiglie",
+    "foto": "09",
+    "p": "Un letto in più per i bambini da 2 a 15 anni."
+   },
+   {
+    "nome": "Panoramica",
+    "foto": "21",
+    "p": "La finestra sul giardino e sulle colline."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Pensati *per chi cammina*",
+  "items": [
+   [
+    "Francigena",
+    "Una tappa comoda",
+    "L’hotel è proprio sul percorso."
+   ],
+   [
+    "Mattina",
+    "Colazione",
+    "Dolce, salata, anche all’aperto."
+   ],
+   [
+    "Estate",
+    "Piscina",
+    "Per le gambe stanche."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "10",
+   "La piscina"
+  ],
+  [
+   "12",
+   "La colazione apparecchiata"
+  ],
+  [
+   "15",
+   "I tavoli all’ombra"
+  ],
+  [
+   "18",
+   "Le colline"
+  ],
+  [
+   "25",
+   "Il buffet"
+  ]
+ ],
+ "chiusura": {
+  "foto": "19",
+  "t": "Lasciate *l’auto qui*",
+  "p": "E prenotate direttamente con noi."
+ },
+ "contatti": {
+  "tel": "+390577940596",
+  "tel_testo": "+39 0577 940596",
+  "wa": "393703395030",
+  "email": "info@sanmichelehotel.it",
+  "indirizzo": [
+   "Via Martiri di Citerna 14, Loc. Strada",
+   "53037 San Gimignano (SI)"
+  ],
+  "booking": "https://www.simplebooking.it/ibe2/hotel/4495?lang=IT&cur=EUR"
+ }
+}

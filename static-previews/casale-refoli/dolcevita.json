@@ -1,0 +1,138 @@
+{
+ "nome": "Casale Refoli",
+ "sigla": "CR",
+ "comune": "Casole d'Elsa",
+ "palette": "terra",
+ "font": "cormorant",
+ "lat": 43.341,
+ "lng": 11.046,
+ "cin": "IT052004B44N5JRIUN",
+ "hero": {
+  "foto": [
+   "02",
+   "La piscina di Casale Refoli davanti alle colline"
+  ],
+  "t": "Cinque appartamenti *e basta*",
+  "p": "Un antico casale a 5 km da Casole d’Elsa, con piscina e quindicimila metri di verde."
+ },
+ "casa": {
+  "k": "Il casale",
+  "t": "Spazio, *silenzio, nostalgia*",
+  "p": [
+   "Casale Refoli è un’antica casa contadina toscana. Gli appartamenti sono solo cinque, tutti indipendenti, e la proprietà è di 15.000 metri quadri.",
+   "La piscina misura 16 metri per 6,20 ed è aperta dal 21 maggio al 7 ottobre."
+  ],
+  "punti": [
+   "Piscina e pergolato",
+   "Parcheggio interno",
+   "Biancheria, acqua e gas compresi"
+  ],
+  "foto": [
+   [
+    "16",
+    "Il pergolato della piscina"
+   ],
+   [
+    "12",
+    "Un angolo all’ombra"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Ognuno *ha un nome*",
+  "items": [
+   {
+    "nome": "Frassino",
+    "foto": "06",
+    "p": "Due bagni, sala da pranzo e patio.",
+    "specs": "86 mq · 4+1 persone"
+   },
+   {
+    "nome": "Melograno",
+    "foto": "07",
+    "p": "Due camere matrimoniali e un grande bagno.",
+    "specs": "68,5 mq · 4 persone"
+   },
+   {
+    "nome": "Finestrine",
+    "foto": "09",
+    "p": "Due camere e soggiorno con cucina.",
+    "specs": "80 mq · 4+1 persone"
+   },
+   {
+    "nome": "Roccaglia",
+    "foto": "11",
+    "p": "Su due livelli, ampio e luminoso.",
+    "specs": "83 mq · 4 persone"
+   },
+   {
+    "nome": "Scale",
+    "foto": "10",
+    "p": "Su due livelli, con divano letto.",
+    "specs": "81 mq · 2+2 persone"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Intorno",
+  "t": "Giornate *senza programma*",
+  "items": [
+   [
+    "Muoversi",
+    "Bici, scooter, cavalli",
+    "Per gite brevi nei dintorni."
+   ],
+   [
+    "Paese",
+    "Feste locali",
+    "Le sagre e i mercati della Val d’Elsa."
+   ],
+   [
+    "Shopping",
+    "Direttamente in fabbrica",
+    "Abiti, borse e cristallo dai produttori."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "00",
+   "Il casale dall’alto"
+  ],
+  [
+   "17",
+   "L’alba"
+  ],
+  [
+   "18",
+   "La piscina di sera"
+  ],
+  [
+   "13",
+   "Il giardino"
+  ],
+  [
+   "03",
+   "La casa"
+  ]
+ ],
+ "chiusura": {
+  "foto": "01",
+  "t": "Quale *dei cinque*?",
+  "p": "Scriveteci le date: rispondiamo con gli appartamenti liberi."
+ },
+ "contatti": {
+  "tel": "+390577948710",
+  "tel_testo": "+39 0577 948710",
+  "wa": "393883657471",
+  "email": "casale.refoli.toscana@gmail.com",
+  "indirizzo": [
+   "53031 Casole d'Elsa (SI)"
+  ]
+ }
+}

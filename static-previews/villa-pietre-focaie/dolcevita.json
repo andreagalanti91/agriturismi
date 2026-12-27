@@ -1,0 +1,123 @@
+{
+ "nome": "Villa Pietre Focaie",
+ "sigla": "PF",
+ "comune": "San Gimignano",
+ "palette": "pietra",
+ "font": "cormorant",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "cin": "IT052028C2AX8JVS3C",
+ "hero": {
+  "foto": [
+   "14",
+   "San Gimignano vista da Villa Pietre Focaie"
+  ],
+  "t": "Un set, un tuffo, *le torri davanti*",
+  "p": "Una villa del Novecento con piscina a sfioro e campo da tennis, tutta per voi."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Un nome scritto *sulle mappe del 1400*",
+  "p": [
+   "Pietre Focaie compare già su alcune mappe del Quattrocento. La villa è dei primi del Novecento, al centro di quattro ettari di ulivi e vigne.",
+   "Ha cinque camere, tutte con bagno, un grande soggiorno e una sala con il camino."
+  ],
+  "punti": [
+   "Piscina 20 x 10 a sfioro, con sale",
+   "Campo da tennis",
+   "Terrazza con barbecue e tavola per dieci"
+  ],
+  "foto": [
+   [
+    "12",
+    "La piscina a sfioro"
+   ],
+   [
+    "19",
+    "Il giardino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Gli interni",
+  "t": "Dieci persone, *comode*",
+  "items": [
+   {
+    "nome": "Le camere",
+    "foto": "04",
+    "p": "Quattro matrimoniali e una doppia, con aria condizionata e cromoterapia.",
+    "cat": "Cinque camere"
+   },
+   {
+    "nome": "Il soggiorno",
+    "foto": "05",
+    "p": "Pietra, arte e poltrone per tutti."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "11",
+    "p": "Grande, con legno e pietra."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Fuori",
+  "t": "La giornata *all’aperto*",
+  "items": [
+   [
+    "Sport",
+    "Tennis",
+    "Il campo è in giardino."
+   ],
+   [
+    "Acqua",
+    "Piscina",
+    "Sdraio, ombrelloni e teli già pronti."
+   ],
+   [
+    "Sera",
+    "Barbecue",
+    "Tutti alla stessa tavola."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "10",
+   "La piscina di notte"
+  ],
+  [
+   "13",
+   "Il campo da tennis"
+  ],
+  [
+   "18",
+   "Le siepi e le colline"
+  ],
+  [
+   "20",
+   "Il parco"
+  ],
+  [
+   "16",
+   "Un angolo del salotto"
+  ]
+ ],
+ "chiusura": {
+  "foto": "14",
+  "t": "La villa intera, *una sola chiave*",
+  "p": "Scriveteci le date e in quanti siete."
+ },
+ "contatti": {
+  "tel": "+390577940191",
+  "tel_testo": "+39 0577 940191",
+  "email": "info@pietrefocaie.com",
+  "indirizzo": [
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

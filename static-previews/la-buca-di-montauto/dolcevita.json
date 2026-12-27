@@ -1,0 +1,117 @@
+{
+ "nome": "La Buca di Montauto",
+ "sigla": "BM",
+ "comune": "San Gimignano",
+ "palette": "vino",
+ "font": "newsreader",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Agriturismo",
+ "cin": "IT052028B5LXB8CTXE",
+ "piva": "00889000527",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/labucadimontauto/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/labucadimontauto/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "La Buca di Montauto dall’alto, tra le vigne"
+  ],
+  "t": "Vino, olio e *un po’ di selvatico*",
+  "p": "Un’azienda agricola di San Gimignano che fa Vernaccia, olio extravergine e salumi di cinghiale."
+ },
+ "casa": {
+  "k": "L’azienda",
+  "t": "Tre mestieri, *una tavola*",
+  "p": [
+   "A Montauto si lavora la vigna, si raccolgono le olive e si allevano gli animali. Poi si mette tutto sullo stesso tagliere.",
+   "Siamo appena fuori San Gimignano, con ospitalità in campagna e vendita diretta."
+  ],
+  "punti": [
+   "Vini di produzione propria",
+   "Olio extravergine",
+   "Salumi di cinghiale"
+  ],
+  "foto": [
+   [
+    "04",
+    "Il tagliere dei salumi"
+   ],
+   [
+    "09",
+    "L’uva nera di Montauto"
+   ]
+  ]
+ },
+ "evidenza": {
+  "k": "La bottega",
+  "t": "Portateli *a casa*",
+  "p": "Vini, olio e salumi si acquistano direttamente da chi li fa.",
+  "foto": [
+   "02",
+   "Salumi e formaggi su un tavolo di legno"
+  ],
+  "inset": [
+   "06",
+   "I produttori di Montauto"
+  ]
+ },
+ "servizi": {
+  "k": "Produzioni",
+  "t": "Che cosa *facciamo*",
+  "items": [
+   [
+    "Vigna",
+    "I vini",
+    "Bianchi e rossi, dai filari intorno alla casa."
+   ],
+   [
+    "Uliveto",
+    "L’olio",
+    "Raccolto e franto dalle nostre piante."
+   ],
+   [
+    "Norcineria",
+    "I salumi",
+    "Il cinghiale, lavorato come una volta."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "08",
+   "Gli animali dell’azienda"
+  ],
+  [
+   "10",
+   "Olive sul ramo"
+  ],
+  [
+   "23",
+   "Salumi affettati"
+  ],
+  [
+   "01",
+   "Un tagliere"
+  ]
+ ],
+ "chiusura": {
+  "foto": "03",
+  "t": "Passate *a trovarci*",
+  "p": "Per un assaggio o per fermarvi qualche giorno: scriveteci."
+ },
+ "contatti": {
+  "email": "info@labucadimontauto.com",
+  "indirizzo": [
+   "Loc. Montauto",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

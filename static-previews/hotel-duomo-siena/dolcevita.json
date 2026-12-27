@@ -1,0 +1,130 @@
+{
+ "nome": "Hotel Duomo",
+ "sigla": "D",
+ "comune": "Siena",
+ "palette": "pietra",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Hotel",
+ "piva": "01265400521",
+ "social": [
+  [
+   "Instagram",
+   "https://instagram.com/hotelduomosiena"
+  ],
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Hotel-Duomo-Siena/150947481746967"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "01",
+   "Il portale dell’Hotel Duomo in via Stalloreggi"
+  ],
+  "t": "Il Duomo *è il vicino di casa*",
+  "p": "Venti camere silenziose in un palazzo di via Stalloreggi, una delle strade più antiche di Siena."
+ },
+ "casa": {
+  "k": "Il palazzo",
+  "t": "La casa *dei Loli*",
+  "p": [
+   "Le prime notizie del palazzo risalgono al XII secolo: era la dimora della nobile famiglia Loli. Fu ricostruito nel 1726 sulle antiche fondamenta.",
+   "Dentro, travi in legno e mattoni a vista convivono con un arredo moderno."
+  ],
+  "punti": [
+   "Venti camere con Wi-Fi",
+   "Vista sul Duomo da alcune camere",
+   "Garage per auto e moto"
+  ],
+  "foto": [
+   [
+    "00",
+    "L’ingresso su via Stalloreggi"
+   ],
+   [
+    "10",
+    "La sala con i mattoni a vista"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "Mattoni, travi *e poltrone*",
+  "items": [
+   {
+    "nome": "Il salotto",
+    "foto": "05",
+    "p": "Per aspettare gli amici o pianificare la giornata."
+   },
+   {
+    "nome": "La sala colazioni",
+    "foto": "14",
+    "p": "Sotto le travi, tra i mattoni antichi."
+   },
+   {
+    "nome": "Il buffet",
+    "foto": "19",
+    "p": "Dolce, salato e cose buone in barattolo."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Le cose *che contano*",
+  "items": [
+   [
+    "Notte",
+    "Silenzio",
+    "Tutte le camere sono tranquille."
+   ],
+   [
+    "Estate",
+    "Aria condizionata",
+    "In tutta la struttura."
+   ],
+   [
+    "Arte",
+    "Musei a piedi",
+    "La Pinacoteca, il Museo dell’Opera, il Duomo."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "24",
+   "Le torte del mattino"
+  ],
+  [
+   "13",
+   "Un tavolo della colazione"
+  ],
+  [
+   "12",
+   "La volta in mattoni"
+  ],
+  [
+   "20",
+   "I barattoli"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Suona la campana, *siete arrivati*",
+  "p": "Prenotate direttamente la camera con vista."
+ },
+ "contatti": {
+  "tel": "+390577289088",
+  "tel_testo": "+39 0577 289088",
+  "email": "booking@hotelduomo.it",
+  "indirizzo": [
+   "Via Stalloreggi 38",
+   "53100 Siena"
+  ]
+ }
+}

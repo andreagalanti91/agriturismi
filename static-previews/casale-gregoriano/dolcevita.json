@@ -1,0 +1,130 @@
+{
+ "nome": "Casale Gregoriano",
+ "sigla": "CG",
+ "comune": "San Gimignano",
+ "palette": "rosa",
+ "font": "fraunces",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "hero": {
+  "foto": [
+   "17",
+   "Gli ombrelloni nel giardino del Casale Gregoriano"
+  ],
+  "t": "San Gimignano *a un chilometro e mezzo*",
+  "p": "Un casale di famiglia con piscina e camere color terra, sulla collina di Santa Lucia."
+ },
+ "casa": {
+  "k": "Il casale",
+  "t": "Paola e Ledo *vi aspettano*",
+  "p": [
+   "Casale Gregoriano è una struttura a conduzione familiare sulle colline toscane, a 1,5 km dalle torri di San Gimignano.",
+   "Da qui Firenze, Siena, Volterra e Pisa si raggiungono in giornata, e il Chianti comincia dopo appena 10 km."
+  ],
+  "punti": [
+   "Piscina e giardino",
+   "Camere doppie, triple e per famiglie",
+   "Conduzione familiare"
+  ],
+  "foto": [
+   [
+    "02",
+    "Il casale e la piscina dall’alto"
+   ],
+   [
+    "15",
+    "La sala colazioni con le ceramiche"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Dalla coppia *alla famiglia*",
+  "items": [
+   {
+    "nome": "Doppia",
+    "foto": "03",
+    "p": "Letto matrimoniale, cotto a terra e finestra sulla campagna."
+   },
+   {
+    "nome": "Doppia con arco",
+    "foto": "05",
+    "p": "Un vecchio arco in mattoni e porte in legno."
+   },
+   {
+    "nome": "Tripla",
+    "foto": "13",
+    "p": "Tre letti e un tavolo sotto la finestra."
+   },
+   {
+    "nome": "Per famiglie",
+    "foto": "19",
+    "p": "Più spazio, più letti e un angolo soggiorno.",
+    "specs": "Per chi viaggia insieme"
+   }
+  ],
+  "lead": "Archi, cotto e travi: ogni camera ha il suo carattere."
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Comodo *per tutto*",
+  "items": [
+   [
+    "Estate",
+    "Piscina",
+    "Tra gli alberi, a pochi passi dalle camere."
+   ],
+   [
+    "Mattina",
+    "Sala con ceramiche",
+    "Un angolo di Toscana colorato per cominciare bene."
+   ],
+   [
+    "Vino",
+    "Vernaccia",
+    "Nasce sulle colline qui intorno: la nomina perfino Dante."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "11",
+   "Camera rossa"
+  ],
+  [
+   "07",
+   "Camera arancio"
+  ],
+  [
+   "25",
+   "Il salotto con arco"
+  ],
+  [
+   "21",
+   "Camera con piante"
+  ],
+  [
+   "00",
+   "San Gimignano di notte"
+  ]
+ ],
+ "chiusura": {
+  "foto": "02",
+  "t": "Quante persone *siete?*",
+  "p": "Ditecelo, insieme alle date: troviamo la camera giusta."
+ },
+ "contatti": {
+  "tel": "+393347761990",
+  "tel_testo": "+39 334 7761990",
+  "wa": "393347761990",
+  "email": "info@casalegregoriano.com",
+  "indirizzo": [
+   "Via di Barbiano 12, Santa Lucia",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "nome": "Casa de' Potenti",
+ "sigla": "DP",
+ "comune": "San Gimignano",
+ "palette": "pietra",
+ "font": "newsreader",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Affittacamere",
+ "piva": "01398750529",
+ "hero": {
+  "foto": [
+   "04",
+   "La facciata di Casa de’ Potenti in Piazza delle Erbe"
+  ],
+  "t": "Fianco a fianco *con il Duomo*",
+  "p": "Camere in un palazzo storico di Piazza delle Erbe, nel cuore di San Gimignano."
+ },
+ "casa": {
+  "k": "Il palazzo",
+  "t": "Volte a vela, *letti fiorentini*",
+  "p": [
+   "Casa de’ Potenti è in Piazza delle Erbe, accanto al Duomo e a due passi da Piazza della Cisterna.",
+   "Le camere sono state rinnovate valorizzando lo stile del palazzo: travi, volte, mensole medievali e cotto, con mobili nuovi fatti da artigiani fiorentini."
+  ],
+  "punti": [
+   "Pieno centro storico",
+   "Pezzi di antiquariato autentico",
+   "Letti artigianali"
+  ],
+  "foto": [
+   [
+    "12",
+    "L’ingresso con la volta"
+   ],
+   [
+    "14",
+    "La veranda sulla piazza"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Ferro, cotto *e pietra*",
+  "items": [
+   {
+    "nome": "Matrimoniale",
+    "foto": "18",
+    "p": "Letto in ferro battuto fatto a mano."
+   },
+   {
+    "nome": "Con volta",
+    "foto": "19",
+    "p": "Un arco antico sopra la testata."
+   },
+   {
+    "nome": "Doppia",
+    "foto": "23",
+    "p": "Tessuti chiari e pavimento in cotto."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Posizione",
+  "t": "Appena *fuori dal portone*",
+  "items": [
+   [
+    "Accanto",
+    "Il Duomo",
+    "Con gli affreschi."
+   ],
+   [
+    "Due passi",
+    "Piazza della Cisterna",
+    "Il gelato e la sera."
+   ],
+   [
+    "Sopra",
+    "Le torri",
+    "Alzate gli occhi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "05",
+   "Una torre"
+  ],
+  [
+   "08",
+   "La scala interna"
+  ],
+  [
+   "17",
+   "Le poltrone"
+  ],
+  [
+   "02",
+   "La piazza"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/san-gimignano-g",
+  "t": "La piazza, *quando si svuota*",
+  "p": "Restate a dormire: è lì che San Gimignano diventa vostra."
+ },
+ "contatti": {
+  "tel": "+393388381902",
+  "tel_testo": "+39 338 8381902",
+  "email": "info@casadeipotenti.com",
+  "indirizzo": [
+   "Piazza delle Erbe 10",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

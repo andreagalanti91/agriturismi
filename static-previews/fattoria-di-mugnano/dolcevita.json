@@ -1,0 +1,130 @@
+{
+ "nome": "Fattoria di Mugnano",
+ "sigla": "M",
+ "comune": "Colle di Val d'Elsa",
+ "palette": "bosco",
+ "font": "cormorant",
+ "lat": 43.4226,
+ "lng": 11.1268,
+ "cin": "IT052012B4BYCFGS8C",
+ "piva": "01073250522",
+ "hero": {
+  "foto": [
+   "06",
+   "Le querce secolari del parco di Mugnano"
+  ],
+  "t": "All’ombra *delle querce secolari*",
+  "p": "Un borgo del XII secolo, una villa fiorentina e i vigneti della fattoria, a Colle di Val d’Elsa."
+ },
+ "casa": {
+  "k": "Il borgo",
+  "t": "Conteso tra *Volterra e Firenze*",
+  "p": [
+   "Il borgo di Mugnano risale al XII secolo. Apparteneva alla curia di Volterra ed è ricordato nelle guerre tra Volterra e Firenze al tempo dei Medici.",
+   "Al centro della tenuta c’è una villa in stile fiorentino, da sempre dimora di famiglie nobili, circondata da un parco di querce e lecci ultrasecolari."
+  ],
+  "punti": [
+   "Appartamenti con vista sulla campagna",
+   "Vino della fattoria",
+   "San Gimignano, Volterra e Siena in giornata"
+  ],
+  "foto": [
+   [
+    "02",
+    "La terrazza sulla campagna"
+   ],
+   [
+    "03",
+    "Il panorama tra le agavi"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Finestre *sul verde*",
+  "items": [
+   {
+    "nome": "Gli appartamenti",
+    "foto": "09",
+    "p": "Travi, letti in ferro battuto e finestre che si aprono sulla campagna.",
+    "cat": "Fattoria"
+   },
+   {
+    "nome": "Il casale",
+    "foto": "00",
+    "p": "La pietra, la loggia e il cortile dove si ritrovano gli ospiti.",
+    "cat": "Il borgo"
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "Il vino",
+  "t": "Dal filare *al bicchiere*",
+  "p": "La fattoria produce i suoi vini: chiedeteci di assaggiarli.",
+  "foto": [
+   "08",
+   "I filari di Mugnano"
+  ],
+  "inset": [
+   "07",
+   "Le bottiglie della fattoria"
+  ]
+ },
+ "servizi": {
+  "k": "La tenuta",
+  "t": "Vino, storia *e ombra*",
+  "items": [
+   [
+    "In cantina",
+    "I vini di Mugnano",
+    "Nascono dai filari intorno al borgo."
+   ],
+   [
+    "Nel parco",
+    "Querce e lecci",
+    "Alberi che erano già qui secoli fa."
+   ],
+   [
+    "In giornata",
+    "Città d’arte",
+    "San Gimignano, Volterra, Pienza, Pisa e Casole d’Elsa."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "01",
+   "I vigneti"
+  ],
+  [
+   "10",
+   "Le colline"
+  ],
+  [
+   "04",
+   "Una quercia secolare"
+  ],
+  [
+   "11",
+   "Una finestra antica"
+  ]
+ ],
+ "chiusura": {
+  "foto": "06",
+  "t": "Prendete *posto all’ombra*",
+  "p": "Molti ospiti tornano. Scriveteci per la vostra prima volta."
+ },
+ "contatti": {
+  "tel": "+390577959023",
+  "tel_testo": "+39 0577 959023",
+  "email": "info@fattoriadimugnano.com",
+  "indirizzo": [
+   "Località Fattoria di Mugnano",
+   "53034 Colle di Val d'Elsa (SI)"
+  ]
+ }
+}

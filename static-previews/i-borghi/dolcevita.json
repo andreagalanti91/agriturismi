@@ -1,0 +1,138 @@
+{
+ "nome": "I Borghi",
+ "sigla": "B",
+ "comune": "San Gimignano",
+ "palette": "olivo",
+ "font": "playfair",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Casa vacanze",
+ "cin": "IT052028B48TZKIJM9",
+ "piva": "06036700489",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/i-Borghi-Casa-Vacanze/173074182939"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "09",
+   "I cipressi e la piscina de I Borghi"
+  ],
+  "t": "Sulla cima *di Pancole*",
+  "p": "Appartamenti con piscina panoramica in un borgo che fu dei conti Carolingi, vicino a San Gimignano."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Un borgo *che ha vissuto*",
+  "p": [
+   "I Borghi è sulla sommità della collina di Pancole. Un tempo apparteneva ai possedimenti dei conti Carolingi.",
+   "Intorno ci sono viti, ulivi, prati e grano: la campagna toscana com’è sempre stata. Gli appartamenti sono curati e del tutto autonomi."
+  ],
+  "punti": [
+   "Piscina panoramica",
+   "Vigna, oliveto e un piccolo lago",
+   "San Gimignano vicina"
+  ],
+  "foto": [
+   [
+    "03",
+    "Il portico fiorito"
+   ],
+   [
+    "10",
+    "La piscina tra il verde"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Liquirizia, Cacao *e gli altri*",
+  "items": [
+   {
+    "nome": "Liquirizia",
+    "foto": "04",
+    "p": "Un soggiorno luminoso con travi e divani chiari."
+   },
+   {
+    "nome": "Cacao",
+    "foto": "05",
+    "p": "Terrazza solarium con vista su vigna, oliveto e lago.",
+    "specs": "Con camino"
+   },
+   {
+    "nome": "Le camere",
+    "foto": "02",
+    "p": "Letti in ferro battuto e luce del mattino."
+   },
+   {
+    "nome": "Le cucine",
+    "foto": "01",
+    "p": "Pietra a vista e tavolo in legno."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Giornate",
+  "t": "Il programma *lo fate voi*",
+  "items": [
+   [
+    "Mattina",
+    "In piscina",
+    "Prima che arrivi il sole forte."
+   ],
+   [
+    "Pomeriggio",
+    "In giardino",
+    "Con un libro e un bicchiere di vino."
+   ],
+   [
+    "Sera",
+    "A San Gimignano",
+    "Quando i pullman sono andati via."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "11",
+   "La piscina"
+  ],
+  [
+   "08",
+   "Il tavolino in giardino"
+  ],
+  [
+   "16",
+   "La vigna"
+  ],
+  [
+   "14",
+   "Il prato"
+  ],
+  [
+   "07",
+   "La porta sul giardino"
+  ]
+ ],
+ "chiusura": {
+  "foto": "20",
+  "t": "La collina *è vostra*",
+  "p": "Scriveteci per date e prezzi."
+ },
+ "contatti": {
+  "tel": "+393921439671",
+  "tel_testo": "+39 392 1439671",
+  "wa": "393921439671",
+  "email": "info@iborghi.it",
+  "indirizzo": [
+   "Pancole",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

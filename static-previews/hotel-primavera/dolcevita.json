@@ -1,0 +1,127 @@
+{
+ "nome": "Hotel Primavera",
+ "sigla": "P",
+ "comune": "Barberino Tavarnelle",
+ "palette": "bosco",
+ "font": "fraunces",
+ "lat": 43.5405,
+ "lng": 11.1719,
+ "tipo": "Hotel",
+ "cin": "IT048054A1WMG5WWZL",
+ "piva": "01827260488",
+ "hero": {
+  "foto": [
+   "25",
+   "Il giardino di pini dell’Hotel Primavera all’alba"
+  ],
+  "t": "Tra i pini, *dal 1985*",
+  "p": "Ventisette camere e un giardino nel cuore del Chianti, a metà strada tra Firenze e Siena."
+ },
+ "casa": {
+  "k": "L’hotel",
+  "t": "Tranquillo, *familiare, comodo*",
+  "p": [
+   "L’Hotel Primavera è in località San Filippo, a circa 2 km da Barberino Tavarnelle, tra vigneti e oliveti.",
+   "Dal 1985 è un punto di partenza semplice per San Gimignano, Volterra, Monteriggioni, Certaldo e per i borghi meno conosciuti."
+  ],
+  "punti": [
+   "27 camere con bagno privato",
+   "Giardino di pini",
+   "Torte fatte in casa a colazione"
+  ],
+  "foto": [
+   [
+    "04",
+    "I pini del giardino"
+   ],
+   [
+    "12",
+    "Un balcone sul verde"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Essenziali, *con luce*",
+  "items": [
+   {
+    "nome": "Matrimoniale",
+    "foto": "03",
+    "p": "Bagno privato, TV e Wi-Fi.",
+    "cat": "Sedici doppie"
+   },
+   {
+    "nome": "Singola",
+    "foto": "11",
+    "p": "Comoda anche per chi viaggia per lavoro.",
+    "cat": "Undici singole"
+   },
+   {
+    "nome": "Con balcone",
+    "foto": "07",
+    "p": "Alcune camere hanno balcone o aria condizionata."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Buone *abitudini*",
+  "items": [
+   [
+    "Mattina",
+    "Colazione ricca",
+    "Torte di casa, salumi e formaggi."
+   ],
+   [
+    "Strada",
+    "5 km dalla superstrada",
+    "Uscita Poggibonsi Nord."
+   ],
+   [
+    "Verde",
+    "Il giardino",
+    "Margherite in primavera, ombra d’estate."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "06",
+   "Il prato fiorito"
+  ],
+  [
+   "19",
+   "Il tavolo della colazione"
+  ],
+  [
+   "21",
+   "Il buffet"
+  ],
+  [
+   "17",
+   "La reception"
+  ],
+  [
+   "02",
+   "La ginestra"
+  ]
+ ],
+ "chiusura": {
+  "foto": "06",
+  "t": "È sempre *primavera*",
+  "p": "Scriveteci o chiamateci: vi rispondiamo subito."
+ },
+ "contatti": {
+  "tel": "+390558059223",
+  "tel_testo": "+39 0558 059223",
+  "email": "info@primavera-hotel.it",
+  "indirizzo": [
+   "Loc. San Filippo",
+   "50028 Barberino Tavarnelle (FI)"
+  ]
+ }
+}

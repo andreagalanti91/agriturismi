@@ -1,0 +1,140 @@
+{
+ "nome": "Palazzo al Torrione",
+ "sigla": "T",
+ "comune": "San Gimignano",
+ "palette": "rosa",
+ "font": "playfair",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Bed & Breakfast",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/PalazzoTorrione"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "luoghi/san-gimignano-g",
+   "San Gimignano e le sue torri"
+  ],
+  "t": "Dentro le mura, *a due passi* da Porta San Giovanni",
+  "p": "Due case nel centro di San Gimignano, con stanze colorate, travi antiche e una sala colazioni panoramica."
+ },
+ "casa": {
+  "k": "Il palazzo",
+  "t": "Il centro storico *fuori dalla porta*",
+  "p": [
+   "Palazzo al Torrione è in via Berignano, la strada parallela al corso di via San Giovanni. A cento metri ci sono la fermata dei pullman e il parcheggio.",
+   "Francesco e Vanna vi accolgono e vi consigliano dove mangiare, che cosa vedere e dove assaggiare la Vernaccia."
+  ],
+  "punti": [
+   "Sala colazioni con vista",
+   "Caffè, tè e bevande calde a disposizione",
+   "Porta San Giovanni a pochi passi"
+  ],
+  "foto": [
+   [
+    "05",
+    "Camera con travi e tende chiare"
+   ],
+   [
+    "22",
+    "Il salone affrescato"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Ogni stanza *il suo colore*",
+  "items": [
+   {
+    "nome": "Le camere rosse",
+    "foto": "14",
+    "p": "Pareti rosso Toscana e una finestra che si apre sul verde.",
+    "cat": "Matrimoniale o doppia"
+   },
+   {
+    "nome": "Le camere dorate",
+    "foto": "04",
+    "p": "Luce calda, tende leggere e soffitti con le travi a vista.",
+    "cat": "Doppia"
+   },
+   {
+    "nome": "Le camere rosa",
+    "foto": "00",
+    "p": "Toni tenui, cotto e mobili di famiglia.",
+    "cat": "Matrimoniale"
+   },
+   {
+    "nome": "Con cucina",
+    "foto": "24",
+    "p": "Una cucina attrezzata per gustare i prodotti del posto con calma.",
+    "cat": "Per chi resta di più"
+   }
+  ],
+  "lead": "Pareti a calce, letti in tessuto, pavimenti in cotto."
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Tutto *più semplice*",
+  "items": [
+   [
+    "Mattina",
+    "Colazione panoramica",
+    "Su richiesta, in una sala con vista sulla campagna."
+   ],
+   [
+    "Arrivo",
+    "Bagagli alla porta",
+    "Si entra nel centro per il carico e lo scarico, poi l’auto resta fuori dalle mura."
+   ],
+   [
+    "Consigli",
+    "Francesco e Vanna",
+    "Ristoranti, cantine e botteghe scelti da chi vive qui."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "23",
+   "Camera con arco"
+  ],
+  [
+   "10",
+   "Camera bianca"
+  ],
+  [
+   "16",
+   "Camera con porta dipinta"
+  ],
+  [
+   "07",
+   "La cucina"
+  ],
+  [
+   "25",
+   "Camera con divano"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/san-gimignano-g",
+  "t": "Una notte *tra le torri*",
+  "p": "Quando i pullman ripartono, San Gimignano torna silenziosa. È il momento più bello per esserci."
+ },
+ "contatti": {
+  "tel": "+390577955605",
+  "tel_testo": "+39 0577 955605",
+  "wa": "393913494559",
+  "email": "info@palazzoaltorrione.com",
+  "indirizzo": [
+   "Via Berignano 76 e 80",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

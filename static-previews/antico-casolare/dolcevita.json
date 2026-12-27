@@ -1,0 +1,124 @@
+{
+ "nome": "Antico Casolare",
+ "sigla": "AC",
+ "comune": "San Gimignano",
+ "palette": "rosa",
+ "font": "newsreader",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Agriturismo",
+ "piva": "01329140527",
+ "hero": {
+  "foto": [
+   "luoghi/san-gimignano-g",
+   "San Gimignano vista dalla campagna"
+  ],
+  "t": "Le torri *dal tavolo della colazione*",
+  "p": "Tre camere con ingresso indipendente in un casolare in pietra, a Casanera."
+ },
+ "casa": {
+  "k": "Il casolare",
+  "t": "Pietra, travi *e un giardino*",
+  "p": [
+   "L’Antico Casolare è un casale in pietra nella campagna di San Gimignano. Dal giardino si vedono le torri.",
+   "Le camere hanno tutte bagno privato, TV e ingresso indipendente, con travi a vista e pareti dipinte."
+  ],
+  "punti": [
+   "Colazione inclusa",
+   "Servita in sala o in giardino",
+   "Certaldo a 8 km, Colle a 10"
+  ],
+  "foto": [
+   [
+    "02",
+    "Il casolare in pietra"
+   ],
+   [
+    "01",
+    "L’ingresso tra le piante"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Tre fiori, *tre camere*",
+  "items": [
+   {
+    "nome": "Iris",
+    "foto": "19",
+    "p": "Tende color vino e luce calda."
+   },
+   {
+    "nome": "Fiori di Pesco",
+    "foto": "25",
+    "p": "Pareti rosa e soffitto con le travi."
+   },
+   {
+    "nome": "Orchidea",
+    "foto": "12",
+    "p": "Chiara e luminosa, con finestra sul verde."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Compreso",
+  "t": "Pensiamo *a tutto noi*",
+  "items": [
+   [
+    "Mattina",
+    "Colazione",
+    "Inclusa, anche all’aperto."
+   ],
+   [
+    "In camera",
+    "Biancheria",
+    "Asciugamani cambiati ogni due giorni."
+   ],
+   [
+    "Indipendenza",
+    "Ingresso privato",
+    "Entrate e uscite quando volete."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "05",
+   "Le torri dal giardino"
+  ],
+  [
+   "06",
+   "La pergola"
+  ],
+  [
+   "00",
+   "La sala comune"
+  ],
+  [
+   "13",
+   "Il tavolino della colazione"
+  ],
+  [
+   "08",
+   "Il casolare"
+  ]
+ ],
+ "chiusura": {
+  "foto": "07",
+  "t": "Un tavolo *in giardino*",
+  "p": "Scriveteci per prezzi e disponibilità."
+ },
+ "contatti": {
+  "tel": "+393341277959",
+  "tel_testo": "+39 334 1277959",
+  "email": "info@antico-casolare.it",
+  "indirizzo": [
+   "Via Vecchia 1, Loc. Casanera",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "nome": "Albergo Cannon d'Oro",
+ "sigla": "AC",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Hotel",
+ "cin": "IT052032A17N5J9CNJ",
+ "piva": "00084430529",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Cannon-dOro/187566261280650"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "luoghi/siena-g",
+   "Piazza del Campo a Siena"
+  ],
+  "t": "L’albergo *più antico di Siena*",
+  "p": "Trenta camere in via Montanini, a duecento metri da Piazza del Campo. Nell’Ottocento era la Locanda delle Armi d’Inghilterra."
+ },
+ "casa": {
+  "k": "La storia",
+  "t": "Raccomandato *dal 1820*",
+  "p": [
+   "La scrittrice inglese Mariana Starke lo citava già nel 1820 come il miglior albergo di Siena. Allora si chiamava Locanda delle Armi d’Inghilterra.",
+   "Sulla facciata si riconosce ancora l’antica Torre de’ Ponzi, lungo il tracciato cittadino della Via Francigena."
+  ],
+  "punti": [
+   "A 200 metri da Piazza del Campo",
+   "Quattro parcheggi vicini",
+   "Arrivo in auto per i bagagli"
+  ],
+  "foto": [
+   [
+    "14",
+    "Una finestra con arco in pietra"
+   ],
+   [
+    "25",
+    "Il cannone dell’albergo"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Trenta stanze *rinnovate*",
+  "items": [
+   {
+    "nome": "Matrimoniale",
+    "foto": "16",
+    "p": "Letto in ferro battuto e pareti chiare."
+   },
+   {
+    "nome": "Con vista",
+    "foto": "18",
+    "p": "La finestra guarda i tetti e la campagna senese."
+   },
+   {
+    "nome": "Classica",
+    "foto": "20",
+    "p": "Semplice, silenziosa e nel cuore della città."
+   }
+  ],
+  "lead": "Tutte con bagno privato, telefono, TV e Wi-Fi gratuito."
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Arrivare *senza pensieri*",
+  "items": [
+   [
+    "Bagagli",
+    "In auto fino alla porta",
+    "Ci date la targa e pensiamo noi al permesso."
+   ],
+   [
+    "Mattina",
+    "Sala colazioni",
+    "Per cominciare bene la giornata."
+   ],
+   [
+    "Via Montanini",
+    "Botteghe e negozi",
+    "La strada dello shopping, a due passi da tutto."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "13",
+   "La sala colazioni"
+  ],
+  [
+   "03",
+   "Il Duomo"
+  ],
+  [
+   "04",
+   "Il corteo del Palio"
+  ],
+  [
+   "15",
+   "La vista dalle camere"
+  ]
+ ],
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Una notte *di storia*",
+  "p": "Prenotate direttamente con noi."
+ },
+ "contatti": {
+  "tel": "+39057744321",
+  "tel_testo": "+39 0577 44321",
+  "email": "info@cannondoro.com",
+  "indirizzo": [
+   "Via Montanini",
+   "53100 Siena"
+  ],
+  "booking": "https://cannondoro.alberigo.eu/booking/?lang_id=1"
+ }
+}

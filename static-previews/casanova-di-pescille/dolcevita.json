@@ -1,0 +1,118 @@
+{
+ "nome": "Casanova di Pescille",
+ "sigla": "CP",
+ "comune": "San Gimignano",
+ "palette": "terra",
+ "font": "cormorant",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Agriturismo",
+ "cin": "IT052028B5VI4GLD9P",
+ "piva": "01376490528",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/casanovadipescille"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "06",
+   "La piscina di Casanova di Pescille"
+  ],
+  "t": "Zafferano, *vigne e silenzio*",
+  "p": "Un agriturismo di famiglia davanti a San Gimignano, con piscina e ristorante."
+ },
+ "casa": {
+  "k": "Il casale",
+  "t": "Dedicato *a mio padre*",
+  "p": [
+   "Casanova di Pescille è a Pescille, fuori San Gimignano. È una casa di famiglia, ed è dedicata a mio padre.",
+   "Le camere hanno porte insonorizzate, zanzariere, frigo e aria condizionata. I dettagli che si notano la seconda notte."
+  ],
+  "punti": [
+   "Piscina tra i vigneti",
+   "Ristorante Zafferano",
+   "Camere e un appartamento per due"
+  ],
+  "foto": [
+   [
+    "05",
+    "Il casale dall’alto"
+   ],
+   [
+    "02",
+    "Le sdraio in cortile"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Pietra, travi *e tende chiare*",
+  "items": [
+   {
+    "nome": "In pietra",
+    "foto": "00",
+    "p": "Muri a vista e letto in ferro."
+   },
+   {
+    "nome": "Matrimoniale",
+    "foto": "01",
+    "p": "Bianca, fresca e luminosa."
+   },
+   {
+    "nome": "Con le travi",
+    "foto": "03",
+    "p": "Soffitto in legno e tessuti rigati."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "Zafferano",
+  "t": "Una cena *che si ricorda*",
+  "p": "Il ristorante è dentro l’agriturismo: basta scendere le scale.",
+  "foto": [
+   "04",
+   "La sala del ristorante la sera"
+  ]
+ },
+ "servizi": {
+  "k": "Il ristorante",
+  "t": "Zafferano, *di nome e di fatto*",
+  "items": [
+   [
+    "Cucina",
+    "Toscana rivista",
+    "Menù ricercato, prodotti del territorio."
+   ],
+   [
+    "Mattina",
+    "Colazione inclusa",
+    "Prima della piscina o di San Gimignano."
+   ],
+   [
+    "Intorno",
+    "Le torri",
+    "La vista che accompagna la strada di casa."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "07",
+  "t": "Un posto *a tavola e uno in piscina*",
+  "p": "Scriveteci le date del soggiorno o della cena."
+ },
+ "contatti": {
+  "tel": "+390577941902",
+  "tel_testo": "+39 0577 941902",
+  "email": "pescille@casanovadipescille.com",
+  "indirizzo": [
+   "Loc. Pescille",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

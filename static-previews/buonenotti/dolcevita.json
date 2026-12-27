@@ -1,0 +1,107 @@
+{
+ "nome": "Buonenotti B&B",
+ "sigla": "BB",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "fraunces",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Bed & Breakfast",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/buonenottibeb"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "luoghi/siena-g",
+   "Siena al centro delle sue colline"
+  ],
+  "t": "Tre camere *per dormire bene*",
+  "p": "Un bed & breakfast tranquillo a 800 metri dalle mura di Siena, con parcheggio e colazione dolce e salata."
+ },
+ "casa": {
+  "k": "Il b&b",
+  "t": "La vostra casa *a Siena*",
+  "p": [
+   "Buonenotti è in una zona residenziale sul versante nord della città. Due camere guardano le colline senesi, una il viale alberato.",
+   "Le mura, la stazione dei treni e quella degli autobus sono a circa 800 metri."
+  ],
+  "punti": [
+   "Parcheggio gratuito",
+   "Wi-Fi veloce, frigobar e TV",
+   "Piumini e cuscini di qualità"
+  ],
+  "foto": [
+   [
+    "08",
+    "La colazione dolce e salata"
+   ],
+   [
+    "00",
+    "La luce sul comodino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Colori *che riposano*",
+  "items": [
+   {
+    "nome": "Vista colline",
+    "foto": "07",
+    "p": "Tessuti di pregio, lenzuola bianche e la campagna alla finestra."
+   },
+   {
+    "nome": "Il Giardino dei Sogni",
+    "foto": "09",
+    "p": "Luci basse e un letto nuovo e comodo."
+   },
+   {
+    "nome": "Sul viale",
+    "foto": "02",
+    "p": "La più tranquilla, affacciata sugli alberi."
+   }
+  ],
+  "lead": "Tre camere progettate una per una."
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Pensato *per riposare*",
+  "items": [
+   [
+    "8:00 - 10:00",
+    "Colazione",
+    "Dolce e salata, preparata ogni giorno."
+   ],
+   [
+    "In camera",
+    "Tutto a posto",
+    "Asciugacapelli, frigobar e kit di cortesia."
+   ],
+   [
+    "Auto",
+    "Parcheggio sul posto",
+    "Gratuito per tutto il soggiorno."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Buonanotte, *Siena*",
+  "p": "Scriveteci e vi teniamo la camera con vista."
+ },
+ "contatti": {
+  "tel": "+393280945503",
+  "tel_testo": "+39 328 0945503",
+  "email": "info@buonenottibeb.com",
+  "indirizzo": [
+   "53100 Siena"
+  ]
+ }
+}

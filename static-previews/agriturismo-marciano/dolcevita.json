@@ -1,0 +1,133 @@
+{
+ "nome": "Agriturismo Marciano",
+ "sigla": "M",
+ "comune": "Siena",
+ "palette": "olivo",
+ "font": "fraunces",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "piva": "01627850520",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/agriturismomarciano"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "01",
+   "I vigneti di Marciano"
+  ],
+  "t": "Contadini *a due chilometri dal Campo*",
+  "p": "Una piccola azienda biologica di vino e olio, appena fuori Siena."
+ },
+ "casa": {
+  "k": "L’azienda",
+  "t": "La nostra famiglia *contadina*",
+  "p": [
+   "Marciano è una piccola azienda biologica: vigna, ulivi e una famiglia che ci lavora. Il centro medievale di Siena è a soli 2 km.",
+   "Per gli ospiti organizziamo cene e degustazioni, riservate a chi dorme da noi."
+  ],
+  "punti": [
+   "Vino e olio biologici",
+   "Cene solo per gli ospiti",
+   "In taxi 5 minuti da Piazza Matteotti"
+  ],
+  "foto": [
+   [
+    "05",
+    "L’arcobaleno sui campi"
+   ],
+   [
+    "02",
+    "Le olive della casa"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Colori *di campagna*",
+  "items": [
+   {
+    "nome": "Camera verde",
+    "foto": "10",
+    "p": "Fresca, con letto in ferro."
+   },
+   {
+    "nome": "Camera ocra",
+    "foto": "11",
+    "p": "Travi e finestra sulle colline."
+   },
+   {
+    "nome": "Con soggiorno",
+    "foto": "13",
+    "p": "Per restare qualche giorno in più."
+   },
+   {
+    "nome": "Camera azzurra",
+    "foto": "07",
+    "p": "Chiara e silenziosa."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Esperienze",
+  "t": "Il vino *si racconta a tavola*",
+  "items": [
+   [
+    "Cena",
+    "Cucina toscana",
+    "Con i prodotti di stagione."
+   ],
+   [
+    "Calice",
+    "Degustazione",
+    "Il vino biologico della casa."
+   ],
+   [
+    "Città",
+    "Siena",
+    "A due chilometri, anche a piedi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "04",
+   "Peperoncini ad asciugare"
+  ],
+  [
+   "17",
+   "Una camera"
+  ],
+  [
+   "14",
+   "Un soggiorno"
+  ],
+  [
+   "06",
+   "Siena"
+  ],
+  [
+   "03",
+   "Un ospite dell’orto"
+  ]
+ ],
+ "chiusura": {
+  "foto": "01",
+  "t": "Si cena *alle otto?*",
+  "p": "Ditecelo quando prenotate: apparecchiamo anche per voi."
+ },
+ "contatti": {
+  "tel": "+39057747737",
+  "tel_testo": "+39 0577 47737",
+  "email": "staff@agriturismomarciano.it",
+  "indirizzo": [
+   "53100 Siena"
+  ]
+ }
+}

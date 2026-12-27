@@ -1,0 +1,112 @@
+{
+ "nome": "San Fabiano Calcinaia",
+ "sigla": "SF",
+ "comune": "Castellina in Chianti",
+ "palette": "vino",
+ "font": "playfair",
+ "lat": 43.4697,
+ "lng": 11.2887,
+ "piva": "00310780523",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/SanFabianoCalcinaia/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/sanfabianocalcinaiasrl/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "03",
+   "Le colline di San Fabiano Calcinaia"
+  ],
+  "t": "Trentaquattro ettari *di pazienza*",
+  "p": "Chianti Classico e Gran Selezione tra Poggibonsi e Castellina. Visite e degustazioni in cantina."
+ },
+ "casa": {
+  "k": "La tenuta",
+  "t": "Guido e Isa, *dal 1983*",
+  "p": [
+   "Guido Serio e sua moglie Isa sono arrivati a San Fabiano nel 1983. Da allora hanno rinnovato vigneti e cantina, con un’idea sola: fare vini di qualità.",
+   "La tenuta è di 134 ettari: 34 a vigneto, 16 dei quali a Chianti Classico DOCG."
+  ],
+  "punti": [
+   "Chianti Classico DOCG",
+   "Gran Selezione Cellole",
+   "Medaglia d’oro Mundus Vini 2023"
+  ],
+  "foto": [
+   [
+    "04",
+    "La casa della tenuta"
+   ],
+   [
+    "23",
+    "I filari in primavera"
+   ]
+  ]
+ },
+ "evidenza": {
+  "k": "La cantina",
+  "t": "Sotto le volte *il vino riposa*",
+  "p": "Archi in mattoni, legno e silenzio.",
+  "foto": [
+   "00",
+   "La cantina con le volte"
+  ]
+ },
+ "servizi": {
+  "k": "Visite",
+  "t": "Un’ora *in cantina*",
+  "items": [
+   [
+    "Lunedì - venerdì",
+    "Dalle 10 alle 15",
+    "Orario continuato, su prenotazione."
+   ],
+   [
+    "Un’ora",
+    "15 euro a persona",
+    "Visita e degustazione."
+   ],
+   [
+    "Online",
+    "Lo shop",
+    "Le bottiglie arrivano a casa."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "05",
+   "Il borgo tra le vigne"
+  ],
+  [
+   "13",
+   "I grappoli"
+  ],
+  [
+   "01",
+   "Le colline"
+  ],
+  [
+   "07",
+   "Un filare"
+  ]
+ ],
+ "chiusura": {
+  "foto": "05",
+  "t": "Prenotate *la visita*",
+  "p": "Diteci il giorno e quanti siete."
+ },
+ "contatti": {
+  "tel": "+390577979232",
+  "tel_testo": "+39 0577 979232",
+  "email": "info@sanfabianocalcinaia.com",
+  "indirizzo": [
+   "53011 Castellina in Chianti (SI)"
+  ]
+ }
+}

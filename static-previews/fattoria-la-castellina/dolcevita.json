@@ -1,0 +1,117 @@
+{
+ "nome": "Fattoria La Castellina",
+ "sigla": "C",
+ "comune": "Castellina in Chianti",
+ "palette": "vino",
+ "font": "cormorant",
+ "lat": 43.4697,
+ "lng": 11.2887,
+ "tipo": "Agriturismo",
+ "piva": "00879410520",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/fattorialacastellina"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/fattorialacastellina/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "00",
+   "I vigneti della Fattoria La Castellina"
+  ],
+  "t": "Ottocento anni *sulla stessa collina*",
+  "p": "Vigneti, cantina e ospitalità a Castellina in Chianti, nelle terre che furono degli Squarcialupi."
+ },
+ "casa": {
+  "k": "La fattoria",
+  "t": "Dal borgo *alla Ferrozzola*",
+  "p": [
+   "La fattoria nasce dalle antiche tenute degli Squarcialupi, nel Chianti dal 1200. Oggi è della famiglia Bojola-Targioni.",
+   "Sono circa 140 ettari sul versante sud-ovest della collina: 30 a vigneto e 10 a oliveto, dal borgo di Castellina fino alla Ferrozzola."
+  ],
+  "punti": [
+   "Vendemmia manuale",
+   "Vendita diretta in cantina",
+   "Olio extravergine"
+  ],
+  "foto": [
+   [
+    "01",
+    "Grappoli maturi"
+   ],
+   [
+    "04",
+    "Olive sul ramo"
+   ]
+  ]
+ },
+ "evidenza": {
+  "k": "I vini",
+  "t": "Tradizione *e tecnica*",
+  "p": "Raccolta a mano, selezione dei grappoli, lunga pazienza in cantina.",
+  "foto": [
+   "16",
+   "Una bottiglia tra i filari"
+  ],
+  "inset": [
+   "13",
+   "Un calice di rosso"
+  ]
+ },
+ "servizi": {
+  "k": "Visitare",
+  "t": "Tre porte *sul Chianti*",
+  "items": [
+   [
+    "Sulla Chiantigiana",
+    "Cantina e vendita",
+    "Dove si vinifica e si acquista direttamente."
+   ],
+   [
+    "In centro",
+    "Palazzo Squarcialupi",
+    "La cantina d’invecchiamento nei sotterranei del XV secolo, con hotel, enoteca e ristorante."
+   ],
+   [
+    "In campagna",
+    "La Ferrozzola",
+    "Il versante che scende tra vigne e olivi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "02",
+   "Uva bianca"
+  ],
+  [
+   "05",
+   "Sangiovese"
+  ],
+  [
+   "06",
+   "La vigna in autunno"
+  ],
+  [
+   "03",
+   "La botte"
+  ]
+ ],
+ "chiusura": {
+  "foto": "00",
+  "t": "Vi aspettiamo *in cantina*",
+  "p": "Per una degustazione, una visita o un soggiorno."
+ },
+ "contatti": {
+  "tel": "+390577740454",
+  "tel_testo": "+39 0577 740454",
+  "email": "info@lacastellina.it",
+  "indirizzo": [
+   "53011 Castellina in Chianti (SI)"
+  ]
+ }
+}

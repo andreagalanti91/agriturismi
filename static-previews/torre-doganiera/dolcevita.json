@@ -1,0 +1,135 @@
+{
+ "nome": "Torre Doganiera",
+ "sigla": "TD",
+ "comune": "Casole d'Elsa",
+ "palette": "bosco",
+ "font": "newsreader",
+ "lat": 43.31,
+ "lng": 11.13,
+ "tipo": "Agriturismo",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/torreperVOIforYOU/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "12",
+   "La torre medievale di Torre Doganiera coperta di edera"
+  ],
+  "t": "Una torre medievale *con la fibra*",
+  "p": "Tre appartamenti e una camera nel verde di Pievescola, tra Siena e Casole d’Elsa. Mura antiche, energia rinnovabile, connessione veloce."
+ },
+ "casa": {
+  "k": "La torre",
+  "t": "Storia e innovazione, *insieme*",
+  "p": [
+   "Torre Doganiera è un’azienda agricola raccolta intorno alla sua torre medievale, a Pievescola. Fuori ci sono iris, papaveri e bosco; dentro, archi in mattoni e pavimenti in cotto.",
+   "Alla storia abbiamo aggiunto le energie rinnovabili e la fibra: si può lavorare la mattina e perdersi nel verde il pomeriggio."
+  ],
+  "punti": [
+   "Connessione in fibra per lo smart working",
+   "Olio prodotto in azienda",
+   "Panorama in diretta dalla webcam sulla torre"
+  ],
+  "foto": [
+   [
+    "10",
+    "Torre Doganiera tra i papaveri"
+   ],
+   [
+    "06",
+    "Appartamento con angolo cottura e arco"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Dormire *a Pievescola*",
+  "items": [
+   {
+    "nome": "Torre",
+    "foto": "08",
+    "p": "Archi in mattoni, camino e tavolo grande, nel cuore antico della casa.",
+    "cat": "Appartamento"
+   },
+   {
+    "nome": "Ulivi",
+    "foto": "13",
+    "p": "Travi, cotto e il verde appena fuori dalla porta.",
+    "cat": "Appartamento"
+   },
+   {
+    "nome": "Girasoli",
+    "foto": "11",
+    "p": "Un arco lo divide in due. Si può unire alla camera per avere più posti letto.",
+    "cat": "Appartamento"
+   },
+   {
+    "nome": "Iris",
+    "foto": "16",
+    "p": "Una camera luminosa con porta finestra sul giardino.",
+    "cat": "Camera"
+   }
+  ],
+  "lead": "Tre appartamenti ampi, luminosi e silenziosi, da 2 a 5 posti, e una camera."
+ },
+ "servizi": {
+  "k": "In azienda",
+  "t": "Le cose *che ci piacciono*",
+  "items": [
+   [
+    "Cielo",
+    "Astronomia",
+    "Lontano dalle luci della città, le notti qui sono scure e piene di stelle."
+   ],
+   [
+    "Terra",
+    "Il nostro olio",
+    "Gli ulivi intorno alla torre danno l’olio che trovate in tavola."
+   ],
+   [
+    "Lavoro",
+    "Smart working",
+    "Fibra, silenzio e una finestra sul bosco."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "14",
+   "Il soggiorno con gli archi"
+  ],
+  [
+   "09",
+   "Camera con travi"
+  ],
+  [
+   "20",
+   "Una cucina"
+  ],
+  [
+   "21",
+   "Camera matrimoniale"
+  ]
+ ],
+ "chiusura": {
+  "foto": "10",
+  "t": "La torre *vi aspetta*",
+  "p": "Diteci quanti siete e quando arrivate: Alessandra e Charlie vi rispondono di persona."
+ },
+ "contatti": {
+  "tel": "+390577960071",
+  "tel_testo": "+39 0577 960071",
+  "email": "info@torredoganiera.it",
+  "indirizzo": [
+   "Loc. Pievescola",
+   "53031 Casole d'Elsa (SI)"
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "nome": "Il Pozzo di Sant'Andrea",
+ "sigla": "PS",
+ "comune": "Siena",
+ "palette": "terra",
+ "font": "newsreader",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "B&B",
+ "hero": {
+  "foto": [
+   "04",
+   "La piscina e il casale del Pozzo di Sant’Andrea"
+  ],
+  "t": "Da Stefano *si chiacchiera*",
+  "p": "Un piccolo b&b rurale con piscina, a 4,5 km dal centro di Siena."
+ },
+ "casa": {
+  "k": "Il b&b",
+  "t": "Non chiamatelo *solo b&b*",
+  "p": [
+   "È un piccolo posto in stile rurale toscano, dove trovate sempre Stefano: ad accogliervi, a consigliarvi o semplicemente per scambiare quattro parole.",
+   "L’uscita di Siena Ovest è a 2 km: comodo per la città e per girare la provincia."
+  ],
+  "punti": [
+   "Piscina all’aperto",
+   "Parcheggio interno gratuito",
+   "Bus diretto per Firenze da Siena"
+  ],
+  "foto": [
+   [
+    "07",
+    "Il casale in pietra"
+   ],
+   [
+    "03",
+    "La colazione sulla tovaglia a quadri"
+   ]
+  ]
+ },
+ "evidenza": {
+  "k": "La camera",
+  "t": "Ci si sveglia *con calma*",
+  "p": "E poi si fa un tuffo prima di uscire.",
+  "foto": [
+   "02",
+   "La camera con il soffitto a volta"
+  ]
+ },
+ "servizi": {
+  "k": "Soggiorno",
+  "t": "Le cose *che contano*",
+  "items": [
+   [
+    "In camera",
+    "Travi e coperte arancio",
+    "Semplice, pulita, accogliente."
+   ],
+   [
+    "A tavola",
+    "Colazione di casa",
+    "Torte e dolci sulla tovaglia a quadri."
+   ],
+   [
+    "In giro",
+    "I borghi",
+    "Stefano vi segna sulla mappa quelli da non perdere."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "Un consiglio *su Siena?*",
+  "p": "Scrivete a Stefano: miglior tariffa garantita."
+ },
+ "contatti": {
+  "tel": "+393397742715",
+  "tel_testo": "+39 339 7742715",
+  "email": "ilpozzodisantandrea@gmail.com",
+  "indirizzo": [
+   "Strada di Montecchino 6",
+   "53100 Siena"
+  ]
+ }
+}

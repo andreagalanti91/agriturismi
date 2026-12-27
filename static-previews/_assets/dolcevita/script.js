@@ -1,0 +1,30 @@
+/* Comportamento comune delle anteprime sul modello Dolcevita */
+document.body.classList.remove('no-js');
+document.querySelectorAll('[data-rail]').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rail);r.scrollBy({left:r.clientWidth*.75*b.dataset.dir,behavior:'smooth'})}));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let lenis=null;
+if(window.Lenis&&!reduce){lenis=new Lenis({duration:1.2,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)),smoothWheel:true});(function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now())}
+const goTo=s=>{const el=document.querySelector(s);if(!el)return;lenis?lenis.scrollTo(el,{offset:s==='#top'?0:-70}):el.scrollIntoView({behavior:reduce?'auto':'smooth'})};
+const overlay=document.querySelector('.overlay'),menu=document.getElementById('menu'),modal=document.getElementById('booking'),menuBtn=document.querySelector('[aria-controls=menu]');
+let last=null;
+function closeAll(){[overlay,menu,modal].forEach(e=>e.classList.remove('open'));document.body.classList.remove('locked');document.body.style.overflow='';lenis&&lenis.start();menuBtn.setAttribute('aria-expanded','false');if(last)last.focus({preventScroll:true});last=null}
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-open]'),c=e.target.closest('[data-close]'),a=e.target.closest('a[href^="#"]');
+  if(o){e.preventDefault();closeAll();last=o;const t=document.getElementById(o.dataset.open);t.classList.add('open');overlay.classList.add('open');document.body.classList.add('locked');document.body.style.overflow='hidden';lenis&&lenis.stop();if(t===menu)menuBtn.setAttribute('aria-expanded','true');setTimeout(()=>t.querySelector('input,button,a').focus({preventScroll:true}),80)}
+  else if(c){const h=c.getAttribute('href');if(h)last=null;closeAll();if(h&&h[0]==='#'){e.preventDefault();setTimeout(()=>goTo(h),80)}}
+  else if(a){const h=a.getAttribute('href');if(h.length>1&&document.querySelector(h)){e.preventDefault();goTo(h)}}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+const inp=document.getElementById('dIn'),out=document.getElementById('dOut'),iso=d=>d.toISOString().slice(0,10),it=v=>v.split('-').reverse().join('/');
+inp.min=iso(new Date());
+inp.addEventListener('change',()=>{const d=new Date(inp.value);d.setDate(d.getDate()+1);out.min=iso(d);if(!out.value||out.value<=inp.value)out.value=iso(d)});
+/* La richiesta si apre già scritta su WhatsApp o nella posta: nessun dato passa da questo sito */
+document.getElementById('req').addEventListener('submit',e=>{e.preventDefault();const f=e.target,d=f.dataset,ch=+f.bambini.value;
+  const t=`Buongiorno, vorrei sapere la disponibilità di ${d.nome} dal ${it(inp.value)} al ${it(out.value)}, per ${f.adulti.value} adulti${ch?` e ${ch} bambin${ch>1?'i':'o'}`:''}. Grazie`;
+  if(d.wa)open(`https://wa.me/${d.wa}?text=${encodeURIComponent(t)}`,'_blank','noopener');
+  else if(d.mail)location.href=`mailto:${d.mail}?subject=${encodeURIComponent('Richiesta di disponibilità')}&body=${encodeURIComponent(t)}`;
+  else location.href=`tel:${d.tel}`});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const fc=document.querySelector('.float-cta'),onS=()=>fc.classList.toggle('show',scrollY>innerHeight*.85);
+lenis?lenis.on('scroll',onS):addEventListener('scroll',onS,{passive:true});

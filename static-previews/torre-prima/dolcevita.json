@@ -1,0 +1,142 @@
+{
+ "nome": "Torre Prima Holidays",
+ "sigla": "TP",
+ "comune": "San Gimignano",
+ "palette": "terra",
+ "font": "fraunces",
+ "lat": 43.4677,
+ "lng": 11.0433,
+ "tipo": "Agriturismo",
+ "cin": "IT052028B5B52VX9ZD",
+ "piva": "01295790529",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/AgriturismoTorrePrimaHolidaysSanGimignano/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/torreprimaholidays/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "02",
+   "La piscina di Torre Prima al tramonto"
+  ],
+  "t": "All’ombra *dei cipressi secolari*",
+  "p": "Appartamenti con piscina a 3 km da San Gimignano, a trecento metri di altitudine."
+ },
+ "casa": {
+  "k": "L’agriturismo",
+  "t": "Cortennano, *la torre*",
+  "p": [
+   "Torre Prima è sulle colline di Cortennano, a circa 300 metri di altitudine. Intorno ci sono cipressi secolari e una vista aperta sulle valli.",
+   "San Gimignano è a soli 3 km."
+  ],
+  "punti": [
+   "Piscina privata sulla campagna",
+   "Degustazioni di olio e vino",
+   "Giochi per i bambini"
+  ],
+  "foto": [
+   [
+    "03",
+    "Il casale in pietra"
+   ],
+   [
+    "22",
+    "Il portico ad arco"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Capanna, Rosmarino, *Girasole*",
+  "items": [
+   {
+    "nome": "Girasole",
+    "foto": "06",
+    "p": "Una grande sala con camino, camera matrimoniale e bagno con doccia.",
+    "cat": "Primo piano"
+   },
+   {
+    "nome": "Rosmarino",
+    "foto": "04",
+    "p": "Pareti calde e letto in ferro."
+   },
+   {
+    "nome": "La Capanna",
+    "foto": "07",
+    "p": "Un baldacchino leggero."
+   },
+   {
+    "nome": "Torre",
+    "foto": "05",
+    "p": "Raccolta, con travi e colore."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Esperienze",
+  "t": "Olio, vino *e niente fretta*",
+  "items": [
+   [
+    "Assaggi",
+    "Degustazioni",
+    "I prodotti delle colline intorno."
+   ],
+   [
+    "Gite",
+    "San Gimignano",
+    "Tre chilometri, anche per cena."
+   ],
+   [
+    "Acqua",
+    "Piscina",
+    "Con la campagna davanti."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "01",
+   "Torre Prima dall’alto"
+  ],
+  [
+   "14",
+   "La piscina"
+  ],
+  [
+   "08",
+   "Le torri di San Gimignano"
+  ],
+  [
+   "17",
+   "Il giardino"
+  ],
+  [
+   "11",
+   "L’uva"
+  ]
+ ],
+ "chiusura": {
+  "foto": "20",
+  "t": "Un posto *in prima fila*",
+  "p": "Scriveteci le date e quanti siete."
+ },
+ "contatti": {
+  "tel": "+393471748064",
+  "tel_testo": "+39 347 1748064",
+  "wa": "393471748064",
+  "email": "info@torreprima.it",
+  "indirizzo": [
+   "Loc. Cortennano La Torre 18/D",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "nome": "Tenuta Quadrifoglio",
+ "sigla": "Q",
+ "comune": "Gambassi Terme",
+ "palette": "bosco",
+ "font": "fraunces",
+ "lat": 43.5381,
+ "lng": 10.9538,
+ "cin": "IT048020B4UY6NMLZF",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/tenuta.quadrifoglio.holidays/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "00",
+   "Il giardino e la fontana della Tenuta Quadrifoglio"
+  ],
+  "t": "Due piscine *e un parco giochi*",
+  "p": "Appartamenti e camere per famiglie, a 10 km da San Gimignano e Certaldo."
+ },
+ "casa": {
+  "k": "La tenuta",
+  "t": "Spazio *per tutti*",
+  "p": [
+   "Dal vecchio casolare di campagna sono nati quattro appartamenti e cinque camere. Accanto alla piscina più grande c’è il residence, con altri dieci appartamenti.",
+   "Nella villa padronale ci sono due sale ampie e una grandissima terrazza panoramica."
+  ],
+  "punti": [
+   "Piscine",
+   "Altalene, scivoli e casette in legno",
+   "Volterra a circa 15 km"
+  ],
+  "foto": [
+   [
+    "02",
+    "Il casolare fiorito"
+   ],
+   [
+    "22",
+    "Una delle piscine"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Alloggi",
+  "t": "Casolare *o residence*",
+  "items": [
+   {
+    "nome": "Residence",
+    "foto": "13",
+    "p": "Ingresso indipendente, divano letto e terrazza o loggia privata.",
+    "cat": "Dieci appartamenti"
+   },
+   {
+    "nome": "Casolare",
+    "foto": "24",
+    "p": "Stile toscano, travi e cucina completa.",
+    "cat": "Quattro appartamenti"
+   },
+   {
+    "nome": "Camere",
+    "foto": "17",
+    "p": "Fresche e ordinate, per soste brevi.",
+    "cat": "Cinque camere"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Vacanza",
+  "t": "Ognuno *fa come vuole*",
+  "items": [
+   [
+    "Bambini",
+    "Il parco giochi",
+    "Mentre voi finite il caffè."
+   ],
+   [
+    "Grandi",
+    "La terrazza",
+    "Con la Val d’Era davanti."
+   ],
+   [
+    "Tavola",
+    "Bistrot",
+    "Per le sere senza fornelli."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "09",
+   "La piscina grande"
+  ],
+  [
+   "23",
+   "Una sala da pranzo"
+  ],
+  [
+   "21",
+   "Il giardino"
+  ],
+  [
+   "10",
+   "Una cucina"
+  ],
+  [
+   "15",
+   "Il viale"
+  ]
+ ],
+ "chiusura": {
+  "foto": "01",
+  "t": "Quanti *costumi da bagno?*",
+  "p": "Diteci quanti siete: vi mandiamo una proposta."
+ },
+ "contatti": {
+  "tel": "+390571678008",
+  "tel_testo": "+39 0571 678008",
+  "email": "info@tenutaquadrifoglio.it",
+  "indirizzo": [
+   "Via Camporbiano 20, Loc. Castagno",
+   "50050 Gambassi Terme (FI)"
+  ]
+ }
+}

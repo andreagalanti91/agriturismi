@@ -1,0 +1,134 @@
+{
+ "nome": "Agriturismo San Silvestro",
+ "sigla": "SS",
+ "comune": "Barberino Tavarnelle",
+ "palette": "ocra",
+ "font": "cormorant",
+ "lat": 43.5405,
+ "lng": 11.1719,
+ "cin": "IT048054B5AKENVHYA",
+ "piva": "06682850489",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/agriturismo.sansilvestro/"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/sansilvestro_agriturismo/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "14",
+   "La piscina e il casale di San Silvestro"
+  ],
+  "t": "Nel podere *di Monna Lisa*",
+  "p": "Due appartamenti in un antico fienile del Chianti Classico, nelle terre che furono dei Gherardini."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Un sorriso *di famiglia*",
+  "p": [
+   "San Silvestro apparteneva ai Gherardini, la famiglia fiorentina di quella che oggi si ritiene essere la Monna Lisa.",
+   "Siamo su una collina a metà strada tra Firenze e Siena, tra vigneti, uliveti, frutteti e boschi."
+  ],
+  "punti": [
+   "Piscina, barbecue e ping-pong",
+   "Giardini e ingressi privati",
+   "Aria condizionata e Wi-Fi"
+  ],
+  "foto": [
+   [
+    "17",
+    "Il casale in pietra"
+   ],
+   [
+    "23",
+    "Il gazebo in giardino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Monna Lisa *e Leonardo*",
+  "items": [
+   {
+    "nome": "Monna Lisa",
+    "foto": "15",
+    "p": "Soggiorno con camino, due camere e sala da pranzo.",
+    "cat": "Primo piano",
+    "specs": "85 mq · 4+2 ospiti"
+   },
+   {
+    "nome": "Leonardo",
+    "foto": "07",
+    "p": "Giardino privato, ingresso e parcheggio indipendenti.",
+    "cat": "Antico Fienile"
+   }
+  ],
+  "lead": "Pietra, travi, cotto fatto a mano e letti in ferro battuto."
+ },
+ "servizi": {
+  "k": "Il podere",
+  "t": "Intorno *alla piscina*",
+  "items": [
+   [
+    "Vigna",
+    "Chianti Classico",
+    "Filari, olivi e frutteti fuori dalla porta."
+   ],
+   [
+    "Sera",
+    "Barbecue",
+    "E una partita a ping-pong mentre cuoce."
+   ],
+   [
+    "Città",
+    "Firenze o Siena",
+    "Siete esattamente nel mezzo."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "12",
+   "La piscina"
+  ],
+  [
+   "24",
+   "Un ramo in fiore"
+  ],
+  [
+   "13",
+   "Il prato"
+  ],
+  [
+   "09",
+   "Il gazebo"
+  ],
+  [
+   "21",
+   "La piscina dall’alto"
+  ]
+ ],
+ "chiusura": {
+  "foto": "05",
+  "t": "Vi aspettiamo *in collina*",
+  "p": "Scriveteci e scegliete tra Monna Lisa e Leonardo."
+ },
+ "contatti": {
+  "tel": "+393331632893",
+  "tel_testo": "+39 333 1632893",
+  "wa": "393331632893",
+  "email": "info@agriturismosansilvestro.com",
+  "indirizzo": [
+   "Loc. San Silvestro 9",
+   "50028 Barberino Tavarnelle (FI)"
+  ]
+ }
+}

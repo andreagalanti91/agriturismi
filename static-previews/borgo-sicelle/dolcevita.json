@@ -1,0 +1,134 @@
+{
+ "nome": "Borgo Sicelle",
+ "sigla": "S",
+ "comune": "Castellina in Chianti",
+ "palette": "terra",
+ "font": "fraunces",
+ "lat": 43.52,
+ "lng": 11.26,
+ "tipo": "Residence",
+ "cin": "IT052005B4WWPP2TMJ",
+ "piva": "01025130525",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Borgo-Sicelle/156084761137353"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "14",
+   "I fiori e le case in pietra di Borgo Sicelle"
+  ],
+  "t": "Una volta *si passava il confine*",
+  "p": "Un borgo di pietra tra Firenze e Siena: appartamenti e piscina riscaldata nel Chianti."
+ },
+ "casa": {
+  "k": "Il borgo",
+  "t": "Franco *e la sua famiglia*",
+  "p": [
+   "«Sono Franco. Dal 1998, insieme alla mia famiglia, ospitiamo turisti nel nostro residence.»",
+   "Borgo Sicelle era una piccola azienda agricola sul confine tra Firenze e Siena. Il nome sembra venire dal «sigillo» che si metteva sulle merci al passaggio."
+  ],
+  "punti": [
+   "Piscina riscaldata fino a 25 gradi",
+   "Appartamenti da 2 a 7 persone",
+   "Accessibile a persone con disabilità"
+  ],
+  "foto": [
+   [
+    "01",
+    "Le finestre ad arco fiorite"
+   ],
+   [
+    "04",
+    "Le sdraio in cortile"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Una, due *o tre camere*",
+  "items": [
+   {
+    "nome": "Una camera",
+    "foto": "11",
+    "p": "Per una coppia, con uscita all’aperto.",
+    "specs": "Da 2 a 3 persone"
+   },
+   {
+    "nome": "Due camere",
+    "foto": "17",
+    "p": "Due bagni, cucina e tavolo all’aperto con ombrellone.",
+    "specs": "Da 4 a 4+1 persone · 70 mq"
+   },
+   {
+    "nome": "Tre camere",
+    "foto": "22",
+    "p": "Per una famiglia grande, con camino.",
+    "specs": "6+1 persone"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Dal borgo",
+  "t": "Tutto *in giornata*",
+  "items": [
+   [
+    "27 km",
+    "Firenze",
+    "E a 35 km Siena."
+   ],
+   [
+    "25 km",
+    "San Gimignano",
+    "Volterra è a 50."
+   ],
+   [
+    "In sella",
+    "Tour in bici",
+    "Escursioni ed esperienze da scegliere con noi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "13",
+   "Una camera"
+  ],
+  [
+   "21",
+   "La sala con arco"
+  ],
+  [
+   "20",
+   "Camera matrimoniale"
+  ],
+  [
+   "24",
+   "Un soggiorno"
+  ],
+  [
+   "25",
+   "Cucina e finestra ad arco"
+  ]
+ ],
+ "chiusura": {
+  "foto": "14",
+  "t": "Quanti siete *a tavola?*",
+  "p": "Ditecelo e vi troviamo l’appartamento."
+ },
+ "contatti": {
+  "tel": "+390577749737",
+  "tel_testo": "+39 0577 749737",
+  "email": "info@borgosicelle.it",
+  "indirizzo": [
+   "Loc. Sicelle 59",
+   "53011 Castellina in Chianti (SI)"
+  ]
+ }
+}

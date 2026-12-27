@@ -1,0 +1,141 @@
+{
+ "nome": "Podere Camollia",
+ "sigla": "C",
+ "comune": "Siena",
+ "palette": "ocra",
+ "font": "fraunces",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Agriturismo",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/pages/Agriturismo-Podere-Camollia-Siena/265905079494"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "02",
+   "Il giardino di Podere Camollia affacciato sulle colline"
+  ],
+  "t": "Davanti la vigna, *dietro Siena*",
+  "p": "Un casolare in mattoni affacciato sul vigneto di famiglia, a 6 km dal centro storico."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Campagna vera, *città vicina*",
+  "p": [
+   "Podere Camollia fa parte di una piccola azienda agricola a conduzione familiare. L’edificio è un tipico casolare toscano in mattoni, affacciato sul vigneto e sulle colline senesi.",
+   "Il silenzio è quello della campagna, ma negozi e servizi di Siena sono a cinque minuti di auto."
+  ],
+  "punti": [
+   "Parcheggio privato",
+   "Giardino con ombrelloni, sdraio e barbecue",
+   "Siena a 6 km, Firenze a un’ora"
+  ],
+  "foto": [
+   [
+    "00",
+    "Il casolare in mattoni"
+   ],
+   [
+    "05",
+    "Il pergolato in giardino"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Semplici, *luminosi, completi*",
+  "items": [
+   {
+    "nome": "La zona giorno",
+    "foto": "19",
+    "p": "Travi chiare, tavolo grande e finestre sulla campagna."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "21",
+    "p": "Completa di tutto, per cucinare con calma i prodotti del mercato."
+   },
+   {
+    "nome": "Le camere",
+    "foto": "25",
+    "p": "Letti in ferro, cotto e porte finestre sul giardino."
+   }
+  ],
+  "lead": "Arredi sobri e finiture delle case rurali della zona."
+ },
+ "evidenza": {
+  "k": "La vendemmia",
+  "t": "Settembre *ha un altro colore*",
+  "p": "Il vigneto è a due passi dalla porta. In autunno vedrete passare le cassette rosse della raccolta.",
+  "foto": [
+   "16",
+   "Cassette rosse tra i filari"
+  ],
+  "inset": [
+   "15",
+   "Grappoli maturi"
+  ]
+ },
+ "servizi": {
+  "k": "Il giardino",
+  "t": "La giornata *si passa fuori*",
+  "items": [
+   [
+    "Pranzo",
+    "Il barbecue",
+    "Una griglia in muratura e il pergolato per mangiare all’ombra."
+   ],
+   [
+    "Riposo",
+    "Sdraio e ombrelloni",
+    "Il prato guarda dritto sulle colline."
+   ],
+   [
+    "In cammino",
+    "La Via Francigena",
+    "A piedi o in bici sulle strade bianche, da Monteriggioni alla Val d’Orcia."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "12",
+   "Il carro in giardino"
+  ],
+  [
+   "08",
+   "Due calici di rosso"
+  ],
+  [
+   "09",
+   "Il casolare tra i cipressi"
+  ],
+  [
+   "03",
+   "L’amaca"
+  ],
+  [
+   "20",
+   "I girasoli"
+  ]
+ ],
+ "chiusura": {
+  "foto": "01",
+  "t": "Trovate *il vostro angolo*",
+  "p": "Diteci quando arrivate: vi rispondiamo con disponibilità e prezzo."
+ },
+ "contatti": {
+  "tel": "+393348460461",
+  "tel_testo": "+39 334 8460461",
+  "indirizzo": [
+   "Siena"
+  ]
+ }
+}

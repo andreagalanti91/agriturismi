@@ -1,0 +1,77 @@
+{
+ "nome": "Un terrazzo sulla magia",
+ "sigla": "UT",
+ "comune": "Siena",
+ "palette": "ocra",
+ "font": "cormorant",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Casa vacanze",
+ "social": [
+  [
+   "Facebook",
+   "https://www.facebook.com/unterrazzosullamagia"
+  ],
+  [
+   "Instagram",
+   "https://www.instagram.com/unterrazzosullamagia/"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "01",
+   "Il terrazzo apparecchiato sui tetti di Siena"
+  ],
+  "t": "Colazione *sopra i tetti*",
+  "p": "Un appartamento luminoso con terrazzo, a due passi da Piazza del Campo."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Una rarità, *a Siena*",
+  "p": [
+   "Un terrazzo in pieno centro storico, con la città da una parte e la campagna dall’altra. L’appartamento è arioso e pieno di luce.",
+   "Francesco vi accoglie, vi spiega dove lasciare l’auto e vi racconta la sua città."
+  ],
+  "punti": [
+   "Due camere",
+   "Parcheggi gratuiti a pochi minuti",
+   "Lavatrice compresa da 5 notti in su"
+  ]
+ },
+ "servizi": {
+  "k": "L’appartamento",
+  "t": "Due camere *e un cielo*",
+  "items": [
+   [
+    "Camera grande",
+    "Letto da 160",
+    "Con vista sulla campagna fino alla Val d’Orcia. Le albe sono la parte migliore."
+   ],
+   [
+    "Camera piccola",
+    "Due letti singoli",
+    "Separati oppure uniti, come preferite."
+   ],
+   [
+    "Fuori",
+    "Il terrazzo",
+    "Un tavolo, due sedie e il centro storico davanti."
+   ]
+  ]
+ },
+ "chiusura": {
+  "foto": "luoghi/siena-g",
+  "t": "L’alba *vi aspetta*",
+  "p": "Scrivete a Francesco per le date libere."
+ },
+ "contatti": {
+  "tel": "+393458524433",
+  "tel_testo": "+39 345 8524433",
+  "wa": "393458524433",
+  "email": "contact@unterrazzosullamagia.com",
+  "indirizzo": [
+   "Centro storico",
+   "53100 Siena"
+  ]
+ }
+}

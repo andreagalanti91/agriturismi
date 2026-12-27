@@ -1,0 +1,129 @@
+{
+ "nome": "Le Mascie",
+ "sigla": "M",
+ "comune": "Sovicille",
+ "palette": "terra",
+ "font": "newsreader",
+ "lat": 43.2806,
+ "lng": 11.2286,
+ "tipo": "Country House",
+ "piva": "01489540524",
+ "hero": {
+  "foto": [
+   "08",
+   "Il glicine in fiore a Le Mascie"
+  ],
+  "t": "Sotto il glicine, *il tempo rallenta*",
+  "p": "Un borgo di pietra con appartamenti, piscina e giardino nella campagna di Siena."
+ },
+ "casa": {
+  "k": "Il borgo",
+  "t": "Pietra, camini *e ombra*",
+  "p": [
+   "Le Mascie è una country house raccolta in un piccolo borgo in pietra. Gli appartamenti sono ampi, con due camere, doppi servizi e riscaldamento autonomo.",
+   "Fuori ci sono la piscina, il giardino, il barbecue e i giochi per i bambini. Gli animali sono i benvenuti."
+  ],
+  "punti": [
+   "Piscina",
+   "Barbecue e giochi",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "20",
+    "Il cortile con il glicine"
+   ],
+   [
+    "09",
+    "Il borgo di sera"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Nomi *di uccelli*, posto per sei",
+  "items": [
+   {
+    "nome": "Batticoda",
+    "foto": "10",
+    "p": "Un piccolo camino, camera matrimoniale e camera doppia.",
+    "cat": "4+2 persone",
+    "specs": "Su due piani"
+   },
+   {
+    "nome": "Fringuello",
+    "foto": "05",
+    "p": "Grande camino, camera con soffitto a volte e portico.",
+    "cat": "4+2 persone",
+    "specs": "Al pianterreno"
+   },
+   {
+    "nome": "Cardellino",
+    "foto": "07",
+    "p": "Un camino in pietra al centro del soggiorno.",
+    "cat": "4+2 persone",
+    "specs": "Al piano terra"
+   }
+  ],
+  "lead": "Ognuno per 4+2 persone, con due bagni."
+ },
+ "servizi": {
+  "k": "All’aperto",
+  "t": "Da mattina *a sera*",
+  "items": [
+   [
+    "Acqua",
+    "La piscina",
+    "Circondata dal cotto e dal verde."
+   ],
+   [
+    "Fuoco",
+    "Il barbecue",
+    "Per cenare insieme in giardino."
+   ],
+   [
+    "Gioco",
+    "Per i bambini",
+    "Spazio per correre e giochi all’aperto."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "11",
+   "La piscina"
+  ],
+  [
+   "13",
+   "La casa in pietra"
+  ],
+  [
+   "01",
+   "Una camera"
+  ],
+  [
+   "06",
+   "Una cucina"
+  ],
+  [
+   "23",
+   "Il tagliere"
+  ]
+ ],
+ "chiusura": {
+  "foto": "13",
+  "t": "Prenotate *direttamente*",
+  "p": "Miglior prezzo garantito per chi ci scrive o ci chiama."
+ },
+ "contatti": {
+  "email": "info@lemascie.it",
+  "indirizzo": [
+   "53018 Sovicille (SI)"
+  ],
+  "booking": "https://www.lemascie.it/booking-online/"
+ }
+}

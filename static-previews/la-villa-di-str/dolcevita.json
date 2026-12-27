@@ -1,0 +1,146 @@
+{
+ "nome": "La Villa di STR",
+ "sigla": "S",
+ "comune": "Siena",
+ "palette": "olivo",
+ "font": "playfair",
+ "lat": 43.3188,
+ "lng": 11.3308,
+ "tipo": "Hotel",
+ "social": [
+  [
+   "Instagram",
+   "https://instagram.com/lavilladistr/"
+  ],
+  [
+   "Facebook",
+   "https://www.facebook.com/LaVilladiSTR"
+  ]
+ ],
+ "hero": {
+  "foto": [
+   "21",
+   "La villa liberty di viale Vittorio Veneto"
+  ],
+  "t": "Un giardino liberty *fuori le mura*",
+  "p": "Hotel di charme a due passi dal centro di Siena, davanti alla Fortezza Medicea."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Novecento, *a colori*",
+  "p": [
+   "La Villa di STR è una residenza del Novecento, un piccolo gioiello liberty subito fuori le mura. In centro si va a piedi, costeggiando la Fortezza Medicea.",
+   "Va bene per una coppia, per una famiglia e anche per chi viaggia con il cane."
+  ],
+  "punti": [
+   "Giardino fiorito",
+   "Colazione anche senza glutine",
+   "Animali benvenuti"
+  ],
+  "foto": [
+   [
+    "18",
+    "Il giardino della villa"
+   ],
+   [
+    "11",
+    "Un tavolo pronto per la colazione"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Eleganti *senza sforzo*",
+  "items": [
+   {
+    "nome": "Classic",
+    "foto": "23",
+    "p": "Essenziale e curata, nei toni del tortora."
+   },
+   {
+    "nome": "Superior",
+    "foto": "24",
+    "p": "Più spazio e una luce morbida."
+   },
+   {
+    "nome": "Con salotto",
+    "foto": "25",
+    "p": "Un divano per finire il libro."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "Il giardino",
+  "t": "La stanza *più bella è fuori*",
+  "p": "Lavanda, viole e tavolini all’ombra.",
+  "foto": [
+   "17",
+   "I tavolini in giardino"
+  ],
+  "inset": [
+   "19",
+   "Le viole in fiore"
+  ]
+ },
+ "servizi": {
+  "k": "La giornata",
+  "t": "Con calma, *grazie*",
+  "items": [
+   [
+    "Mattina",
+    "Colazione in veranda",
+    "Italiana, continentale e proposte senza glutine."
+   ],
+   [
+    "Pomeriggio",
+    "Il giardino",
+    "Tavolini, fiori e un ulivo antico."
+   ],
+   [
+    "Sera",
+    "Siena a piedi",
+    "La Lizza, lo Stadio e poi il centro."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "12",
+   "La colazione"
+  ],
+  [
+   "20",
+   "L’ulivo"
+  ],
+  [
+   "01",
+   "La veranda"
+  ],
+  [
+   "16",
+   "Un angolo del giardino"
+  ],
+  [
+   "05",
+   "Siena"
+  ]
+ ],
+ "chiusura": {
+  "foto": "08",
+  "t": "Un caffè *in giardino?*",
+  "p": "Scriveteci: prenotando direttamente parlate con noi."
+ },
+ "contatti": {
+  "tel": "+3905771882807",
+  "tel_testo": "+39 0577 1882807",
+  "email": "info@lavilladistr.it",
+  "indirizzo": [
+   "Viale Vittorio Veneto 11",
+   "53100 Siena"
+  ]
+ }
+}

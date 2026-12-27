@@ -1,0 +1,122 @@
+{
+ "nome": "Casa Santa Maria Assunta",
+ "sigla": "SM",
+ "comune": "Monteriggioni",
+ "palette": "pietra",
+ "font": "newsreader",
+ "lat": 43.39,
+ "lng": 11.2236,
+ "tipo": "Casa per ferie",
+ "hero": {
+  "foto": [
+   "09",
+   "La piazza del Castello di Monteriggioni con la Pieve"
+  ],
+  "t": "Una sosta *dentro il Castello*",
+  "p": "La parrocchia di Monteriggioni accoglie pellegrini, famiglie e gruppi sulla Via Francigena."
+ },
+ "casa": {
+  "k": "L’accoglienza",
+  "t": "Accanto alla Pieve, *in piazza*",
+  "p": [
+   "La casa Santa Maria Assunta è nella piazza del Castello di Monteriggioni, accanto alla Pieve. È stata restaurata e ha un giardino di circa 600 metri quadri.",
+   "A Castellina Scalo la parrocchia ha una seconda casa, più grande, pensata per i gruppi."
+  ],
+  "punti": [
+   "Uso cucina e giardino",
+   "Wi-Fi",
+   "Lenzuola e asciugamani su richiesta"
+  ],
+  "foto": [
+   [
+    "14",
+    "Le mura del Castello"
+   ],
+   [
+    "07",
+    "La casa in pietra"
+   ]
+  ],
+  "cta": [
+   "Scopri gli alloggi",
+   "#alloggi"
+  ]
+ },
+ "alloggi": {
+  "k": "Le case",
+  "t": "Due case, *una sola accoglienza*",
+  "items": [
+   {
+    "nome": "Santa Maria Assunta",
+    "foto": "16",
+    "p": "Cucina, soggiorno e giardino, con le mura di Monteriggioni fuori dalla finestra.",
+    "cat": "Nel Castello",
+    "specs": "Cinque camere e una suite"
+   },
+   {
+    "nome": "Castellina Scalo",
+    "foto": "03",
+    "p": "Salone per incontri e pranzi, cucina attrezzata, calcetto, pallavolo e parcheggio.",
+    "cat": "Per gruppi",
+    "specs": "Otto camere"
+   }
+  ]
+ },
+ "servizi": {
+  "k": "In cammino",
+  "t": "Sulla strada *da Canterbury a Roma*",
+  "items": [
+   [
+    "Tappa",
+    "San Gimignano",
+    "A 20 km, la partenza della tappa più amata."
+   ],
+   [
+    "Tappa",
+    "Siena",
+    "A 12 km, tra strade bianche e boschi."
+   ],
+   [
+    "A piedi",
+    "Sentieri segnati",
+    "Nei boschi intorno, a piedi o in mountain bike."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "11",
+   "Il pozzo in piazza"
+  ],
+  [
+   "08",
+   "I vigneti sotto le mura"
+  ],
+  [
+   "19",
+   "La cucina"
+  ],
+  [
+   "15",
+   "Il giardino"
+  ],
+  [
+   "01",
+   "L’albero davanti alla casa"
+  ]
+ ],
+ "chiusura": {
+  "foto": "00",
+  "t": "Siete *in cammino?*",
+  "p": "Scriveteci quanti siete e in che giorno arrivate."
+ },
+ "contatti": {
+  "tel": "+390577304214",
+  "tel_testo": "+39 0577 304214",
+  "email": "monteriggioni.caseaccoglienza@gmail.com",
+  "indirizzo": [
+   "Piazza Roma 23",
+   "53035 Monteriggioni (SI)"
+  ]
+ }
+}
