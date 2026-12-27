@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/cena",
+   "Una tavola apparecchiata davanti al fuoco"
+  ],
+  "t": "Il tavolo *è al piano terra*",
+  "p": "Ristorante e pizzeria sotto, camere sopra. Dopo il dolce, solo le scale."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Pietra a vista *e luce calda*",
@@ -116,6 +124,13 @@
    "Camera con finestra"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-nebbia",
+   "Nebbia di settembre sulle colline toscane"
+  ],
+  "t": "Sulla strada *del Chianti*"
+ },
  "chiusura": {
   "foto": "03",
   "t": "Un tavolo *o una camera*?",

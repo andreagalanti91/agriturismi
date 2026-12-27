@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/foglie",
+   "La chioma di un grande albero"
+  ],
+  "t": "Un parco *tra due impegni*",
+  "p": "Olivi, giardino e piscina, a 1,7 chilometri dal Policlinico."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Dormire bene, *ripartire presto*",
@@ -102,6 +110,13 @@
    "Gli olivi"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-nuvole",
+   "Siena sotto un cielo di nuvole"
+  ],
+  "t": "Da Vico Alto *al centro*"
+ },
  "chiusura": {
   "foto": "00",
   "t": "Tariffa piena? *Non per forza*",

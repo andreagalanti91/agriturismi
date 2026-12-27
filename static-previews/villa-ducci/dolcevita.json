@@ -53,6 +53,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/brindisi",
+   "Un brindisi con vino rosso"
+  ],
+  "t": "La Vernaccia *dove nasce*",
+  "p": "Si assaggia in hotel, con le vigne sotto e le torri in fondo."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Ogni camera *una tinta*",
@@ -136,6 +144,13 @@
    "Un secondo di carne"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-torri",
+   "Le torri di San Gimignano al tramonto"
+  ],
+  "t": "Sulla Francigena, *verso le torri*"
+ },
  "chiusura": {
   "foto": "03",
   "t": "Un tuffo *e poi a cena*",

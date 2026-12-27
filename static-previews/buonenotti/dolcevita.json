@@ -15,8 +15,8 @@
  ],
  "hero": {
   "foto": [
-   "luoghi/siena-g",
-   "Siena al centro delle sue colline"
+   "repertorio/siena-notte",
+   "I tetti di Siena di notte"
   ],
   "t": "Tre camere *per dormire bene*",
   "p": "Un bed & breakfast tranquillo a 800 metri dalle mura di Siena, con parcheggio e colazione dolce e salata."
@@ -47,6 +47,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/croissant",
+   "Colazione con croissant"
+  ],
+  "t": "Dalle otto *alle dieci*",
+  "p": "La colazione è dolce e salata, preparata ogni giorno. Nessuna fretta: avete dormito bene."
  },
  "alloggi": {
   "k": "Camere",
@@ -91,8 +99,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-verde",
+   "Siena oltre i campi verdi"
+  ],
+  "t": "Le mura *a ottocento metri*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-sera",
   "t": "Buonanotte, *Siena*",
   "p": "Scriveteci e vi teniamo la camera con vista."
  },

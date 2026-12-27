@@ -49,6 +49,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/siena-sera",
+   "Siena e la Torre del Mangia al crepuscolo"
+  ],
+  "t": "La sera *si affaccia con voi*",
+  "p": "La Torre del Mangia si accende. Voi siete al terzo piano, a cena."
+ },
  "alloggi": {
   "k": "Spazi",
   "t": "Due camere, *due anime*",
@@ -120,6 +128,13 @@
    "Piazza del Campo la sera"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-tetti",
+   "Piazza del Campo e la Torre del Mangia dall’alto"
+  ],
+  "t": "Intorno *alla conchiglia*"
+ },
  "chiusura": {
   "foto": "11",
   "t": "Affacciatevi *voi*",

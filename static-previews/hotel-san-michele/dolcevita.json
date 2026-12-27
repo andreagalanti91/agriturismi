@@ -54,6 +54,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/nuoto",
+   "Una nuotata in piscina vista dall’alto"
+  ],
+  "t": "Per le gambe *stanche*",
+  "p": "Che arriviate dalla Francigena o dal parcheggio, la piscina è la stessa."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Classiche, *con vista*",
@@ -118,6 +126,13 @@
    "Il buffet"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-torri",
+   "Le torri di San Gimignano al tramonto"
+  ],
+  "t": "Venti minuti *a piedi*"
+ },
  "chiusura": {
   "foto": "19",
   "t": "Lasciate *l’auto qui*",

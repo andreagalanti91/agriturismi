@@ -14,8 +14,8 @@
  ],
  "hero": {
   "foto": [
-   "09",
-   "La piscina del Palazzetto tra i cipressi"
+   "repertorio/siena-verde",
+   "Siena oltre i campi verdi"
   ],
   "t": "Un crinale, *Siena di fronte*",
   "p": "Cinque appartamenti in un casolare del Seicento, tra olivi e vigneti, a 4 km dal centro."
@@ -46,6 +46,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/fuoco",
+   "Legna che arde"
+  ],
+  "t": "Accendete *il forno a legna*",
+  "p": "Pizza, pane e il tempo che ci vuole. Siena è lì di fronte, può aspettare."
  },
  "alloggi": {
   "k": "Appartamenti",
@@ -98,6 +106,10 @@
  },
  "galleria": [
   [
+   "09",
+   "La piscina del Palazzetto tra i cipressi"
+  ],
+  [
    "00",
    "Il crinale"
   ],
@@ -118,6 +130,13 @@
    "Il giardino"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-largo",
+   "Panorama di Siena con la Torre del Mangia"
+  ],
+  "t": "Una collina, *due panorami*"
+ },
  "chiusura": {
   "foto": "08",
   "t": "Quattro chilometri *di differenza*",

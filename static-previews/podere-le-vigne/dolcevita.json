@@ -10,8 +10,8 @@
  "piva": "01037290523",
  "hero": {
   "foto": [
-   "00",
-   "La casa colonica di Podere Le Vigne"
+   "repertorio/siena-campagna",
+   "Siena vista dalla campagna"
   ],
   "t": "Porta Tufi, *poi i campi*",
   "p": "Una casa colonica appena fuori le mura di Siena, con giardino e parcheggio."
@@ -30,8 +30,8 @@
   ],
   "foto": [
    [
-    "02",
-    "L’ingresso tra le piante"
+    "00",
+    "La casa colonica di Podere Le Vigne"
    ],
    [
     "03",
@@ -42,6 +42,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/fiori",
+   "Fiori di campo"
+  ],
+  "t": "Fuori le mura, *nel verde*",
+  "p": "Giardino, patio e un autobus ogni quindici minuti per tornare in città."
  },
  "alloggi": {
   "k": "Camere",
@@ -85,8 +93,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-mattina",
+   "Siena al mattino"
+  ],
+  "t": "Da Porta Tufi *in centro*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-verde",
   "t": "Siena *dietro la curva*",
   "p": "Scriveteci per una doppia o una tripla."
  },

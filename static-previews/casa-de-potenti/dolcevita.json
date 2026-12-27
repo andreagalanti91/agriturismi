@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/sg-notte",
+   "Le torri di San Gimignano di notte"
+  ],
+  "t": "La sera *è vostra*",
+  "p": "I pullman ripartono, le torri si accendono e la piazza torna silenziosa."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Ferro, cotto *e pietra*",
@@ -103,8 +111,15 @@
    "La piazza"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-cisterna",
+   "Le torri e i tetti di San Gimignano"
+  ],
+  "t": "Dentro *le mura*"
+ },
  "chiusura": {
-  "foto": "luoghi/san-gimignano-g",
+  "foto": "repertorio/sg-oro",
   "t": "La piazza, *quando si svuota*",
   "p": "Restate a dormire: è lì che San Gimignano diventa vostra."
  },

@@ -20,8 +20,8 @@
  ],
  "hero": {
   "foto": [
-   "13",
-   "Un soffitto decorato della residenza Le Aquile"
+   "repertorio/siena-largo",
+   "Panorama di Siena con la Torre del Mangia"
   ],
   "t": "Cinquanta metri *da Piazza del Campo*",
   "p": "Residenza d’epoca e bed & breakfast in un palazzo del Seicento, nel centro di Siena."
@@ -52,6 +52,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-sera",
+   "Siena e la Torre del Mangia al crepuscolo"
+  ],
+  "t": "Cinquanta metri, *di sera*",
+  "p": "La Torre del Mangia è lì. Si esce per una passeggiata, si rientra senza fretta."
  },
  "alloggi": {
   "k": "Camere",
@@ -106,6 +114,10 @@
  },
  "galleria": [
   [
+   "13",
+   "Un soffitto decorato della residenza Le Aquile"
+  ],
+  [
    "21",
    "La sala colazioni"
   ],
@@ -126,8 +138,15 @@
    "I tavoli"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-alba",
+   "Il Duomo di Siena alle prime luci"
+  ],
+  "t": "Tutto *entro trecento metri*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-tetti",
   "t": "La piazza *sotto casa*",
   "p": "Scriveteci: residenza o b&b, scegliete voi."
  },

@@ -54,6 +54,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/cavallo-nebbia",
+   "Cavalli al pascolo nella nebbia"
+  ],
+  "t": "Si va *al passo*",
+  "p": "Sentieri nel bosco e strade bianche partono dalla tenuta."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Torre, borgo *o villa*",
@@ -132,6 +140,13 @@
    "La sala con gli archi"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/colline",
+   "Colline toscane"
+  ],
+  "t": "Sessantadue ettari, *poi la Toscana*"
+ },
  "chiusura": {
   "foto": "05",
   "t": "Un giorno, *una settimana, un sì*",

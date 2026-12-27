@@ -50,6 +50,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/prato",
+   "Un prato fiorito tra gli alberi"
+  ],
+  "t": "Prima *il verde*",
+  "p": "Il giardino, le poltrone, l’idromassaggio. Piazza del Campo viene dopo."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Campagna *o città*",
@@ -118,6 +126,13 @@
    "Il vicolo di Percennesi"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-vigne",
+   "Vigneti nella campagna senese"
+  ],
+  "t": "Il Chianti *comincia da qui*"
+ },
  "chiusura": {
   "foto": "00",
   "t": "Prato *o piazza?*",

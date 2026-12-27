@@ -49,6 +49,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/nuoto",
+   "Una nuotata in piscina vista dall’alto"
+  ],
+  "t": "Lasciate *le ciabatte*",
+  "p": "In fondo a un chilometro di strada bianca, la piscina."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Da due *a sei persone*",
@@ -119,6 +127,13 @@
    "I tavolini in giardino"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/strada-bianca",
+   "Una strada bianca con i cipressi"
+  ],
+  "t": "Venti minuti *e siete ovunque*"
+ },
  "chiusura": {
   "foto": "15",
   "t": "Mettetevi *in ciabatte*",

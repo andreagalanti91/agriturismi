@@ -17,8 +17,8 @@
  ],
  "hero": {
   "foto": [
-   "luoghi/siena-g",
-   "Piazza del Campo a Siena"
+   "repertorio/siena-sera",
+   "Siena e la Torre del Mangia al crepuscolo"
   ],
   "t": "L’albergo *più antico di Siena*",
   "p": "Trenta camere in via Montanini, a duecento metri da Piazza del Campo. Nell’Ottocento era la Locanda delle Armi d’Inghilterra."
@@ -49,6 +49,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/ceri",
+   "Candele accese"
+  ],
+  "t": "A lume di candela, *nel 1820*",
+  "p": "Così la scrittrice Mariana Starke trovò la Locanda delle Armi d’Inghilterra. Scrisse che era il miglior albergo di Siena."
  },
  "alloggi": {
   "k": "Camere",
@@ -111,8 +119,15 @@
    "La vista dalle camere"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-mattina",
+   "Siena al mattino"
+  ],
+  "t": "Duecento metri *da Piazza del Campo*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-alba",
   "t": "Una notte *di storia*",
   "p": "Prenotate direttamente con noi."
  },

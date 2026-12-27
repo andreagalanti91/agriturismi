@@ -54,6 +54,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/siena-stelle",
+   "La cupola del Duomo di Siena dall’interno"
+  ],
+  "t": "Una cupola *piena di stelle*",
+  "p": "È quella del Duomo, vista da dentro. Dalla Suite 43 la vedete da fuori, senza alzarvi dal letto."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Quattro suite, *due livelli*",
@@ -127,8 +135,15 @@
    "Il salottino"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-domenico",
+   "La basilica di San Domenico a Siena"
+  ],
+  "t": "Il centro, *da via Garibaldi*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-duomo",
   "t": "Preferite la cupola *o i tetti?*",
   "p": "Diteci la data e vi proponiamo la suite."
  },

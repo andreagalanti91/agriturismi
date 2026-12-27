@@ -9,8 +9,8 @@
  "tipo": "Agriturismo biologico",
  "hero": {
   "foto": [
-   "12",
-   "Il soggiorno di Rinidia Bio con le travi bianche"
+   "video/pomodori",
+   "Pomodori appena raccolti"
   ],
   "t": "L’orto *è anche vostro*",
   "p": "Appartamenti biologici con piscina a sfioro, a San Rocco a Pilli, vicino a Siena."
@@ -41,6 +41,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/nuoto",
+   "Una nuotata in piscina vista dall’alto"
+  ],
+  "t": "Dopo l’orto, *l’acqua*",
+  "p": "La piscina a sfioro guarda la campagna senese."
  },
  "alloggi": {
   "k": "Appartamenti",
@@ -86,6 +94,10 @@
  },
  "galleria": [
   [
+   "12",
+   "Il soggiorno di Rinidia Bio con le travi bianche"
+  ],
+  [
    "24",
    "I fiori in finestra"
   ],
@@ -106,6 +118,13 @@
    "Un angolo soggiorno"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-campagna",
+   "Siena vista dalla campagna"
+  ],
+  "t": "Siena *e le Crete*"
+ },
  "chiusura": {
   "foto": "19",
   "t": "L’orto *è pronto*",

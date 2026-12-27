@@ -49,6 +49,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/impasto",
+   "Mani che lavorano l’impasto"
+  ],
+  "t": "La pasta *si tira a mano*",
+  "p": "Corsi di cucina in villa, e una lunga tavola per assaggiare."
+ },
  "alloggi": {
   "k": "Soggiorni",
   "t": "Due modi *di stare qui*",
@@ -116,6 +124,13 @@
    "Un soggiorno con camino"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/certaldo-vigne",
+   "Vigneti vicino a Certaldo"
+  ],
+  "t": "Tra Certaldo *e il Chianti*"
+ },
  "chiusura": {
   "foto": "10",
   "t": "Quando *venite?*",

@@ -52,6 +52,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/api",
+   "Un’ape su un fiore"
+  ],
+  "t": "Un giardino *per imparare*",
+  "p": "Nell’Ottocento le ragazze del convitto studiavano la botanica così: curando le piante."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Ampie *e ordinate*",
@@ -94,8 +102,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-tetti",
+   "Piazza del Campo e la Torre del Mangia dall’alto"
+  ],
+  "t": "Da Porta Romana *ai dipartimenti*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-mattina",
   "t": "Quanto *vi fermate?*",
   "p": "Una notte, un semestre: scriveteci."
  },

@@ -50,6 +50,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/cena",
+   "Una tavola apparecchiata davanti al fuoco"
+  ],
+  "t": "Zafferano, *a luci basse*",
+  "p": "Il ristorante è dentro l’agriturismo: si cena, poi bastano le scale."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Pietra, travi *e tende chiare*",
@@ -100,6 +108,13 @@
     "La vista che accompagna la strada di casa."
    ]
   ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/sg-vigna",
+   "San Gimignano vista da una vigna"
+  ],
+  "t": "Pescille, *con vista*"
  },
  "chiusura": {
   "foto": "07",

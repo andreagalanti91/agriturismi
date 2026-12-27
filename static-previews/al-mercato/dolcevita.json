@@ -11,7 +11,8 @@
  "hero": {
   "foto": [
    "01",
-   "La Torre del Mangia dalle finestre di Al Mercato"
+   "La Torre del Mangia dalle finestre di Al Mercato",
+   "36% 50%"
   ],
   "t": "La Torre del Mangia *alla finestra*",
   "p": "Un bed & breakfast in un palazzo del XII secolo, affacciato su Piazza del Mercato."
@@ -42,6 +43,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-sera",
+   "Siena e la Torre del Mangia al crepuscolo"
+  ],
+  "t": "Quando si accendono *le finestre*",
+  "p": "Piazza del Mercato si svuota e la Torre del Mangia resta lì, davanti ai vetri."
  },
  "alloggi": {
   "k": "Camere",
@@ -84,6 +93,13 @@
     "Per vicoli, senza autobus."
    ]
   ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-nuvole",
+   "Siena sotto un cielo di nuvole"
+  ],
+  "t": "Tutto comincia *in piazza*"
  },
  "chiusura": {
   "foto": "06",

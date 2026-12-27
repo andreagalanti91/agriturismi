@@ -50,22 +50,61 @@ LUOGHI = [
     ("firenze", "Firenze", 43.7731, 11.2560, "Città d'arte", "Gli Uffizi, il Duomo di Brunelleschi e Ponte Vecchio, comodi anche in giornata."),
 ]
 
+# Dove guardare quando la foto di repertorio viene tagliata: altezza del soggetto.
+FUOCO = {
+    "siena-campagna": 18, "sg-vigna": 18, "sg-fiori": 35, "siena-duomo": 20, "siena-alba": 28, "siena-lampione": 15,
+    "siena-torre": 20, "sg-cisterna": 25, "siena-sera": 28, "crete-alba": 80, "crete-blu": 60, "sg-tramonto": 28,
+    "siena-tetti": 25, "siena-verde": 38, "strada-bianca": 35, "sg-torri": 35,
+}
+# Lo stesso in orizzontale: conta sul telefono, dove di una foto larga resta un quarto.
+FUOCO_X = {
+    "brindisi": 11, "uva-nera": 77, "uva-bianca": 64, "vino": 80, "croissant": 22, "vassoio": 30, "camino": 36,
+    "cena": 63, "olive-piatto": 60, "pomodori": 37, "vigna": 7, "lavanda": 84, "tende": 45, "caffe": 60, "nuoto": 72,
+    "api": 39, "siena-sera": 27, "siena-tetti": 83, "siena-torre": 14, "siena-lampione": 46, "siena-mattina": 2,
+    "sg-notte": 34,
+}
+PANORAMICHE = {"sg-largo", "siena-largo", "siena-mattina", "siena-nuvole"}
+
 
 def rich(text):
     """Testo sicuro: *parola* diventa corsivo."""
-    return re.sub(r"\*(.+?)\*", r"<em>\1</em>", escape(text or "", quote=False))
+    # la punteggiatura subito dopo resta attaccata al corsivo, così non va a capo da sola
+    return re.sub(r"\*(.+?)\*([,.;:!?]?)", r"<em>\1\2</em>", escape(text or "", quote=False))
 
 
 def img(site, name):
-    if name.startswith("luoghi/"):
+    if name.startswith(("luoghi/", "repertorio/", "video/")):
+        if not (ROOT / "_assets/dolcevita" / f"{name}.webp").exists():
+            raise SystemExit(f"{site['id']}: manca _assets/dolcevita/{name}.webp")
         return f"{A}/{name}.webp"
     if not (ROOT / site["id"] / "img" / f"{name}.webp").exists():
         raise SystemExit(f"{site['id']}: manca img/{name}.webp")
     return f"img/{name}.webp"
 
 
+def focus(photo):
+    """object-position della foto: il terzo elemento, se c'è, altrimenti le tabelle qui sopra."""
+    name = photo[0].split("/")[-1]
+    if len(photo) > 2:
+        return f"object-position:{photo[2]}"
+    if not photo[0].startswith(("repertorio/", "video/")) or not (name in FUOCO or name in FUOCO_X):
+        return ""
+    return f"object-position:{FUOCO_X.get(name, 50)}% {FUOCO.get(name, 50)}%"
+
+
+def media(site, photo, eager=False):
+    """Una foto, oppure un video di repertorio se il nome comincia con video/.
+    Il video si scarica solo quando sta per comparire (script.js); prima, e per
+    chi ha chiesto meno animazioni, resta il suo primo fotogramma."""
+    src, alt = img(site, photo[0]), escape(photo[1])
+    style = f' style="{focus(photo)}"' if focus(photo) else ""
+    if photo[0].startswith("video/"):
+        return f'<video muted loop playsinline preload="none" poster="{src}" data-src="{src[:-5]}.mp4" aria-label="{alt}"{style}></video>'
+    return f'<img {"fetchpriority=" + chr(34) + "high" + chr(34) if eager else "loading=" + chr(34) + "lazy" + chr(34)} src="{src}" alt="{alt}"{style}>'
+
+
 def figure(site, photo):
-    return f'<figure><img loading="lazy" src="{img(site, photo[0])}" alt="{escape(photo[1])}"></figure>'
+    return f'<figure>{media(site, photo)}</figure>'
 
 
 def paragraphs(items):
@@ -103,29 +142,31 @@ def duo(site, block, reverse, anchor):
 
 def rail(site, block):
     n = len(block["items"])
+    wide = block.get("largo")  # foto larghe con una scritta sopra: il nome va sotto
     cards = ""
     for it in block["items"]:
+        name = f'<h3>{rich(it["nome"])}</h3>' if wide else f'<span class="house__name on-img">{rich(it["nome"])}</span>'
         cat = f'<span class="house__cat">{rich(it["cat"])}</span>' if it.get("cat") else ""
         specs = f'<div class="house__specs">{rich(it["specs"])}</div>' if it.get("specs") else ""
         cards += (
             f'<a class="house rv" href="#prenota" data-open="booking" aria-label="Richiedi {escape(it["nome"])}">'
             f'<div class="house__img"><img loading="lazy" src="{img(site, it["foto"])}" alt="{escape(it.get("alt") or it["nome"])}"><div class="shade"></div>'
-            f'{cat}<span class="house__name on-img">{rich(it["nome"])}</span></div>'
-            f'<div class="house__body">{specs}<p>{rich(it["p"])}</p><span class="tlink">Richiedi disponibilità →</span></div></a>'
+            f'{cat}{"" if wide else name}</div>'
+            f'<div class="house__body">{name if wide else ""}{specs}<p>{rich(it["p"])}</p><span class="tlink">Richiedi disponibilità →</span></div></a>'
         )
     return (
         f'<section id="alloggi" style="padding-top:0"><div class="wrap">'
-        f'{head(block["k"], block["t"], block.get("lead", ""), "rail" if n > 4 else "")}'
-        f'<div class="rail rail--n{min(n, 4)}" id="rail">{cards}</div></div></section>'
+        f'{head(block["k"], block["t"], block.get("lead", ""), "rail" if n > 4 and not wide else "")}'
+        f'<div class="rail rail--{"largo" if wide else f"n{min(n, 4)}"}" id="rail">{cards}</div></div></section>'
     )
 
 
 def feature(site, block):
     inset = block.get("inset")
-    side = f'<div class="feature__inset rv"><img loading="lazy" src="{img(site, inset[0])}" alt="{escape(inset[1])}"></div>' if inset else ""
+    side = f'<div class="feature__inset rv">{media(site, inset)}</div>' if inset else ""
     return (
         f'<section class="feature" id="evidenza" style="padding-top:0"><div class="feature__frame{"" if inset else " feature__frame--solo"}">'
-        f'<img loading="lazy" src="{img(site, block["foto"][0])}" alt="{escape(block["foto"][1])}"><div class="shade shade--side"></div>'
+        f'{media(site, block["foto"])}<div class="shade shade--side"></div>'
         f'<div class="feature__text on-img rv"><span class="eyebrow">{rich(block["k"])}</span><h2>{rich(block["t"])}</h2><p>{rich(block["p"])}</p>'
         f'<a href="#prenota" class="btn btn--arrow" data-open="booking">Chiedi disponibilità <i>→</i></a></div>{side}</div></section>'
     )
@@ -133,7 +174,7 @@ def feature(site, block):
 
 def about(site, block):
     return (
-        f'<section id="chi-siamo"><div class="wrap split"><figure class="rv"><img loading="lazy" src="{img(site, block["foto"][0])}" alt="{escape(block["foto"][1])}"></figure>'
+        f'<section id="chi-siamo"><div class="wrap split"><figure class="rv">{media(site, block["foto"])}</figure>'
         f'<div class="rv"><span class="eyebrow">{rich(block["k"])}</span><h2>{rich(block["t"])}</h2>{paragraphs(block["p"])}</div></div></section>'
     )
 
@@ -157,6 +198,15 @@ def gallery(site, photos):
     )
 
 
+def scene(site, block):
+    """Il quadro che si allarga a tutto schermo mentre si scorre."""
+    low = " scena--basso" if block["foto"][0] == "video/cavallo-nebbia" else ""  # il cavallo sta al centro
+    return (
+        f'<section class="scena{low}" id="scena"><div class="scena__pin"><div class="scena__frame">{media(site, block["foto"])}<div class="shade"></div>'
+        f'<div class="scena__text on-img"><h2 data-parole>{rich(block["t"])}</h2><p>{rich(block["p"])}</p></div></div></div></section>'
+    )
+
+
 def distance(lat, lng, place):
     x = math.radians(place[3] - lng) * math.cos(math.radians((place[2] + lat) / 2))
     y = math.radians(place[2] - lat)
@@ -174,10 +224,18 @@ def around(site):
         f'<div class="place__meta">{escape(p[4], quote=False)}</div><p>{escape(p[5], quote=False)}</p></article>'
         for d, p in ranked
     )
+    pano = site.get("panorama")
+    lead = "Borghi medievali, città d’arte e vigneti. Distanze indicative in linea d’aria."
+    if pano:
+        return (
+            f'<section class="pano" id="dintorni"><div class="pano__frame"><img loading="lazy" src="{img(site, pano["foto"][0])}" alt="{escape(pano["foto"][1])}" style="--w:{1.45 if pano["foto"][0].split("/")[-1] in PANORAMICHE else 1.2};{focus(pano["foto"])}"><div class="shade"></div>'
+            f'<div class="pano__text on-img rv"><span class="eyebrow">Dintorni</span><h2>{rich(pano["t"])}</h2><p>{lead}</p></div></div></section>'
+            f'<section class="places-sec places-sec--pano"><div class="wrap"><div class="places places--4">{cards}</div></div></section>'
+        )
     title = site.get("dintorni") or "Al centro della *Toscana più bella*"
     return (
         f'<section class="places-sec" id="dintorni"><div class="wrap">'
-        f'{head("Dintorni", title, "Borghi medievali, città d’arte e vigneti. Distanze indicative in linea d’aria.")}'
+        f'{head("Dintorni", title, lead)}'
         f'<div class="places places--4">{cards}</div></div></section>'
     )
 
@@ -193,6 +251,8 @@ def page(site):
 
     menu = [("#casa", site["casa"]["k"])]
     body_html = duo(site, site["casa"], False, "casa")
+    if site.get("scena"):
+        body_html += scene(site, site["scena"])
     if site.get("esperienza"):
         body_html += duo(site, site["esperienza"], True, "esperienza")
         menu.append(("#esperienza", site["esperienza"]["k"]))
@@ -235,8 +295,9 @@ def page(site):
         f'<a class="tlink" href="{escape(c["booking"])}" target="_blank" rel="noopener">Prenota online →</a>' if c.get("booking") else ""
     )
     opts = lambda a, b, s: "".join(f'<option{" selected" if i == s else ""}>{i}</option>' for i in range(a, b))
-    hero_photo = img(site, site["hero"]["foto"][0])
-    closing = img(site, site["chiusura"]["foto"])
+    closing = media(site, [site["chiusura"]["foto"], ""])
+    stock = re.search(r"dolcevita/(video|repertorio|luoghi/[a-z-]+-g)", body_html + closing + media(site, site["hero"]["foto"]))
+    credits = "Video e alcune foto sono di repertorio, a titolo di esempio: crediti" if stock else "Crediti foto dei dintorni"
     center = " hero--c" if site["hero"].get("centro") else ""
     return f"""<!doctype html>
 <html lang="it">
@@ -266,12 +327,12 @@ def page(site):
 </aside>
 <main id="main"><span id="top"></span>
 <section class="hero{center}" aria-label="Benvenuti"><div class="hero__frame">
-  <img src="{hero_photo}" alt="{escape(site["hero"]["foto"][1])}" fetchpriority="high"><div class="shade"></div>
-  <div class="hero__content on-img"><span class="eyebrow">{escape(full, quote=False)}</span><h1>{rich(site["hero"]["t"])}</h1>
+  {media(site, site["hero"]["foto"], True)}<div class="shade"></div>
+  <div class="hero__content on-img"><span class="eyebrow">{escape(full, quote=False)}</span><h1 data-parole>{rich(site["hero"]["t"])}</h1>
   <div class="hero__row"><p>{rich(site["hero"]["p"])}</p><a href="#prenota" class="btn btn--primary btn--ring" data-open="booking">Prenota</a></div></div>
 </div></section>
 {body_html}
-<section class="closing" id="contatti"><div class="closing__box"><img loading="lazy" src="{closing}" alt=""><div class="shade"></div>
+<section class="closing" id="contatti"><div class="closing__box">{closing}<div class="shade"></div>
   <div class="closing__inner on-img rv"><span class="eyebrow" style="justify-content:center">Prenota diretto</span>
   <h2 style="max-width:18ch;margin:0 auto">{rich(site["chiusura"]["t"])}</h2><p>{rich(site["chiusura"]["p"])}</p>
   <a href="#prenota" class="btn btn--primary btn--ring" data-open="booking">Richiedi disponibilità</a><div class="contatti">{buttons}</div></div></div></section>
@@ -280,7 +341,7 @@ def page(site):
   <div><div class="brand">{nome}</div><address>{address}</address></div>
   <div><h4>Contatti</h4><ul>{contact_list}</ul></div>
   <div><h4>Scopri</h4><ul>{foot_nav}</ul></div>{social}</div>
-  <div class="foot__bottom"><span>{legal}</span><span><a href="{A}/crediti.html">Crediti foto dei dintorni</a></span>
+  <div class="foot__bottom"><span>{legal}</span><span><a href="{A}/crediti.html">{credits}</a></span>
   <span class="nota">Anteprima dimostrativa di un nuovo sito, realizzata da Andrea Galanti. Non è il sito ufficiale della struttura.</span></div>
 </div></footer>
 <div class="float-cta"><a href="#prenota" class="btn btn--primary btn--ring" data-open="booking">Prenota</a></div>

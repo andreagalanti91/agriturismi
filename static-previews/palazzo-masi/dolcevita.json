@@ -48,6 +48,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/siena-stelle",
+   "La cupola del Duomo di Siena dall’interno"
+  ],
+  "t": "Vicinissimo, *questo cielo*",
+  "p": "È la cupola del Duomo, vista da dentro. Dal Casato ci si arriva a piedi."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Mobili d’epoca *e silenzio*",
@@ -115,8 +123,15 @@
    "Fiori in casa"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-alba",
+   "Il Duomo di Siena alle prime luci"
+  ],
+  "t": "Lungo *il Casato*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-sera",
   "t": "La città *sotto casa*",
   "p": "Scriveteci le date e la camera che preferite."
  },

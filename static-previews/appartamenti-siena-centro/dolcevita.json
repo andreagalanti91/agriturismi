@@ -10,8 +10,8 @@
  "cin": "IT052032C2EM5E95RO",
  "hero": {
   "foto": [
-   "luoghi/siena-g",
-   "Piazza del Campo a Siena"
+   "repertorio/siena-tetti",
+   "Piazza del Campo e la Torre del Mangia dall’alto"
   ],
   "t": "Soffitti affrescati, *Siena sotto casa*",
   "p": "Appartamenti in un palazzo signorile del Settecento, a pochi minuti da Piazza del Campo e dal Duomo."
@@ -42,6 +42,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-cupola",
+   "La cupola della Cappella Chigi nel Duomo di Siena"
+  ],
+  "t": "Alzate *gli occhi*",
+  "p": "In casa i soffitti affrescati, fuori quelli del Duomo: a Siena si cammina guardando in su."
  },
  "alloggi": {
   "k": "Appartamenti",
@@ -85,8 +93,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-mattina",
+   "Siena al mattino"
+  ],
+  "t": "Si va a piedi *dappertutto*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-sera",
   "t": "Le chiavi *di Siena*",
   "p": "Scriveteci le date e quante persone siete."
  },

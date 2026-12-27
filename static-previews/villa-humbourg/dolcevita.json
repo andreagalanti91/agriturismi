@@ -15,8 +15,8 @@
  ],
  "hero": {
   "foto": [
-   "luoghi/chianti-g",
-   "Le colline tra Certaldo e il Chianti"
+   "repertorio/ulivi-luce",
+   "Raggi di luce su un oliveto"
   ],
   "t": "Una villa, un giardino all’italiana, *un grande olio*",
   "p": "Due appartamenti al primo piano di una villa nobiliare sulle colline di Certaldo. Aperti da aprile a ottobre."
@@ -39,6 +39,14 @@
     "Il soggiorno con le travi dipinte"
    ]
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/frantoio",
+   "Olive al frantoio"
+  ],
+  "t": "Dall’oliva *alla bottiglia*",
+  "p": "L’extravergine IGP Toscano della villa, certificato e numerato."
  },
  "evidenza": {
   "k": "L’olio",
@@ -70,8 +78,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/certaldo-vigne",
+   "Vigneti vicino a Certaldo"
+  ],
+  "t": "Certaldo, *a sette chilometri*"
+ },
  "chiusura": {
-  "foto": "luoghi/chianti-g",
+  "foto": "repertorio/ulivi",
   "t": "Il giardino *è fiorito*",
   "p": "Scriveteci per le disponibilità da aprile a ottobre."
  },

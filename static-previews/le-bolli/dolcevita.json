@@ -52,6 +52,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/brindisi",
+   "Un brindisi con vino rosso"
+  ],
+  "t": "Alzate *i calici*",
+  "p": "Oltre centoventi posti tra la sala e la terrazza, e la villa tutta per voi."
+ },
  "alloggi": {
   "k": "Spazi",
   "t": "Una casa *per tutti*",
@@ -130,6 +138,13 @@
    "Il giardino dalla loggia"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/crete-rosa",
+   "Colline toscane all’alba"
+  ],
+  "t": "Radicondoli, *poi la festa*"
+ },
  "chiusura": {
   "foto": "14",
   "t": "Raccontateci *il vostro giorno*",

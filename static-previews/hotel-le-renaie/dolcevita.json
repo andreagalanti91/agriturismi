@@ -15,8 +15,8 @@
  ],
  "hero": {
   "foto": [
-   "04",
-   "La piscina fiorita dell’Hotel Le Renaie"
+   "repertorio/sg-autunno",
+   "San Gimignano oltre i campi"
   ],
   "t": "Ortensie, limoni *e un pellegrino ogni tanto*",
   "p": "Hotel con piscina e ristorante a Pancole, sulla Via Francigena, a 5 km da San Gimignano."
@@ -35,18 +35,22 @@
   ],
   "foto": [
    [
-    "16",
-    "L’hotel tra i fiori"
-   ],
-   [
-    "03",
-    "Il portico"
+    "04",
+    "La piscina fiorita dell’Hotel Le Renaie"
    ]
   ],
   "cta": [
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/cena",
+   "Una tavola apparecchiata davanti al fuoco"
+  ],
+  "t": "Da Leonetto *si apparecchia*",
+  "p": "Una tradizione di famiglia, con la terrazza."
  },
  "alloggi": {
   "k": "Camere",
@@ -89,6 +93,23 @@
     "Tra Gambassi e San Gimignano."
    ]
   ]
+ },
+ "galleria": [
+  [
+   "16",
+   "L’hotel tra i fiori"
+  ],
+  [
+   "03",
+   "Il portico"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-campagna",
+   "La campagna intorno a San Gimignano"
+  ],
+  "t": "Pancole, *sulla Francigena*"
  },
  "chiusura": {
   "foto": "00",

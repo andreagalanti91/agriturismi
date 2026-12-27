@@ -49,6 +49,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "video/brindisi",
+   "Un brindisi con vino rosso"
+  ],
+  "t": "Ottocento anni *in un brindisi*",
+  "p": "Trenta ettari di vigneto raccolti a mano. Il resto è pazienza."
+ },
  "evidenza": {
   "k": "I vini",
   "t": "Tradizione *e tecnica*",
@@ -101,6 +109,13 @@
    "La botte"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-nebbia",
+   "Nebbia di settembre sulle colline toscane"
+  ],
+  "t": "Da Castellina *alla Ferrozzola*"
+ },
  "chiusura": {
   "foto": "00",
   "t": "Vi aspettiamo *in cantina*",

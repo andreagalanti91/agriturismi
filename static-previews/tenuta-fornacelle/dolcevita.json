@@ -50,6 +50,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/uva-bianca",
+   "Grappoli di uva bianca al sole"
+  ],
+  "t": "Vernaccia, *raccolta a mano*",
+  "p": "A settembre la tenuta si sveglia presto."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "La Rosa *e la Casina*",
@@ -118,6 +126,13 @@
    "Il tramonto"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-vigna",
+   "San Gimignano vista da una vigna"
+  ],
+  "t": "San Gimignano, *tra i filari*"
+ },
  "chiusura": {
   "foto": "25",
   "t": "Un calice *a bordo piscina*",

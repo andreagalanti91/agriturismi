@@ -49,6 +49,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/lavanda",
+   "Lavanda mossa dal vento"
+  ],
+  "t": "Tra i filari *di lavanda*",
+  "p": "Qui si cammina, si respira, si nuota. In quest’ordine o in un altro."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Case *con un nome*",
@@ -133,6 +141,13 @@
    "Un tavolo nel borgo"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/colline",
+   "Colline toscane"
+  ],
+  "t": "Dal borgo *ai borghi*"
+ },
  "chiusura": {
   "foto": "12",
   "t": "Trovate il vostro *angolo di verde*",

@@ -275,3 +275,41 @@ body.locked .float-cta{transform:translateY(170%)}
 .hero--c .hero__row{align-items:stretch}.feature__frame--solo{min-height:560px}.nota{padding-bottom:8px}}
 .gal--4 figure:nth-child(n){grid-column:span 6}
 @media (max-width:767px){.gal--5 figure:last-child,.gal--3 figure:last-child{grid-column:1/-1;aspect-ratio:16/10}}
+
+/* ------- Scene: video, quadro che si allarga, panorama che scorre ------- */
+video{display:block;width:100%;height:100%;object-fit:cover}
+.hero__frame>video,.feature__frame>video,.closing__box>video{position:absolute;inset:0}
+.parola{display:inline-block;will-change:opacity,transform}
+.hero .parola{animation:parola 1.1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.15s + var(--i)*.07s)}
+@keyframes parola{from{opacity:0;transform:translateY(.45em);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.scena{padding:0;height:210svh}
+.scena__pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.scena__frame{position:absolute;inset:0;overflow:hidden;clip-path:inset(calc((1 - var(--k,1))*20%) calc((1 - var(--k,1))*27%) round calc((1 - var(--k,1))*36px + 2px))}
+.scena__frame>img,.scena__frame>video{position:absolute;inset:0;transform:scale(calc(1.18 - var(--k,1)*.18))}
+.scena__frame .shade{background:linear-gradient(180deg,rgba(var(--velo),.34) 0%,rgba(var(--velo),.3) 45%,rgba(var(--velo),.68) 100%)}
+.scena__text{position:absolute;z-index:2;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px clamp(24px,6vw,90px)}
+.scena__text h2{font-size:clamp(42px,7vw,108px);max-width:15ch;line-height:1.02}
+.scena__text p{max-width:44ch;margin-top:26px;font-size:clamp(16px,1.3vw,19px);opacity:var(--q,1);transform:translateY(calc((1 - var(--q,1))*20px))}
+.scena .parola{opacity:clamp(.0,calc((var(--r,99) - var(--i))*1),1);transform:translateY(calc((1 - clamp(0,calc(var(--r,99) - var(--i)),1))*.4em))}
+.scena+section{padding-top:clamp(80px,10vw,150px)!important}
+.pano{padding:clamp(20px,3vw,40px) 12px 0}
+.pano__frame{position:relative;height:min(86svh,860px);min-height:520px;overflow:hidden;border-radius:var(--radius)}
+.pano__frame>img{position:absolute;inset:0 auto 0 0;height:100%;width:calc(var(--w)*100%);max-width:none;transform:translate3d(calc(var(--k,.5)*(100%/var(--w) - 100%)),0,0)}
+.pano__text{position:absolute;z-index:2;inset:auto clamp(20px,4vw,60px) clamp(28px,4vw,56px)}
+.pano__text h2{font-size:clamp(38px,5.6vw,84px);max-width:16ch}.pano__text p{max-width:46ch;margin-top:20px;font-size:17px}
+.places-sec--pano{background:none;padding-top:clamp(40px,5vw,72px)}
+.duo figure>img,.split figure>img,.feature__frame>img,.closing__box>img{transform:translateY(calc((.5 - var(--p,.5))*7%)) scale(1.08)}
+@media (max-width:767px){
+  .scena{height:185svh}.scena__frame{clip-path:inset(calc((1 - var(--k,1))*22%) calc((1 - var(--k,1))*9%) round calc((1 - var(--k,1))*28px + 2px))}
+  .pano{padding-inline:8px}.pano__frame{height:74svh}.pano__frame>img{--w:2.5!important}
+}
+@media (prefers-reduced-motion:reduce){.scena{height:100svh}.parola{opacity:1!important;transform:none!important}.pano__frame>img,.duo figure>img,.split figure>img,.feature__frame>img,.closing__box>img{transform:none}.pano__frame>img{width:100%}}
+.rail--largo{grid-auto-flow:row;grid-template-columns:1fr 1fr;gap:48px 24px}.rail--largo .house__img{aspect-ratio:600/283}.rail--largo .shade{display:none}
+@media (max-width:767px){.rail--largo{grid-template-columns:1fr;margin-inline:0;padding-inline:0}}
+.scena__frame .shade{background:radial-gradient(ellipse at 50% 52%,rgba(var(--velo),.5) 0%,rgba(var(--velo),.28) 55%,rgba(var(--velo),.42) 100%)}
+.gal figure:last-child:nth-child(5n+1),.gal figure:last-child:nth-child(5n+3){grid-column:1/-1;aspect-ratio:21/9}
+@media (max-width:767px){.gal figure:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/10}}
+.hero .shade,.pano__frame .shade{background:radial-gradient(ellipse 75% 85% at 12% 88%,rgba(var(--velo),.55) 0%,rgba(var(--velo),0) 100%),linear-gradient(180deg,rgba(var(--velo),.4) 0%,rgba(var(--velo),.04) 26%,rgba(var(--velo),.1) 52%,rgba(var(--velo),.74) 100%)}
+.scena--basso .scena__text{justify-content:flex-end}
+.scena__text p{text-shadow:0 1px 14px rgba(var(--velo),.6)}
+.scena__text h2{text-shadow:0 2px 30px rgba(var(--velo),.45)}

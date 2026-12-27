@@ -53,6 +53,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/camino",
+   "Il fuoco in un camino"
+  ],
+  "t": "Il camino *di Monna Lisa*",
+  "p": "È l’appartamento al primo piano: due camere, una sala da pranzo e il fuoco in soggiorno."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Monna Lisa *e Leonardo*",
@@ -116,6 +124,13 @@
    "La piscina dall’alto"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-volpaia",
+   "Il borgo di Volpaia, nel Chianti"
+  ],
+  "t": "Le terre *dei Gherardini*"
+ },
  "chiusura": {
   "foto": "05",
   "t": "Vi aspettiamo *in collina*",

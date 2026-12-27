@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/prato",
+   "Un prato fiorito tra gli alberi"
+  ],
+  "t": "Dietro il Palazzo, *il verde*",
+  "p": "La valle dell’Orto dei Pecci comincia davanti alle finestre."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Semplici, *luminose, curate*",
@@ -103,6 +111,13 @@
    "Il Palazzo Pubblico"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-torre",
+   "La Torre del Mangia sopra i tetti"
+  ],
+  "t": "Piazza del Campo *è di là*"
+ },
  "chiusura": {
   "foto": "18",
   "t": "Contattateci *e risparmiate*",

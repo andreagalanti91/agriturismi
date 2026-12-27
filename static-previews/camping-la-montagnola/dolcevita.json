@@ -9,8 +9,8 @@
  "tipo": "Campeggio",
  "hero": {
   "foto": [
-   "luoghi/chianti-g",
-   "Le colline verdi della provincia di Siena"
+   "video/tenda",
+   "Una tenda sotto gli alberi"
   ],
   "t": "Il bosco *prima di Siena*",
   "p": "Un campeggio sotto le querce secolari di Sovicille, con bar, market e sentieri che partono da qui."
@@ -26,7 +26,25 @@
    "Bar con colazioni e snack",
    "Market con i beni essenziali",
    "Percorsi per famiglie e per biker"
+  ],
+  "foto": [
+   [
+    "video/prato",
+    "Un prato fiorito tra gli alberi"
+   ],
+   [
+    "video/fiori",
+    "Fiori di campo"
+   ]
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/foglie",
+   "La chioma di un grande albero"
+  ],
+  "t": "Ascoltate *il bosco*",
+  "p": "Querce secolari, silenzio, e qualcuno che canta tra i rami."
  },
  "servizi": {
   "k": "Sentieri",
@@ -49,8 +67,15 @@
    ]
   ]
  },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-campagna",
+   "Siena vista dalla campagna"
+  ],
+  "t": "Siena, *dopo il bosco*"
+ },
  "chiusura": {
-  "foto": "luoghi/chianti-g",
+  "foto": "video/fuoco",
   "t": "C’è ombra *per tutti*",
   "p": "Diteci se venite in tenda, in camper o in furgone."
  },

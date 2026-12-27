@@ -50,6 +50,14 @@
    ]
   ]
  },
+ "scena": {
+  "foto": [
+   "video/frantoio",
+   "Olive al frantoio"
+  ],
+  "t": "Raccolte *e frante*",
+  "p": "Vino, olio e salumi di cinghiale: tre mestieri sullo stesso tagliere."
+ },
  "evidenza": {
   "k": "La bottega",
   "t": "Portateli *a casa*",
@@ -102,6 +110,13 @@
    "Un tagliere"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-ulivi",
+   "Ulivi davanti a San Gimignano"
+  ],
+  "t": "Appena fuori *San Gimignano*"
+ },
  "chiusura": {
   "foto": "03",
   "t": "Passate *a trovarci*",

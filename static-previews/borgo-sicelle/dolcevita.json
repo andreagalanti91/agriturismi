@@ -17,8 +17,8 @@
  ],
  "hero": {
   "foto": [
-   "14",
-   "I fiori e le case in pietra di Borgo Sicelle"
+   "repertorio/chianti-colline",
+   "Cipressi e vigne sulle colline del Chianti"
   ],
   "t": "Una volta *si passava il confine*",
   "p": "Un borgo di pietra tra Firenze e Siena: appartamenti e piscina riscaldata nel Chianti."
@@ -49,6 +49,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/uva-nera",
+   "Grappoli di uva nera"
+  ],
+  "t": "La strada *tra i filari*",
+  "p": "Firenze da una parte, Siena dall’altra. In mezzo, il Chianti."
  },
  "alloggi": {
   "k": "Appartamenti",
@@ -117,6 +125,13 @@
    "Cucina e finestra ad arco"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-alba",
+   "Vigneti toscani all’alba"
+  ],
+  "t": "Il confine *è un bel posto*"
+ },
  "chiusura": {
   "foto": "14",
   "t": "Quanti siete *a tavola?*",

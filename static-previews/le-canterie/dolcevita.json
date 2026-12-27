@@ -53,6 +53,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/pane",
+   "Una pagnotta tagliata a mano"
+  ],
+  "t": "Qui si cuoceva *il pane*",
+  "p": "Lo spazio del forno è ancora quello. E a fare il pane si impara insieme."
+ },
  "alloggi": {
   "k": "Alloggi",
   "t": "Ogni stanza *aveva un mestiere*",
@@ -147,6 +155,13 @@
    "Il gatto di casa"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/crete-alba",
+   "L’alba sulle Crete Senesi"
+  ],
+  "t": "Radicondoli, *senza fretta*"
+ },
  "chiusura": {
   "foto": "06",
   "t": "Rallentate *a Radicondoli*",

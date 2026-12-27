@@ -53,6 +53,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/vigna",
+   "Uva che matura tra le foglie"
+  ],
+  "t": "Tre generazioni, *una vigna*",
+  "p": "Il Chianti Colli Senesi della famiglia Stasi nasce intorno alla casa."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Serra, Oliveta, *Boschetto*",
@@ -121,6 +129,13 @@
    "Una casa nel verde"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-verde",
+   "Siena oltre i campi verdi"
+  ],
+  "t": "A tre chilometri *dal centro*"
+ },
  "chiusura": {
   "foto": "03",
   "t": "Tre motivi *per scriverci*",

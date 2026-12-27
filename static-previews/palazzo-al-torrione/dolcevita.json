@@ -15,8 +15,8 @@
  ],
  "hero": {
   "foto": [
-   "luoghi/san-gimignano-g",
-   "San Gimignano e le sue torri"
+   "repertorio/sg-cisterna",
+   "Le torri e i tetti di San Gimignano"
   ],
   "t": "Dentro le mura, *a due passi* da Porta San Giovanni",
   "p": "Due case nel centro di San Gimignano, con stanze colorate, travi antiche e una sala colazioni panoramica."
@@ -47,6 +47,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/sg-notte",
+   "Le torri di San Gimignano di notte"
+  ],
+  "t": "Quando si accendono *le torri*",
+  "p": "I pullman sono ripartiti. Restano i vicoli, la pietra e chi dorme qui."
  },
  "alloggi": {
   "k": "Camere",
@@ -122,8 +130,15 @@
    "Camera con divano"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-tramonto",
+   "San Gimignano al tramonto"
+  ],
+  "t": "Da Porta San Giovanni *in poi*"
+ },
  "chiusura": {
-  "foto": "luoghi/san-gimignano-g",
+  "foto": "repertorio/sg-oro",
   "t": "Una notte *tra le torri*",
   "p": "Quando i pullman ripartono, San Gimignano torna silenziosa. È il momento più bello per esserci."
  },

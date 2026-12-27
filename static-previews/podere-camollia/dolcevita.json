@@ -48,6 +48,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/uva-nera",
+   "Grappoli di uva nera"
+  ],
+  "t": "Le cassette rosse *di settembre*",
+  "p": "La vendemmia passa davanti alla porta: il vigneto è di famiglia."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Semplici, *luminosi, completi*",
@@ -126,6 +134,13 @@
    "I girasoli"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-vigne",
+   "Vigneti nella campagna senese"
+  ],
+  "t": "Sei chilometri *di colline*"
+ },
  "chiusura": {
   "foto": "01",
   "t": "Trovate *il vostro angolo*",

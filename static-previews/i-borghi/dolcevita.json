@@ -17,8 +17,8 @@
  ],
  "hero": {
   "foto": [
-   "09",
-   "I cipressi e la piscina de I Borghi"
+   "repertorio/sg-alba",
+   "L’alba dai tetti di San Gimignano"
   ],
   "t": "Sulla cima *di Pancole*",
   "p": "Appartamenti con piscina panoramica in un borgo che fu dei conti Carolingi, vicino a San Gimignano."
@@ -49,6 +49,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/prato",
+   "Un prato fiorito tra gli alberi"
+  ],
+  "t": "La campagna *com’è sempre stata*",
+  "p": "Viti, ulivi, prati e grano intorno alla collina di Pancole."
  },
  "alloggi": {
   "k": "Appartamenti",
@@ -100,6 +108,10 @@
  },
  "galleria": [
   [
+   "09",
+   "I cipressi e la piscina de I Borghi"
+  ],
+  [
    "11",
    "La piscina"
   ],
@@ -120,6 +132,13 @@
    "La porta sul giardino"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-oro",
+   "Le torri di San Gimignano nella luce del tramonto"
+  ],
+  "t": "San Gimignano, *quando è tardi*"
+ },
  "chiusura": {
   "foto": "20",
   "t": "La collina *è vostra*",

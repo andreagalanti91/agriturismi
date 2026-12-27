@@ -42,6 +42,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/nuoto",
+   "Una nuotata in piscina vista dall’alto"
+  ],
+  "t": "Venti metri *tutti vostri*",
+  "p": "La piscina è a sfioro, con il sale."
+ },
  "alloggi": {
   "k": "Gli interni",
   "t": "Dieci persone, *comode*",
@@ -107,6 +115,13 @@
    "Un angolo del salotto"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-oro",
+   "Le torri di San Gimignano nella luce del tramonto"
+  ],
+  "t": "Quattro ettari *di ulivi e vigne*"
+ },
  "chiusura": {
   "foto": "14",
   "t": "La villa intera, *una sola chiave*",

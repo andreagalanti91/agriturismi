@@ -50,6 +50,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/cavallo-nebbia",
+   "Cavalli al pascolo nella nebbia"
+  ],
+  "t": "Prima di tutto, *i cavalli*",
+  "p": "Il barbero è il cavallo del Palio. Qui ogni camera porta il nome di uno di loro."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Sette nomi *da corsa*",
@@ -119,6 +127,13 @@
    "I dolci"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-sera",
+   "Siena e la Torre del Mangia al crepuscolo"
+  ],
+  "t": "Il Campo *è a pochi passi*"
+ },
  "chiusura": {
   "foto": "07",
   "t": "Al canape *manca il vostro nome*",

@@ -52,6 +52,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/api",
+   "Un’ape su un fiore"
+  ],
+  "t": "In giardino *c’è traffico*",
+  "p": "Lavanda, viole e tavolini. E la Fortezza Medicea proprio davanti."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Eleganti *senza sforzo*",
@@ -129,6 +137,13 @@
    "Siena"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-domenico",
+   "La basilica di San Domenico a Siena"
+  ],
+  "t": "Lungo la Fortezza, *poi il centro*"
+ },
  "chiusura": {
   "foto": "08",
   "t": "Un caffè *in giardino?*",

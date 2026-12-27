@@ -49,6 +49,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/impasto",
+   "Mani che lavorano l’impasto"
+  ],
+  "t": "Uova, farina *e pazienza*",
+  "p": "La pasta si impara al tavolo grande, con i prodotti della fattoria."
+ },
  "alloggi": {
   "k": "Camere",
   "t": "Una stanza *in fattoria*",
@@ -130,6 +138,13 @@
    "L’uva appena raccolta"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-largo",
+   "Panorama di San Gimignano"
+  ],
+  "t": "Cento ettari *davanti alle torri*"
+ },
  "chiusura": {
   "foto": "03",
   "t": "Venite *a tavola*",

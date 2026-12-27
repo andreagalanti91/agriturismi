@@ -19,8 +19,8 @@
  ],
  "hero": {
   "foto": [
-   "luoghi/chianti-g",
-   "Le colline tra Certaldo e il Chianti"
+   "repertorio/certaldo-vigne",
+   "Vigneti vicino a Certaldo"
   ],
   "t": "Una villa, quattro casali, *un orto vero*",
   "p": "Camere e appartamenti in una tenuta di Certaldo che porta in tavola il proprio olio, il vino e le verdure."
@@ -51,6 +51,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/pomodori",
+   "Pomodori appena raccolti"
+  ],
+  "t": "Quello che cresce *si cucina*",
+  "p": "Olio, vino e verdure della tenuta arrivano al ristorante, al bar e nello shop."
  },
  "alloggi": {
   "k": "Alloggi",
@@ -126,8 +134,15 @@
    "Il camino"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/ulivi-luce",
+   "Raggi di luce su un oliveto"
+  ],
+  "t": "Una distesa *di ulivi*"
+ },
  "chiusura": {
-  "foto": "luoghi/chianti-g",
+  "foto": "repertorio/chianti-nebbia",
   "t": "La tenuta *vi aspetta*",
   "p": "Camera, appartamento o evento: scriveteci e vi rispondiamo con una proposta."
  },

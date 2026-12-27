@@ -50,6 +50,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/gnocchi",
+   "Un piatto di gnocchi servito in tavola"
+  ],
+  "t": "Prima si cucina, *poi si mangia*",
+  "p": "Corsi, ristorante e vino di casa: si parte dal grembiule."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Il Granaio *e la Casa Vecchia*",
@@ -127,6 +135,13 @@
    "La piscina la sera"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/ulivi-luce",
+   "Raggi di luce su un oliveto"
+  ],
+  "t": "Da Gambassi *si vede lontano*"
+ },
  "chiusura": {
   "foto": "17",
   "t": "Affamati *di Toscana?*",

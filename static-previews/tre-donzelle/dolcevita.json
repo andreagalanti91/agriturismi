@@ -11,7 +11,8 @@
  "hero": {
   "foto": [
    "08",
-   "Piazza del Campo a Siena"
+   "Piazza del Campo a Siena",
+   "30% 50%"
   ],
   "t": "Due passi *e siete in piazza*",
   "p": "Un albergo storico e familiare accanto a Piazza del Campo, dal prezzo onesto."
@@ -42,6 +43,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-notte",
+   "I tetti di Siena di notte"
+  ],
+  "t": "Rientrate *quando volete*",
+  "p": "Il portiere c’è ventiquattro ore su ventiquattro, e la piazza è lì accanto."
  },
  "alloggi": {
   "k": "Camere",
@@ -112,6 +121,13 @@
    "La Torre del Mangia"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-tetti",
+   "Piazza del Campo e la Torre del Mangia dall’alto"
+  ],
+  "t": "Due passi, *poi il Campo*"
+ },
  "chiusura": {
   "foto": "06",
   "t": "Le donzelle *vi aspettano*",

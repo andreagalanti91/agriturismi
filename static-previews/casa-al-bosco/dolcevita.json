@@ -16,8 +16,8 @@
  ],
  "hero": {
   "foto": [
-   "15",
-   "La casa colonica di Casa al Bosco"
+   "video/nebbia",
+   "Nebbia sopra un bosco"
   ],
   "t": "In cima alla collina, *lontano da tutto*",
   "p": "Quattro appartamenti in una casa colonica di fine Ottocento, con piscina e ristorante, nella campagna di Volterra."
@@ -48,6 +48,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/gnocchi",
+   "Un piatto di gnocchi servito in tavola"
+  ],
+  "t": "La cucina *è quassù*",
+  "p": "Il ristorante fa piatti toscani, e per tornare a casa non serve l’auto."
  },
  "alloggi": {
   "k": "Appartamenti",
@@ -102,6 +110,10 @@
  },
  "galleria": [
   [
+   "15",
+   "La casa colonica di Casa al Bosco"
+  ],
+  [
    "12",
    "Gli ombrelloni"
   ],
@@ -122,6 +134,13 @@
    "Le piante sulla facciata"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/crete-rosa",
+   "Colline toscane all’alba"
+  ],
+  "t": "Volterra, *poi l’orizzonte*"
+ },
  "chiusura": {
   "foto": "18",
   "t": "Salite *in collina*",

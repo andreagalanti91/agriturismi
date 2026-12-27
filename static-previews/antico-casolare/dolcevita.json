@@ -10,8 +10,8 @@
  "piva": "01329140527",
  "hero": {
   "foto": [
-   "luoghi/san-gimignano-g",
-   "San Gimignano vista dalla campagna"
+   "repertorio/sg-fiori",
+   "San Gimignano tra i rami in fiore"
   ],
   "t": "Le torri *dal tavolo della colazione*",
   "p": "Tre camere con ingresso indipendente in un casolare in pietra, a Casanera."
@@ -42,6 +42,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/vassoio",
+   "Un vassoio della colazione"
+  ],
+  "t": "La colazione *arriva in giardino*",
+  "p": "È inclusa, e il tavolo migliore è quello con le torri davanti."
  },
  "alloggi": {
   "k": "Camere",
@@ -107,6 +115,13 @@
    "Il casolare"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-largo",
+   "Panorama di San Gimignano"
+  ],
+  "t": "Le torri, *poi tutto il resto*"
+ },
  "chiusura": {
   "foto": "07",
   "t": "Un tavolo *in giardino*",

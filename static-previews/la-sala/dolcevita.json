@@ -42,6 +42,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "video/frantoio",
+   "Olive al frantoio"
+  ],
+  "t": "Diciotto ettari, *un solo olio*",
+  "p": "L’extravergine nasce dagli ulivi intorno alla casa, a 550 metri."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Cinque case, *cinque caratteri*",
@@ -132,6 +140,13 @@
    "Una cucina"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-alba",
+   "Vigneti toscani all’alba"
+  ],
+  "t": "Greve, Firenze *e ritorno*"
+ },
  "chiusura": {
   "foto": "00",
   "t": "Una settimana *in collina*?",

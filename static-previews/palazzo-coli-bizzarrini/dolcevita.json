@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/siena-cupola",
+   "La cupola della Cappella Chigi nel Duomo di Siena"
+  ],
+  "t": "Siena *dipinge i soffitti*",
+  "p": "Quelli del Duomo e, più in piccolo, quelli sopra il vostro letto."
+ },
  "alloggi": {
   "k": "Suite",
   "t": "Pietre preziose *e grottesche*",
@@ -123,6 +131,13 @@
    "Un dettaglio dei tessuti"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-domenico",
+   "La basilica di San Domenico a Siena"
+  ],
+  "t": "A due passi *dal Campo*"
+ },
  "chiusura": {
   "foto": "15",
   "t": "Quale suite *vi somiglia?*",

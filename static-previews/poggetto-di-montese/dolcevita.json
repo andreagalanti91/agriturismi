@@ -43,6 +43,14 @@
    "#alloggi"
   ]
  },
+ "scena": {
+  "foto": [
+   "repertorio/sg-nebbia",
+   "Colline nella nebbia intorno a San Gimignano"
+  ],
+  "t": "In autunno *le torri galleggiano*",
+  "p": "Rosa all’alba, nere al tramonto, sospese sulla nebbia."
+ },
  "alloggi": {
   "k": "Appartamenti",
   "t": "Le Papere *e Le Rondini*",
@@ -106,6 +114,13 @@
    "Il prato"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-tramonto",
+   "San Gimignano al tramonto"
+  ],
+  "t": "Da Cellole *alle torri*"
+ },
  "chiusura": {
   "foto": "05",
   "t": "La vista *è compresa*",

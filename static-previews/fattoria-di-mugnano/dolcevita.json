@@ -10,8 +10,8 @@
  "piva": "01073250522",
  "hero": {
   "foto": [
-   "06",
-   "Le querce secolari del parco di Mugnano"
+   "video/foglie",
+   "La chioma di un grande albero"
   ],
   "t": "All’ombra *delle querce secolari*",
   "p": "Un borgo del XII secolo, una villa fiorentina e i vigneti della fattoria, a Colle di Val d’Elsa."
@@ -42,6 +42,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/uva-nera",
+   "Grappoli di uva nera"
+  ],
+  "t": "Settembre *sa di mosto*",
+  "p": "I filari sono intorno al borgo, e il vino della fattoria nasce qui."
  },
  "alloggi": {
   "k": "Alloggi",
@@ -113,6 +121,13 @@
    "Una finestra antica"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/elsa",
+   "Le acque turchesi dell’Elsa a Colle di Val d’Elsa"
+  ],
+  "t": "L’Elsa *color turchese*"
+ },
  "chiusura": {
   "foto": "06",
   "t": "Prendete *posto all’ombra*",

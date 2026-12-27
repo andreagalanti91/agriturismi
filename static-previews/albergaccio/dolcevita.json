@@ -19,8 +19,8 @@
  ],
  "hero": {
   "foto": [
-   "luoghi/siena-g",
-   "Siena e la sua campagna"
+   "repertorio/siena-alba",
+   "Il Duomo di Siena alle prime luci"
   ],
   "t": "Le grate sono rimaste. *Voi siete liberi*.",
   "p": "Un carcere medievale del Duecento, oggi casa di una famiglia senese: camere e sei appartamenti a pochi minuti dal centro di Siena."
@@ -51,6 +51,14 @@
    "Scopri gli alloggi",
    "#alloggi"
   ]
+ },
+ "scena": {
+  "foto": [
+   "video/tende",
+   "Tende aperte sulla luce del mattino"
+  ],
+  "t": "Oggi *si apre dall’interno*",
+  "p": "Le grate ci sono ancora. Le finestre, però, le aprite voi."
  },
  "alloggi": {
   "k": "Alloggi",
@@ -129,8 +137,15 @@
    "I pomodori dell’orto"
   ]
  ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-mattina",
+   "Siena al mattino"
+  ],
+  "t": "Fuori le mura, *vicino a tutto*"
+ },
  "chiusura": {
-  "foto": "luoghi/siena-g",
+  "foto": "repertorio/siena-notte",
   "t": "Siena, *da vicino*",
   "p": "Scriveteci: prenotando con noi avete il prezzo migliore."
  },
