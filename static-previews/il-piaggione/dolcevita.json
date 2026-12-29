@@ -1,0 +1,114 @@
+{
+ "nome": "Il Piaggione di Serravalle",
+ "sigla": "P",
+ "comune": "Castelnuovo Berardenga",
+ "palette": "pietra",
+ "font": "cormorant",
+ "lat": 43.42637,
+ "lng": 11.338282,
+ "tipo": "Agriturismo",
+ "hero": {
+  "foto": [
+   "repertorio/chianti-nebbia",
+   "Il Chianti nella nebbia"
+  ],
+  "t": "Ritrovare *se stessi*",
+  "p": "Un podere sulla sommità del Chianti, a Vagliagli, con le sculture di Alberto Inglesi tra gli ulivi."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Una perla *sulla cima*",
+  "p": [
+   "L’ombra dei lecci, il verde degli ulivi e delle vigne, e un orizzonte che si perde nella campagna. Il Piaggione sta in cima, in silenzio.",
+   "Piccoli sentieri e gradini di pietra tagliano gli orti lungo il pendio e finiscono nel bosco. Passeggiando si incontrano le sculture di Alberto Inglesi."
+  ],
+  "punti": [
+   "Piscina e idromassaggio",
+   "Sauna e bagno turco",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "04",
+    "La piscina e il podere"
+   ],
+   [
+    "02",
+    "L’idromassaggio nella roccia"
+   ]
+  ],
+  "cta": [
+   "Dove dormire",
+   "#servizi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/nebbia",
+   "Nebbia tra le colline"
+  ],
+  "t": "Il silenzio *è compreso*",
+  "p": "La mattina la valle sale piano, e per un po’ non c’è altro."
+ },
+ "esperienza": {
+  "k": "Benessere",
+  "t": "La Loggia *di vetro*",
+  "p": [
+   "Tra gli appartamenti si apre la Loggia: vetrate, una vasca idromassaggio, la sauna a infrarossi. Scendendo le scale si arriva alle stanze dei massaggi e al bagno turco.",
+   "Fuori la piscina si butta sulla valle. Accanto, scavata nella roccia, un’altra vasca con un getto di acqua calda."
+  ],
+  "foto": [
+   [
+    "video/fuoco",
+    "Il fuoco acceso"
+   ]
+  ]
+ },
+ "servizi": {
+  "k": "Ospitalità",
+  "t": "Tre case, *un solo podere*",
+  "items": [
+   [
+    "Il primo appartamento",
+    "Quattro stanze",
+    "Ampio, nel corpo del podere."
+   ],
+   [
+    "Il secondo appartamento",
+    "Tre stanze",
+    "Con la stessa quiete."
+   ],
+   [
+    "La capanna",
+    "Due camere",
+    "Indipendente, per chi vuole stare per conto suo."
+   ],
+   [
+    "Intorno",
+    "Visite e degustazioni",
+    "Trekking, corsi di artigianato, visite guidate."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-alba",
+   "Alba sul Chianti"
+  ],
+  "t": "Vagliagli, *il Chianti alto*"
+ },
+ "chiusura": {
+  "foto": "repertorio/strada-bianca",
+  "t": "La strada bianca *finisce qui*",
+  "p": "Scriveteci e raccontateci che soggiorno cercate."
+ },
+ "contatti": {
+  "tel": "+39335399125",
+  "tel_testo": "+39 335 399125",
+  "email": "albertoinglesi@libero.it",
+  "indirizzo": [
+   "Serravalle, Vagliagli",
+   "53019 Castelnuovo Berardenga (SI)"
+  ]
+ }
+}

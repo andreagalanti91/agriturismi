@@ -1,0 +1,153 @@
+{
+ "nome": "La Tartaruga",
+ "sigla": "T",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "newsreader",
+ "lat": 43.334958,
+ "lng": 11.300586,
+ "tipo": "B&B",
+ "cin": "IT052032C2KQXL45JD",
+ "hero": {
+  "foto": [
+   "repertorio/siena-campagna",
+   "Siena vista dalla campagna"
+  ],
+  "t": "Siena, *con calma*",
+  "p": "Un appartamento di 115 m² con terrazza, a meno di 4 km da Piazza del Campo e con il parcheggio sotto casa."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Come una tartaruga, *con la casa addosso*",
+  "p": [
+   "Il centro di Siena in auto è un problema. Qui si parcheggia gratis, si sale in ascensore e si ha un appartamento intero: 115 metri quadrati, camere, soggiorno, cucina, terrazza.",
+   "È il posto giusto per una famiglia, o per chi si ferma più di due notti."
+  ],
+  "punti": [
+   "Parcheggio privato gratuito",
+   "Aria condizionata",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "03",
+    "La candela con la tartaruga"
+   ],
+   [
+    "39",
+    "Un fiasco di Chianti in cucina"
+   ]
+  ],
+  "cta": [
+   "Gli spazi",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-verde",
+   "Siena e il suo verde"
+  ],
+  "t": "Fuori dalle mura, *dentro Siena*",
+  "p": "Si va in centro quando si vuole, si torna dove si respira."
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "115 metri *per voi*",
+  "items": [
+   {
+    "nome": "La matrimoniale",
+    "foto": "15",
+    "specs": "Letto grande",
+    "p": "Un arazzo sopra il letto e il lampadario di casa."
+   },
+   {
+    "nome": "La camera azzurra",
+    "foto": "11",
+    "specs": "Letto singolo",
+    "p": "Con scrivania e TV."
+   },
+   {
+    "nome": "La camera rosa",
+    "foto": "10",
+    "specs": "Letto singolo",
+    "p": "Armadi grandi, perfetta per i ragazzi."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "37",
+    "specs": "Attrezzata · Terrazza",
+    "p": "Verde, con la porta finestra sulla terrazza."
+   },
+   {
+    "nome": "Il soggiorno",
+    "foto": "35",
+    "specs": "Con divano",
+    "p": "Maioliche, libri e una luce morbida."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Tutto *a portata di mano*",
+  "items": [
+   [
+    "Arrivo",
+    "Dalle 15 alle 18",
+    "Si riparte entro le 10."
+   ],
+   [
+    "Sotto casa",
+    "Minimarket e parrucchiere",
+    "Per la spesa non serve l’auto."
+   ],
+   [
+    "Bambini",
+    "Giochi da tavolo",
+    "E babysitter su richiesta."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "13",
+   "Il lampadario"
+  ],
+  [
+   "33",
+   "Il soggiorno"
+  ],
+  [
+   "04",
+   "La camera matrimoniale"
+  ],
+  [
+   "36",
+   "La cucina verde"
+  ],
+  [
+   "23",
+   "Il bagno"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-largo",
+   "Panorama di Siena"
+  ],
+  "t": "Il Campo *a quattro chilometri*"
+ },
+ "chiusura": {
+  "foto": "repertorio/siena-alba",
+  "t": "Senza *correre*",
+  "p": "Scriveteci le date e in quanti siete."
+ },
+ "contatti": {
+  "tel": "+393384845333",
+  "tel_testo": "+39 338 4845333",
+  "email": "homelatartuca@gmail.com",
+  "indirizzo": [
+   "53100 Siena"
+  ]
+ }
+}

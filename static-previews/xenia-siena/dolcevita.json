@@ -1,0 +1,96 @@
+{
+ "nome": "Xenia 1",
+ "sigla": "X",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "newsreader",
+ "lat": 43.32004,
+ "lng": 11.330107,
+ "tipo": "Affittacamere",
+ "hero": {
+  "foto": [
+   "repertorio/siena-domenico",
+   "La basilica di San Domenico a Siena"
+  ],
+  "t": "Una stanza *in Fontebranda*",
+  "p": "Camere in via Santa Caterina, nel centro storico di Siena, per chi studia e per chi viaggia."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Per una notte *o un semestre*",
+  "p": [
+   "In greco xenia è l’ospitalità verso chi viene da fuori. Siamo in via Santa Caterina, nel cuore del centro storico: si esce di casa e si è già a Siena.",
+   "Ospitiamo studenti e turisti. La cucina è di tutti, la sala con la televisione anche."
+  ],
+  "punti": [
+   "Centro storico",
+   "Cucina in comune",
+   "Lavatrice e Wi-Fi"
+  ],
+  "foto": [
+   [
+    "luoghi/siena-g",
+    "Siena"
+   ]
+  ],
+  "cta": [
+   "I servizi",
+   "#servizi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-mattina",
+   "Siena la mattina"
+  ],
+  "t": "La mattina *è tutta vostra*",
+  "p": "Prima dei gruppi, quando le strade suonano vuote."
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Vivere Siena, *non solo vederla*",
+  "items": [
+   [
+    "Cucina",
+    "In comune",
+    "Per farsi un piatto di pasta senza uscire."
+   ],
+   [
+    "Bucato",
+    "Lavatrice",
+    "Utile a chi resta più di qualche giorno."
+   ],
+   [
+    "Sala",
+    "TV e Wi-Fi",
+    "Un posto per studiare o per riposare."
+   ],
+   [
+    "Accesso",
+    "Senza ostacoli",
+    "La struttura indica l’accessibilità per persone con disabilità."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-largo",
+   "Panorama di Siena"
+  ],
+  "t": "Tra San Domenico *e il Duomo*"
+ },
+ "chiusura": {
+  "foto": "repertorio/siena-notte",
+  "t": "C’è una stanza *per voi*",
+  "p": "Diteci quanto vi fermate."
+ },
+ "contatti": {
+  "tel": "+390577286633",
+  "tel_testo": "0577 286633",
+  "email": "lnatulan@hotmail.com",
+  "indirizzo": [
+   "Via Santa Caterina 10",
+   "53100 Siena"
+  ]
+ }
+}

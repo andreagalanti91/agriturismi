@@ -1,0 +1,97 @@
+{
+ "nome": "Centro Tabor",
+ "sigla": "T",
+ "comune": "Colle di Val d’Elsa",
+ "palette": "pietra",
+ "font": "newsreader",
+ "lat": 43.422498,
+ "lng": 11.115992,
+ "tipo": "Casa per ferie",
+ "hero": {
+  "foto": [
+   "00",
+   "Il convento di San Francesco a Colle di Val d’Elsa"
+  ],
+  "t": "Otto secoli *di accoglienza*",
+  "p": "Una casa per pellegrini e gruppi nel convento di San Francesco, a 50 metri dalla Via Francigena."
+ },
+ "casa": {
+  "k": "Il convento",
+  "t": "Cominciò *nel 1229*",
+  "p": [
+   "Il beato Pietro Gargalini, francescano di Colle, ottenne nel 1229 il permesso di costruire qui un oratorio. Fu uno dei primi insediamenti francescani in Toscana.",
+   "Da allora il convento è stato ferito da un assedio, è diventato ospedale, caserma, seminario. Il restauro del 1992 ha riportato alla luce parte degli affreschi. Dal 2012 il Centro Tabor apre le porte ai pellegrini."
+  ],
+  "punti": [
+   "Sulla Via Francigena",
+   "Aperto tutto l’anno",
+   "Cani ammessi se gli altri ospiti sono d’accordo"
+  ],
+  "foto": [
+   [
+    "luoghi/colle-val-delsa-g",
+    "Colle di Val d’Elsa"
+   ]
+  ],
+  "cta": [
+   "L’accoglienza",
+   "#servizi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/albero",
+   "Un albero nel vento"
+  ],
+  "t": "Si cammina, *poi ci si ferma*",
+  "p": "Colle è una tappa della Francigena tra San Gimignano e Monteriggioni."
+ },
+ "servizi": {
+  "k": "Accoglienza",
+  "t": "Venti camere, *un tetto solo*",
+  "lead": "Fino a 73 posti d’estate e 48 d’inverno, in camere da due a cinque letti.",
+  "items": [
+   [
+    "Dormire",
+    "Camere e bagni",
+    "Dieci camere da cinque, una tripla, una quadrupla, otto doppie. Diciassette bagni."
+   ],
+   [
+    "Gruppi",
+    "Cucina in autogestione",
+    "Per gruppi di 30 persone, 3 € a testa per cena e colazione."
+   ],
+   [
+    "Prezzi",
+    "Da 13 a 20 €",
+    "A notte, secondo la camera e la stagione."
+   ],
+   [
+    "Compreso",
+    "Lenzuola e Wi-Fi",
+    "Anche acqua calda, stendini e un posto per le bici."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/elsa",
+   "La Val d’Elsa"
+  ],
+  "t": "Da San Gimignano *a Monteriggioni*"
+ },
+ "chiusura": {
+  "foto": "repertorio/strada-bianca",
+  "t": "La porta *è aperta*",
+  "p": "I gruppi da dieci persone in su devono prenotare. Per gli altri è consigliato."
+ },
+ "contatti": {
+  "tel": "+390577920040",
+  "tel_testo": "0577 920040",
+  "email": "tabor@arcidiocesi.siena.it",
+  "indirizzo": [
+   "Via San Francesco 4",
+   "53034 Colle di Val d’Elsa (SI)"
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "nome": "Podere Palazzolo",
+ "sigla": "P",
+ "comune": "Castellina in Chianti",
+ "palette": "terra",
+ "font": "playfair",
+ "lat": 43.46832,
+ "lng": 11.278553,
+ "tipo": "B&B",
+ "cin": "IT052005B45WDX5IHU",
+ "hero": {
+  "foto": [
+   "06",
+   "La corte in pietra di Podere Palazzolo"
+  ],
+  "t": "Il Chianti *in famiglia*",
+  "p": "Un podere in pietra a un chilometro da Castellina, con la piscina, il parco e la cucina di casa."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Pietra, fiori, *pazienza*",
+  "p": [
+   "Il restauro l’ha seguito mio padre, con rispetto per ogni sasso. Ai colori, agli arredi e ai fiori ha pensato la famiglia.",
+   "Ne è venuto fuori un posto dove si sta come da amici di lunga data: una corte lastricata, le pergole, il parco intorno."
+  ],
+  "punti": [
+   "Colazione compresa",
+   "Piscina, sauna e idromassaggio",
+   "A 1 km da Castellina"
+  ],
+  "foto": [
+   [
+    "05",
+    "Il tavolino davanti alla casa"
+   ],
+   [
+    "07",
+    "La scala in pietra"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "15",
+   "Il podere tra i boschi e le vigne del Chianti"
+  ],
+  "t": "Una casa *in mezzo al verde*",
+  "p": "Firenze da una parte, Siena dall’altra, a 15 chilometri."
+ },
+ "esperienza": {
+  "k": "La cucina",
+  "t": "Il cinghiale *di nonna Tilde*",
+  "p": [
+   "Abbiamo una piccola cucina, solo per i nostri ospiti. I salumi li prende Niccolò da Enrico, macellaio e cugino di mamma. I pecorini sono del senese, con miele e mostarde.",
+   "Poi le tagliatelle fatte in casa, il cinghiale alla chiantigiana di nonna Tilde e il peposo della zia, che la ricetta non la dà a nessuno. I dolci sono di Luciana. D’estate si cena in giardino."
+  ],
+  "punti": [
+   "Vino Chianti e Vernaccia",
+   "Spuntini durante il giorno",
+   "Vinsanto e cantucci"
+  ],
+  "foto": [
+   [
+    "16",
+    "Un aperitivo sotto la pergola"
+   ],
+   [
+    "21",
+    "I tavoli in giardino"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Camere *che profumano di casa*",
+  "lead": "Tutte con bagno privato e colazione compresa.",
+  "items": [
+   {
+    "nome": "Giardino",
+    "foto": "18",
+    "specs": "2 ospiti",
+    "p": "Un copriletto acceso e la finestra sul verde."
+   },
+   {
+    "nome": "Bellavista",
+    "foto": "19",
+    "specs": "2 ospiti",
+    "p": "Il letto in ferro battuto e la luce del pomeriggio."
+   },
+   {
+    "nome": "Romantica Deluxe",
+    "foto": "20",
+    "specs": "2 ospiti",
+    "p": "Rosa antico, travi, due poltroncine."
+   },
+   {
+    "nome": "Romantica Junior Suite",
+    "foto": "26",
+    "specs": "2 ospiti",
+    "p": "Il salotto con il camino."
+   },
+   {
+    "nome": "Romantica Suite",
+    "foto": "27",
+    "specs": "2 ospiti",
+    "p": "Il baldacchino e una grande vetrata sul terrazzo."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Bordo vasca, *vista Chianti*",
+  "p": "Lettini, ombrelloni e silenzio. Poi la sauna e l’idromassaggio.",
+  "foto": [
+   "00",
+   "La piscina del podere"
+  ],
+  "inset": [
+   "01",
+   "La seconda vista della piscina tra gli ulivi"
+  ]
+ },
+ "galleria": [
+  [
+   "13",
+   "La pergola"
+  ],
+  [
+   "14",
+   "I gerani e gli orci"
+  ],
+  [
+   "22",
+   "La panchina sulla valle"
+  ],
+  [
+   "29",
+   "Il baldacchino"
+  ],
+  [
+   "04",
+   "Una rosa in giardino"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-vigne",
+   "Vigne del Chianti"
+  ],
+  "t": "Castellina *e le sue vigne*"
+ },
+ "chiusura": {
+  "foto": "10",
+  "t": "Vi teniamo *un posto a tavola*",
+  "p": "Scrivete a Niccolò. Si può prenotare anche tutta la villa, fino a 16 persone."
+ },
+ "contatti": {
+  "tel": "+393933877557",
+  "tel_testo": "+39 393 3877557",
+  "wa": "393933877557",
+  "email": "nicco@chianticharme.it",
+  "indirizzo": [
+   "Località Palazzolo 3",
+   "53011 Castellina in Chianti (SI)"
+  ]
+ }
+}

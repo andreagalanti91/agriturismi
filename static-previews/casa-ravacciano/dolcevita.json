@@ -1,0 +1,146 @@
+{
+ "nome": "Casa Ravacciano",
+ "sigla": "R",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "fraunces",
+ "lat": 43.326227,
+ "lng": 11.33625,
+ "tipo": "Appartamento",
+ "hero": {
+  "foto": [
+   "00",
+   "La grande finestra di Casa Ravacciano su Siena"
+  ],
+  "t": "Una finestra *lunga come Siena*",
+  "p": "Un appartamento su due piani a 200 metri dalle mura, con la vetrata sulla città."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Fuori porta, *per poco*",
+  "p": [
+   "Ravacciano è il quartiere appena oltre le mura: il supermercato è a 300 metri e in centro si va a piedi.",
+   "La stanza più bella è quella da pranzo: una fila di finestre e davanti i tetti e le colline."
+  ],
+  "punti": [
+   "A 200 metri dalle mura",
+   "Animali ammessi",
+   "Garage a 500 metri"
+  ],
+  "foto": [
+   [
+    "25",
+    "Il palazzo a Ravacciano"
+   ],
+   [
+    "26",
+    "La vista su Siena"
+   ]
+  ],
+  "cta": [
+   "Gli spazi",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-nuvole",
+   "Siena sotto le nuvole"
+  ],
+  "t": "Il tempo passa *sui tetti*",
+  "p": "Si guarda dalla tavola, durante la colazione."
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "70 metri *su due piani*",
+  "items": [
+   {
+    "nome": "Le camere",
+    "foto": "19",
+    "specs": "Due matrimoniali",
+    "p": "Colori caldi e una scrivania vicino alla finestra."
+   },
+   {
+    "nome": "Il soggiorno",
+    "foto": "03",
+    "specs": "Due divani letto",
+    "p": "Libri, colore, posto per gli amici."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "06",
+    "specs": "Attrezzata",
+    "p": "Con il microonde, il frigo e la finestra aperta sul verde."
+   },
+   {
+    "nome": "Lo studio",
+    "foto": "13",
+    "specs": "Tra i due piani",
+    "p": "Una scala, una poltrona e una libreria piena."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Per *stare bene*",
+  "items": [
+   [
+    "Clima",
+    "Aria condizionata",
+    "E riscaldamento, ventilatore, purificatore d’aria."
+   ],
+   [
+    "Lavoro",
+    "Wi-Fi veloce",
+    "Va bene anche per le videochiamate."
+   ],
+   [
+    "Arrivo",
+    "Dalle 15 alle 20",
+    "Si riparte entro le 10."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "02",
+   "La sala da pranzo"
+  ],
+  [
+   "17",
+   "Il murale e la macchina da cucire"
+  ],
+  [
+   "09",
+   "La stanza azzurra"
+  ],
+  [
+   "12",
+   "La scala e i libri"
+  ],
+  [
+   "22",
+   "La camera arancio"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-mattina",
+   "Siena la mattina"
+  ],
+  "t": "Le mura *in due minuti*"
+ },
+ "chiusura": {
+  "foto": "repertorio/siena-torre",
+  "t": "Il posto *alla finestra*",
+  "p": "Chiamateci per le date libere."
+ },
+ "contatti": {
+  "tel": "+393929483606",
+  "tel_testo": "+39 392 9483606",
+  "indirizzo": [
+   "Ravacciano",
+   "53100 Siena"
+  ]
+ }
+}

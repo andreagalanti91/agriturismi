@@ -1,0 +1,124 @@
+{
+ "nome": "Solaio",
+ "sigla": "S",
+ "comune": "Casole d’Elsa",
+ "palette": "bosco",
+ "font": "cormorant",
+ "lat": 43.337273,
+ "lng": 11.063705,
+ "tipo": "Agriturismo",
+ "hero": {
+  "foto": [
+   "04",
+   "La casa colonica di Solaio tra le rose"
+  ],
+  "t": "Perdersi *per ritrovarsi a casa*",
+  "p": "Una casa colonica con piscina vicino a Casole d’Elsa e una Guest Room pensata per due."
+ },
+ "casa": {
+  "k": "Il luogo",
+  "t": "Parole semplici, *piccole cose*",
+  "p": [
+   "Solaio è una piccola oasi di pace in mezzo alla natura. Una scala di pietra, le rose, i limoni nei vasi: ci si arriva e si abbassa la voce.",
+   "C’è spazio per una famiglia, e c’è un angolo riservato a chi viaggia in coppia."
+  ],
+  "punti": [
+   "Piscina nel verde",
+   "Animali ammessi",
+   "Trekking e degustazioni"
+  ],
+  "foto": [
+   [
+    "07",
+    "La scala d’ingresso"
+   ],
+   [
+    "02",
+    "Il tavolo sotto la loggia"
+   ]
+  ],
+  "cta": [
+   "Dove dormire",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "03",
+   "Il giardino di Solaio"
+  ],
+  "t": "Il giardino *fa strada*",
+  "p": "Dalla casa alla piscina si passa in mezzo ai fiori."
+ },
+ "alloggi": {
+  "k": "Ospitalità",
+  "t": "In famiglia *o in due*",
+  "items": [
+   {
+    "nome": "Casa Solaio",
+    "foto": "05",
+    "specs": "Grande appartamento",
+    "p": "Parte della casa colonica, con un ampio giardino e la piscina."
+   },
+   {
+    "nome": "Guest Room",
+    "foto": "06",
+    "specs": "Per due · La Casa di Arianna",
+    "p": "Dentro la casa di Arianna, dove ogni dettaglio è stato pensato."
+   }
+  ]
+ },
+ "esperienza": {
+  "k": "Eventi",
+  "t": "Una festa *piccola*",
+  "p": [
+   "La Casa di Arianna si può avere anche per eventi privati, di quelli con pochi invitati e una tavola lunga.",
+   "Durante il soggiorno organizziamo degustazioni, passeggiate e corsi di artigianato locale."
+  ],
+  "foto": [
+   [
+    "video/ceri",
+    "Candele accese a tavola"
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "00",
+   "La piscina"
+  ],
+  [
+   "01",
+   "Il bordo vasca"
+  ],
+  [
+   "05",
+   "La casa colonica"
+  ],
+  [
+   "06",
+   "La Casa di Arianna"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/colline",
+   "Le colline di Casole d’Elsa"
+  ],
+  "t": "Casole, *e poi niente*"
+ },
+ "chiusura": {
+  "foto": "repertorio/ulivi-luce",
+  "t": "Solaio *vi aspetta*",
+  "p": "Scrivete ad Arianna e dite cosa cercate."
+ },
+ "contatti": {
+  "tel": "+393356317415",
+  "tel_testo": "+39 335 6317415",
+  "email": "ariannapaolini71@gmail.com",
+  "indirizzo": [
+   "Località Solaio",
+   "53031 Casole d’Elsa (SI)"
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "nome": "Palazzo Barabesi",
+ "sigla": "B",
+ "comune": "Siena",
+ "palette": "vino",
+ "font": "playfair",
+ "lat": 43.322108,
+ "lng": 11.329187,
+ "tipo": "Dimora storica",
+ "cin": "IT052032C2C5SYK4G3",
+ "hero": {
+  "foto": [
+   "01",
+   "Il letto a baldacchino e il salotto rosso"
+  ],
+  "t": "Dormire *nel Quattrocento*",
+  "p": "Appartamenti in un palazzo del XV secolo in via dei Montanini, a pochi minuti a piedi da Piazza del Campo."
+ },
+ "casa": {
+  "k": "Il palazzo",
+  "t": "Seicento anni, *restaurati*",
+  "p": [
+   "Palazzo Barabesi è una residenza del Quattrocento nel Terzo di Camollia, lungo la strada che accoglieva chi arrivava da Firenze. Oggi via dei Montanini è una delle vie più vive della città: botteghe, caffè storici, trattorie.",
+   "Dentro restano le travi e la misura dei palazzi senesi. Il resto l’abbiamo pensato noi: baldacchini, poltrone di velluto, cucine nuove."
+  ],
+  "punti": [
+   "Cinque appartamenti con cucina",
+   "Aria condizionata",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "27",
+    "La facciata di fronte dalla finestra"
+   ],
+   [
+    "24",
+    "Il tavolino davanti alla finestra"
+   ]
+  ],
+  "cta": [
+   "Gli appartamenti",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-lampione",
+   "Siena la sera"
+  ],
+  "t": "La sera *si rientra a piedi*",
+  "p": "Piazza del Campo e il Duomo sono a pochi minuti."
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Ognuno *con il suo carattere*",
+  "lead": "Quattro nel palazzo, uno a 500 metri. Tutti con cucina, Wi-Fi, TV e aria condizionata.",
+  "items": [
+   {
+    "nome": "Loft",
+    "foto": "38",
+    "specs": "3 ospiti · 1 camera",
+    "p": "Travi scure, baldacchino e velluto rosso."
+   },
+   {
+    "nome": "Deluxe",
+    "foto": "44",
+    "specs": "4 ospiti · 2 camere",
+    "p": "Un soggiorno chiaro con due finestre sulla strada."
+   },
+   {
+    "nome": "Terrazza",
+    "foto": "58",
+    "specs": "4 ospiti · 2 camere",
+    "p": "Il tavolino all’aperto, nel mezzo del centro."
+   },
+   {
+    "nome": "Superior",
+    "foto": "62",
+    "specs": "5 ospiti · 2 camere",
+    "p": "Cucina grande e spazio per tutti."
+   },
+   {
+    "nome": "Il Terrazzino",
+    "foto": "68",
+    "specs": "6 ospiti · 2 camere",
+    "p": "In via del Pignattello 45: soppalco, travi bianche e un terrazzino sui tetti."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Come a casa, *ma in un palazzo*",
+  "items": [
+   [
+    "Cucina",
+    "Attrezzata",
+    "In ogni appartamento, per cenare quando vi pare."
+   ],
+   [
+    "Treno",
+    "Stazione a 1 km",
+    "Siena si visita benissimo senza auto."
+   ],
+   [
+    "Animali",
+    "Benvenuti",
+    "Diteci chi viene con voi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "11",
+   "Il baldacchino e il baule"
+  ],
+  [
+   "37",
+   "La tavola apparecchiata"
+  ],
+  [
+   "23",
+   "La poltrona gialla"
+  ],
+  [
+   "18",
+   "Il baldacchino in ferro"
+  ],
+  [
+   "67",
+   "La camera sul soppalco"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-cupola",
+   "La cupola del Duomo di Siena"
+  ],
+  "t": "Il Duomo *è a pochi minuti*"
+ },
+ "chiusura": {
+  "foto": "repertorio/siena-stelle",
+  "t": "Il palazzo *vi aspetta*",
+  "p": "Scriveteci le date: vi diciamo quale appartamento è libero."
+ },
+ "contatti": {
+  "tel": "+393669319553",
+  "tel_testo": "+39 366 9319553",
+  "wa": "393669319553",
+  "email": "palazzobarabesisiena@gmail.com",
+  "indirizzo": [
+   "Via dei Montanini 49",
+   "53100 Siena"
+  ]
+ }
+}

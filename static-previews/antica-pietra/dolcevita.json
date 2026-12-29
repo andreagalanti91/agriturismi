@@ -1,0 +1,101 @@
+{
+ "nome": "Antica Pietra",
+ "sigla": "A",
+ "comune": "Montaione",
+ "palette": "pietra",
+ "font": "cormorant",
+ "lat": 43.546543,
+ "lng": 10.856963,
+ "tipo": "Casa vacanze",
+ "hero": {
+  "foto": [
+   "00",
+   "La piscina di Antica Pietra affacciata sulle colline"
+  ],
+  "t": "Pietra medievale, *colline davanti*",
+  "p": "Appartamenti in un edificio di origine medievale nel borgo di Casicello, tra Valdelsa, Chianti e Valdera."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Il borgo *di Casicello*",
+  "p": [
+   "L’edificio è di origine medievale ed è stato ristrutturato tenendo quello che contava: le travi in legno, il cotto dei pavimenti, gli arredi d’epoca.",
+   "Fuori c’è la parte che si ricorda di più: il giardino, la piscina con l’angolo idromassaggio e una terrazza da cui le colline sembrano non finire."
+  ],
+  "punti": [
+   "Piscina con idromassaggio",
+   "Terrazza panoramica",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "01",
+    "La piscina e il pergolato"
+   ],
+   [
+    "02",
+    "La terrazza a bordo piscina"
+   ]
+  ],
+  "cta": [
+   "Le sistemazioni",
+   "#servizi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/tende",
+   "Tende mosse dal vento"
+  ],
+  "t": "Finestre aperte, *niente fretta*",
+  "p": "Da qui si vedono arrivare le stagioni."
+ },
+ "servizi": {
+  "k": "Soggiorno",
+  "t": "In due, *o in tanti*",
+  "lead": "Appartamenti su più livelli, adatti anche a famiglie numerose e gruppi.",
+  "items": [
+   [
+    "Appartamenti",
+    "Su più livelli",
+    "Da una a diverse camere da letto, con cucina o angolo cottura."
+   ],
+   [
+    "Insieme",
+    "Sala lettura e salone",
+    "Spazi comuni per ritrovarsi, anche quando fuori piove."
+   ],
+   [
+    "Fuori",
+    "Giardino e barbecue",
+    "Solarium, piscina con idromassaggio e una terrazza sulle colline."
+   ],
+   [
+    "Comodità",
+    "Tutto compreso",
+    "Wi-Fi, biancheria, aria condizionata e parcheggio."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/crete-alba",
+   "Colline all’alba"
+  ],
+  "t": "Tra San Gimignano *e Volterra*"
+ },
+ "chiusura": {
+  "foto": "video/nuoto",
+  "t": "Un tuffo *prima di cena*",
+  "p": "Diteci in quanti siete: troviamo noi la sistemazione giusta."
+ },
+ "contatti": {
+  "tel": "+390571698188",
+  "tel_testo": "0571 698188",
+  "email": "booking@casavacanzeanticapietra.it",
+  "indirizzo": [
+   "Via di Palagio 12, 14, 16",
+   "Casicello, 50050 Montaione (FI)"
+  ]
+ }
+}
