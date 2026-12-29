@@ -1,0 +1,175 @@
+{
+ "nome": "Rampa di Fugnano",
+ "sigla": "R",
+ "comune": "San Gimignano",
+ "palette": "vino",
+ "font": "newsreader",
+ "lat": 43.4718651,
+ "lng": 11.012488,
+ "tipo": "Azienda agricola e agriturismo",
+ "cin": "IT052028B5JLDBY4S9",
+ "piva": "00794760520",
+ "hero": {
+  "foto": [
+   "297f0f56",
+   "Il sole sorge dietro San Gimignano"
+  ],
+  "t": "In bottiglia *c’è solo uva*",
+  "p": "Gisela e Herbert fanno vino a Fugnano, davanti alle torri di San Gimignano, intervenendo il meno possibile."
+ },
+ "casa": {
+  "k": "L’azienda",
+  "t": "Ventidue ettari, *dieci di vigna*",
+  "p": [
+   "Gisela Traxler e Herbert Ehrenbold lavorano a 350 metri di quota, su terreni inerbiti da anni. Dal 2006 seguono il metodo biodinamico.",
+   "La loro regola è scritta sul sito da sempre: nelle nostre bottiglie c’è quello che trovate scritto sulle etichette."
+  ],
+  "punti": [
+   "Metodo biodinamico",
+   "10 ettari di vigna",
+   "Vendita diretta"
+  ],
+  "foto": [
+   [
+    "820fd3bf",
+    "I grappoli maturi in vigna"
+   ],
+   [
+    "13ba68b6",
+    "Botti e acciaio in cantina"
+   ]
+  ],
+  "cta": [
+   "L’agriturismo",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "59db4292",
+   "Le torri di San Gimignano nella luce del mattino"
+  ],
+  "t": "Le torri, *ogni mattina*",
+  "p": "Dalla vigna si vedono tutte."
+ },
+ "esperienza": {
+  "k": "I prodotti",
+  "t": "Dalla Vernaccia *allo zafferano*",
+  "p": [
+   "Alata è la nostra Vernaccia. Poi ci sono Privato, Via dei Franchi, Bombereto, Gisèle e Topazio, l’olio extravergine e la grappa.",
+   "D’autunno si raccoglie lo zafferano; dall’orto biologico arrivano verdure, marmellate e conserve, secondo la stagione."
+  ],
+  "foto": [
+   [
+    "6b86a6b3",
+    "I fiori dello zafferano"
+   ],
+   [
+    "ab43f3cb",
+    "Le verdure dell’orto"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "L’agriturismo",
+  "t": "Dormire *in mezzo al vino*",
+  "lead": "Alloggi curati, con i quadri di artisti di San Gimignano, il giardino e la piscina.",
+  "items": [
+   {
+    "nome": "Le camere",
+    "foto": "465b05bc",
+    "specs": "Con bagno",
+    "p": "Letti in ferro battuto e finestre sulla campagna."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "da388c19",
+    "specs": "Attrezzata",
+    "p": "Per cucinare quello che offre l’orto."
+   },
+   {
+    "nome": "Il giardino",
+    "foto": "358cf00e",
+    "specs": "Per tutti gli ospiti",
+    "p": "Il pozzo, l’ombra delle siepi e i vasi fioriti."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Un bagno *sopra i filari*",
+  "p": "Tra i muri a secco e i fiori, con San Gimignano all’orizzonte.",
+  "foto": [
+   "3190c159",
+   "La piscina tra i muri in pietra"
+  ],
+  "inset": [
+   "156f3507",
+   "Le vigne e le torri dalla piscina"
+  ]
+ },
+ "servizi": {
+  "k": "In cantina",
+  "t": "Venite *ad assaggiare*",
+  "items": [
+   [
+    "Vendita diretta",
+    "Lunedì - venerdì",
+    "Dalle 9 alle 12 e dalle 13 alle 18. Nei festivi su appuntamento."
+   ],
+   [
+    "Degustazioni",
+    "Su richiesta",
+    "Per piccoli gruppi, con visita alla cantina."
+   ],
+   [
+    "Vigneti",
+    "A piedi",
+    "Si cammina tra i filari con chi li lavora."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "c7e41426",
+   "La casa sulla collina"
+  ],
+  [
+   "4c09f89d",
+   "Il trattore tra gli ulivi"
+  ],
+  [
+   "86e6718e",
+   "I fiori a bordo piscina"
+  ],
+  [
+   "fce4ec46",
+   "La tavola in giardino"
+  ],
+  [
+   "ed3095a4",
+   "San Gimignano dalla finestra"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-vigna",
+   "San Gimignano oltre le vigne"
+  ],
+  "t": "Terra *di Vernaccia*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-campagna",
+  "t": "Passate *in cantina*",
+  "p": "Chiamate Gisela e Herbert: vi aspettano con un bicchiere."
+ },
+ "contatti": {
+  "tel": "+390577941655",
+  "tel_testo": "+39 0577 941655",
+  "email": "info@rampadifugnano.it",
+  "indirizzo": [
+   "Località Fugnano 55",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

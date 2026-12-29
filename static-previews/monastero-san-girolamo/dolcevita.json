@@ -1,0 +1,139 @@
+{
+ "nome": "Monastero San Girolamo",
+ "sigla": "G",
+ "comune": "San Gimignano",
+ "palette": "pietra",
+ "font": "cormorant",
+ "lat": 43.470339,
+ "lng": 11.044979,
+ "tipo": "Foresteria",
+ "cin": "IT052028B72WNPXK2X",
+ "hero": {
+  "foto": [
+   "repertorio/sg-nebbia",
+   "San Gimignano nella nebbia"
+  ],
+  "t": "Il silenzio *abita qui*",
+  "p": "Le monache benedettine vallombrosane accolgono gli ospiti nella foresteria del monastero, dentro le mura di San Gimignano."
+ },
+ "casa": {
+  "k": "La comunità",
+  "t": "A San Gimignano *dal 1337*",
+  "p": [
+   "La nostra comunità ha origini nel 1075 e vive in città dal primo novembre 1337. Nel Seicento al monastero si è unita la Magione del Tempio, che fu dei Templari.",
+   "Oggi come allora la giornata segue la preghiera, il lavoro e l’accoglienza."
+  ],
+  "punti": [
+   "Dentro le mura",
+   "32 posti letto",
+   "Giardino"
+  ],
+  "foto": [
+   [
+    "e54a32ef",
+    "Il monastero visto dal giardino"
+   ],
+   [
+    "bf550696",
+    "La facciata della chiesa"
+   ]
+  ],
+  "cta": [
+   "L’accoglienza",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/ceri",
+   "Ceri accesi"
+  ],
+  "t": "Ascoltare, *prima di tutto*",
+  "p": "La lectio divina è il sabato alle 18."
+ },
+ "esperienza": {
+  "k": "La preghiera",
+  "t": "Una porta aperta *a chi cerca*",
+  "p": [
+   "Chi desidera può partecipare alla lectio divina con la comunità, o chiedere di vivere qualche giorno di ritiro.",
+   "Accogliamo ospiti e gruppi, con il rispetto dei tempi della casa."
+  ],
+  "foto": [
+   [
+    "1a261a09",
+    "La sala con il lungo tavolo"
+   ],
+   [
+    "c103409d",
+    "L’ingresso della foresteria"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "La foresteria",
+  "t": "Camere semplici, *per riposare*",
+  "lead": "Trentadue posti letto in un edificio antico, a pochi passi dal centro.",
+  "items": [
+   {
+    "nome": "Le camere",
+    "foto": "6e8a995c",
+    "specs": "32 posti letto in tutto",
+    "p": "Un letto, uno scrittoio, le travi al soffitto."
+   },
+   {
+    "nome": "La sala comune",
+    "foto": "1a261a09",
+    "specs": "Per gli incontri",
+    "p": "Un tavolo lungo per gruppi, ritiri e conversazioni."
+   },
+   {
+    "nome": "Il giardino",
+    "foto": "e54a32ef",
+    "specs": "Dentro il monastero",
+    "p": "Le arcate in pietra e un po’ di verde nel cuore della città."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Notizie utili",
+  "t": "Prima *di arrivare*",
+  "items": [
+   [
+    "Dove",
+    "Via Folgore 26",
+    "Dentro la cinta muraria."
+   ],
+   [
+    "Auto",
+    "Parcheggio",
+    "Chiedete indicazioni prima di arrivare."
+   ],
+   [
+    "Ritiri",
+    "Su richiesta",
+    "Scrivete alla comunità con un po’ di anticipo."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/sg-alba",
+   "San Gimignano all’alba"
+  ],
+  "t": "Una città *di torri e di pietra*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-ulivi",
+  "t": "Siete *i benvenuti*",
+  "p": "Scriveteci: vi rispondiamo appena la giornata lo permette."
+ },
+ "contatti": {
+  "tel": "+390577940573",
+  "tel_testo": "+39 0577 940573",
+  "email": "monasterosangimignano@gmail.com",
+  "indirizzo": [
+   "Via Folgore da San Gimignano 26",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

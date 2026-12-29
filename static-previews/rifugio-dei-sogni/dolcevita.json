@@ -1,0 +1,173 @@
+{
+ "nome": "Il Rifugio dei Sogni",
+ "sigla": "R",
+ "comune": "Volterra",
+ "palette": "rosa",
+ "font": "cormorant",
+ "lat": 43.3985,
+ "lng": 10.848,
+ "tipo": "Agriturismo e cantina",
+ "hero": {
+  "foto": [
+   "7068734b",
+   "La piscina a sfioro al tramonto"
+  ],
+  "t": "Il cielo *finisce in piscina*",
+  "p": "Camere, vigna e cantina a un chilometro e mezzo da Volterra, davanti al tramonto."
+ },
+ "casa": {
+  "k": "Chi siamo",
+  "t": "Patricia *e Mario*",
+  "p": [
+   "Patricia e Mario Busato vi ospitano nella loro casa in pietra, tra i filari e gli ulivi, poco sotto le mura di Volterra.",
+   "La mattina la colazione è fatta in casa e si serve sulla terrazza panoramica."
+  ],
+  "punti": [
+   "A 1,5 km da Volterra",
+   "Piscina a sfioro",
+   "Otto vini di casa"
+  ],
+  "foto": [
+   [
+    "1bc58550",
+    "La casa in pietra"
+   ],
+   [
+    "60a13f67",
+    "I tavolini del bar all’aperto"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "0a9e8e9a",
+   "I filari della vigna"
+  ],
+  "t": "Dalla finestra *al bicchiere*",
+  "p": "Il vino che bevete è cresciuto qui."
+ },
+ "esperienza": {
+  "k": "La cantina",
+  "t": "Otto vini *con un nome da sogno*",
+  "p": [
+   "Divo è il Vermentino, Incanto il Cabernet. Poi Armonia, Goccia Volterrana e gli altri, prodotti seguendo i principi del biologico.",
+   "La cantina si visita su prenotazione, con degustazione per i gruppi. C’è anche l’olio extravergine toscano IGP."
+  ],
+  "foto": [
+   [
+    "bc4b0503",
+    "I vini della cantina"
+   ],
+   [
+    "8c7d0b84",
+    "Il rosato tra le foglie della vite"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Letti in ferro *e aria fresca*",
+  "lead": "Tutte con aria condizionata, bagno privato e minibar.",
+  "items": [
+   {
+    "nome": "Le camere nella casa",
+    "foto": "0b08b05c",
+    "specs": "Matrimoniale · Bagno privato",
+    "p": "Il letto in ferro battuto e il velo sopra la testata."
+   },
+   {
+    "nome": "Le camere sul giardino",
+    "foto": "c218a95d",
+    "specs": "Ingresso indipendente",
+    "p": "Un tavolino davanti alla porta e i limoni accanto."
+   },
+   {
+    "nome": "La camera blu",
+    "foto": "953728e0",
+    "specs": "Matrimoniale · Bagno privato",
+    "p": "Bianco, blu e la luce della campagna."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Il bordo *non si vede*",
+  "p": "La vasca a sfioro si confonde con le colline. Accanto, i lettini all’ombra della siepe.",
+  "foto": [
+   "168ef46d",
+   "La piscina e i lettini"
+  ],
+  "inset": [
+   "94ee4c46",
+   "La casa, la vigna e la piscina dall’alto"
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Quello che *serve davvero*",
+  "items": [
+   [
+    "Colazione",
+    "Fatta in casa",
+    "Sulla terrazza panoramica."
+   ],
+   [
+    "Bar",
+    "All’aperto",
+    "I tavolini guardano il tramonto."
+   ],
+   [
+    "Cantina",
+    "Su prenotazione",
+    "Visite e assaggi per gruppi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "c74730aa",
+   "Un tavolo tra le piante"
+  ],
+  [
+   "f9cd8478",
+   "La piscina al tramonto"
+  ],
+  [
+   "8f767522",
+   "La casa colonica"
+  ],
+  [
+   "85ed1d78",
+   "La casa in pietra e il giardino"
+  ],
+  [
+   "aa52039a",
+   "L’uva matura"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "38406a46",
+   "Gli ulivi e le colline di Volterra"
+  ],
+  "t": "Ulivi, *poi colline, poi cielo*"
+ },
+ "chiusura": {
+  "foto": "video/brindisi",
+  "t": "Vi teniamo *un tavolo al tramonto*",
+  "p": "Scrivete a Patricia e Mario per le camere o per la cantina."
+ },
+ "contatti": {
+  "tel": "+39058880227",
+  "tel_testo": "+39 0588 80227",
+  "email": "ilrifugiodeisogni@outlook.com",
+  "indirizzo": [
+   "Via Rioddi 71",
+   "56048 Volterra (PI)"
+  ]
+ }
+}

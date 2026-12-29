@@ -1,0 +1,179 @@
+{
+ "nome": "Borgo degli Orti",
+ "sigla": "O",
+ "comune": "Montaione",
+ "palette": "olivo",
+ "font": "fraunces",
+ "lat": 43.5663,
+ "lng": 10.93865,
+ "tipo": "Agriturismo",
+ "piva": "04770690487",
+ "hero": {
+  "foto": [
+   "repertorio/certaldo-vigne",
+   "Colline e vigne della Valdelsa"
+  ],
+  "t": "Nove case, *una chiesa*",
+  "p": "Un borgo intero nelle colline di Montaione, dove la famiglia Malori fa vino, olio e grappa."
+ },
+ "casa": {
+  "k": "Il borgo",
+  "t": "Un paese piccolo, *tutto da abitare*",
+  "p": [
+   "Il Borgo degli Orti è fatto di nove edifici rurali e di una chiesa, a due chilometri da Montaione. Ogni casa ha il suo nome e il suo carattere.",
+   "Qui gli animali sono benvenuti e le case si scelgono in base a quanti siete: dalla coppia al gruppo di famiglie."
+  ],
+  "punti": [
+   "A 2 km da Montaione",
+   "Animali ammessi",
+   "Piscina 14 x 7 m"
+  ],
+  "foto": [
+   [
+    "ae6dd229",
+    "Una delle case in pietra del borgo"
+   ],
+   [
+    "539764a0",
+    "La nicchia votiva sulla facciata"
+   ]
+  ],
+  "cta": [
+   "Le case",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "206179fc",
+   "Il borgo in mezzo al verde, con Montaione in cima"
+  ],
+  "t": "Montaione in cima, *noi nel verde*",
+  "p": "Intorno ci sono solo vigne, ulivi e bosco."
+ },
+ "esperienza": {
+  "k": "La fattoria",
+  "t": "Quello che si assaggia *nasce qui*",
+  "p": [
+   "La famiglia Malori lavora le vigne e gli ulivi che circondano il borgo. In fattoria si fanno degustazioni di vino, grappa e olio."
+  ],
+  "foto": [
+   [
+    "88f1f2a7",
+    "Vino, grappa e olio della fattoria"
+   ],
+   [
+    "3900e7fc",
+    "La vendemmia"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Le case",
+  "t": "Da due persone *a tutta la famiglia*",
+  "lead": "Una dozzina di appartamenti distribuiti nel borgo, tutti con cucina. Eccone alcuni.",
+  "items": [
+   {
+    "nome": "Scuola",
+    "foto": "c9243021",
+    "specs": "40 m²",
+    "p": "Il più raccolto del borgo."
+   },
+   {
+    "nome": "Segatoio",
+    "foto": "4f90ef00",
+    "specs": "45 m²",
+    "p": "Cucina abitabile e pavimenti in cotto."
+   },
+   {
+    "nome": "Maria",
+    "foto": "41066ac0",
+    "specs": "55 m² al piano terra, 66 m² al primo",
+    "p": "Al primo piano c’è il camino, con il tavolo lungo per cenare insieme."
+   },
+   {
+    "nome": "Simone",
+    "foto": "caa6dec6",
+    "specs": "78 e 85 m²",
+    "p": "Grandi stanze luminose per famiglie."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "L’ultimo bagno *è al tramonto*",
+  "p": "La vasca misura 14 metri per 7 e guarda le colline dove va giù il sole.",
+  "foto": [
+   "aa1dcc57",
+   "La piscina sulle colline"
+  ],
+  "inset": [
+   "4d739ed5",
+   "L’acqua e il bosco"
+  ]
+ },
+ "servizi": {
+  "k": "Nei dintorni",
+  "t": "Giornate *senza programma*",
+  "items": [
+   [
+    "Cavalli",
+    "A 5 km",
+    "Il maneggio più vicino."
+   ],
+   [
+    "Terme",
+    "A 5 km",
+    "Per un pomeriggio in acqua calda."
+   ],
+   [
+    "A piedi",
+    "Dal borgo",
+    "Un sentiero per camminare parte dalle case."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "5572ef5e",
+   "La tavola sotto gli archi"
+  ],
+  [
+   "4fcbc1fc",
+   "Una camera con le travi"
+  ],
+  [
+   "4917f843",
+   "L’ingresso di una casa"
+  ],
+  [
+   "d82b1145",
+   "La finestra ad arco sulla valle"
+  ],
+  [
+   "8912f97d",
+   "Il prato davanti alle case"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/colline",
+   "Colline toscane"
+  ],
+  "t": "Tra Firenze, Siena *e il mare*"
+ },
+ "chiusura": {
+  "foto": "repertorio/ulivi-luce",
+  "t": "Quanti *siete?*",
+  "p": "Diteci in quanti venite: scegliamo insieme la casa giusta."
+ },
+ "contatti": {
+  "tel": "+393388612292",
+  "tel_testo": "+39 338 8612292",
+  "email": "info@borgodegliorti.com",
+  "indirizzo": [
+   "Via delle Colline 43-59",
+   "50050 Montaione (FI)"
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "nome": "Casanuova di Pietrafitta",
+ "sigla": "C",
+ "comune": "Castellina in Chianti",
+ "palette": "notte",
+ "font": "newsreader",
+ "lat": 43.48083,
+ "lng": 11.295251,
+ "tipo": "Agriturismo",
+ "hero": {
+  "foto": [
+   "78c57ccd",
+   "La casa in pietra di Casanuova di Pietrafitta"
+  ],
+  "t": "Lavanda *nel Chianti*",
+  "p": "Dal 2001 coltiviamo lavanda e zafferano. La casa in pietra è una sola, ed è per voi."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Una casa sola, *quattro ospiti*",
+  "p": [
+   "Niente vicini di camera: la casa si affitta intera, con il suo giardino, il parcheggio e la terrazza coperta.",
+   "Muri in pietra, cotto, travicelli e letti in ferro battuto. Da una delle camere si esce direttamente sulla terrazza."
+  ],
+  "punti": [
+   "Tutta per voi",
+   "A 3 km da Castellina",
+   "Coltivazione biologica"
+  ],
+  "foto": [
+   [
+    "c88b5989",
+    "La colazione nel cortile"
+   ],
+   [
+    "3cf6680c",
+    "I gerani e la valle"
+   ]
+  ],
+  "cta": [
+   "Gli spazi",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/lavanda",
+   "Un campo di lavanda"
+  ],
+  "t": "A giugno *la collina è viola*",
+  "p": "Dai fiori distilliamo l’olio essenziale."
+ },
+ "esperienza": {
+  "k": "L’azienda",
+  "t": "Due fiori *e molta pazienza*",
+  "p": [
+   "Daniele Sandrelli coltiva lavanda e zafferano con metodo biologico certificato.",
+   "Dal giardino partono i sentieri della riserva naturale: si cammina nel bosco senza prendere l’auto."
+  ],
+  "foto": [
+   [
+    "67dabdb3",
+    "La lavanda accanto alla terrazza"
+   ],
+   [
+    "5e437853",
+    "La terrazza coperta"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Gli spazi",
+  "t": "Due camere, *due bagni, una terrazza*",
+  "lead": "Per una famiglia o per due coppie, con una grande cucina attrezzata.",
+  "items": [
+   {
+    "nome": "La matrimoniale",
+    "foto": "8e9548c4",
+    "specs": "2 ospiti · Sulla terrazza",
+    "p": "Letto in ferro battuto e la porta che si apre sull’aria aperta."
+   },
+   {
+    "nome": "La camera doppia",
+    "foto": "461c021c",
+    "specs": "2 ospiti · Letti singoli",
+    "p": "Travicelli, cotto e la finestra sul verde."
+   },
+   {
+    "nome": "Il bagno",
+    "foto": "536d37bb",
+    "specs": "Due in tutta la casa",
+    "p": "Uno dei due ha la doccia idromassaggio."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La terrazza",
+  "t": "Si cena *guardando il Chianti*",
+  "p": "La veranda guarda le colline del Chianti fiorentino. In giardino c’è il caminetto per la griglia.",
+  "foto": [
+   "5e437853",
+   "La terrazza con la vista sulle colline"
+  ],
+  "inset": [
+   "67dabdb3",
+   "La tavola apparecchiata"
+  ]
+ },
+ "servizi": {
+  "k": "Da qui",
+  "t": "Mezz’ora *per tutto*",
+  "items": [
+   [
+    "Siena",
+    "23 km",
+    "E Firenze a 38."
+   ],
+   [
+    "San Gimignano",
+    "34 km",
+    "Una giornata tra le torri."
+   ],
+   [
+    "In zona",
+    "Bici e mongolfiera",
+    "Vi aiutiamo a scegliere itinerari ed esperienze."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "a00e3283",
+   "La camera matrimoniale"
+  ],
+  [
+   "3cf6680c",
+   "Il giardino sulla valle"
+  ],
+  [
+   "78c57ccd",
+   "L’ingresso"
+  ],
+  [
+   "c88b5989",
+   "Il cortile fiorito"
+  ],
+  [
+   "67dabdb3",
+   "La terrazza"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-nebbia",
+   "Il Chianti nella nebbia del mattino"
+  ],
+  "t": "Al centro *del Chianti*"
+ },
+ "chiusura": {
+  "foto": "repertorio/chianti-oro",
+  "t": "Venite *quando fiorisce*",
+  "p": "Scrivete a Daniele: vi dice com’è il campo e quali settimane sono libere."
+ },
+ "contatti": {
+  "tel": "+393395486557",
+  "tel_testo": "+39 339 5486557",
+  "email": "info@podere-casanuova.it",
+  "indirizzo": [
+   "Località Casanova di Pietrafitta 23",
+   "53011 Castellina in Chianti (SI)"
+  ]
+ }
+}

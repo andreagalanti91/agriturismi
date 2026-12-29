@@ -1,0 +1,160 @@
+{
+ "nome": "Via Naldini 61",
+ "sigla": "61",
+ "comune": "Tavarnelle Val di Pesa",
+ "palette": "notte",
+ "font": "fraunces",
+ "lat": 43.5596,
+ "lng": 11.1717,
+ "tipo": "Bed & breakfast",
+ "hero": {
+  "foto": [
+   "2eb3636d",
+   "La casa di Via Naldini 61 dal cortile"
+  ],
+  "t": "Dietro il portone, *il Chianti*",
+  "p": "Quattro camere nel centro di Tavarnelle. Il paese è alla porta, le vigne subito dopo."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Si esce a piedi, *si dorme in silenzio*",
+  "p": [
+   "La casa è stata rinnovata da cima a fondo. Le camere hanno porte silenziate: chi rientra tardi non sveglia nessuno.",
+   "Negozi, ristoranti, gelaterie e farmacia sono a poche decine di metri. Anche la fermata dell’autobus per Firenze e Siena è qui accanto."
+  ],
+  "punti": [
+   "Nel centro del paese",
+   "Quattro camere",
+   "Parcheggio"
+  ],
+  "foto": [
+   [
+    "71950e8d",
+    "Il portone di Via Naldini la sera"
+   ],
+   [
+    "173769a2",
+    "Un dettaglio degli interni"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "eec6181d",
+   "Le vigne del Chianti in autunno"
+  ],
+  "t": "A dieci minuti, *le grandi cantine*",
+  "p": "La Cantina Antinori è a meno di cinque chilometri."
+ },
+ "esperienza": {
+  "k": "Il cortile",
+  "t": "Un angolo fuori *dalla strada*",
+  "p": [
+   "Dietro la casa c’è un cortile lastricato con le poltrone e i vasi fioriti. È il posto per leggere, o per finire la bottiglia comprata in cantina.",
+   "La mattina la colazione si fa nella saletta luminosa."
+  ],
+  "foto": [
+   [
+    "b393d1ca",
+    "Il cortile con le poltrone"
+   ],
+   [
+    "4c4c3ca9",
+    "La colazione"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Beauty, Glamour, *Trends, Fashion*",
+  "lead": "Tutte al primo e ultimo piano, con bagno, climatizzazione, minifrigo, bollitore, smart TV e Wi-Fi.",
+  "items": [
+   {
+    "nome": "Le camere",
+    "foto": "75c35538",
+    "specs": "Da 18 a 25 m² · 2 o 3 ospiti",
+    "p": "Due doppie e due triple. Letto matrimoniale o due singoli, e un lettino per i bambini fino a 12 anni."
+   },
+   {
+    "nome": "I bagni",
+    "foto": "f3fdbfea",
+    "specs": "Uno per camera",
+    "p": "Doccia, asciugacapelli e tutto quello che serve."
+   },
+   {
+    "nome": "La colazione",
+    "foto": "bb7c015d",
+    "specs": "Ogni mattina",
+    "p": "Dolce e salata, nella saletta luminosa."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Da fare",
+  "t": "Consigli *di chi ci abita*",
+  "items": [
+   [
+    "A cavallo",
+    "Tra i filari",
+    "Una passeggiata nella campagna di Tavarnelle."
+   ],
+   [
+    "Di notte",
+    "L’Osservatorio",
+    "L’Osservatorio Polifunzionale del Chianti è vicino."
+   ],
+   [
+    "In cucina",
+    "Un corso",
+    "Per portarsi a casa una ricetta toscana."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "2dd55402",
+   "La casa di notte"
+  ],
+  [
+   "e65fdbae",
+   "Le scale interne"
+  ],
+  [
+   "fe23a9bd",
+   "La colazione"
+  ],
+  [
+   "745d26de",
+   "Le poltrone all’aperto"
+  ],
+  [
+   "9e98d074",
+   "I fiori del cortile"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-vigne",
+   "Le vigne del Chianti"
+  ],
+  "t": "A metà strada *tra Firenze e Siena*"
+ },
+ "chiusura": {
+  "foto": "repertorio/chianti-alba",
+  "t": "Suonate *al 61*",
+  "p": "Diteci quando arrivate e che Chianti volete vedere."
+ },
+ "contatti": {
+  "tel": "+393355315478",
+  "tel_testo": "+39 335 5315478",
+  "email": "info@vianaldini61.it",
+  "indirizzo": [
+   "Via Benedetto Naldini 61",
+   "50028 Tavarnelle Val di Pesa (FI)"
+  ]
+ }
+}

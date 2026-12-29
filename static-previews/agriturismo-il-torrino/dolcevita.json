@@ -1,0 +1,167 @@
+{
+ "nome": "Il Torrino",
+ "sigla": "T",
+ "comune": "Montaione",
+ "palette": "olivo",
+ "font": "newsreader",
+ "lat": 43.5649631,
+ "lng": 10.9257054,
+ "tipo": "Agriturismo",
+ "piva": "05039930481",
+ "hero": {
+  "foto": [
+   "5aaadc34",
+   "Il tramonto sul Torrino"
+  ],
+  "t": "In cucina, *il bosco*",
+  "p": "Da oltre trent’anni i Bibbiani ospitano, cucinano e vanno a tartufi sulle colline di Montaione."
+ },
+ "casa": {
+  "k": "La famiglia",
+  "t": "Mauro, Tania *e Giulia*",
+  "p": [
+   "Trenta ettari di terra, l’olio, il miele e un ristorante che apre solo per chi dorme qui. In tavola arrivano i prodotti della fattoria, il cinghiale e il tartufo.",
+   "Gli appartamenti sono quattro: ci si conosce tutti in una sera."
+  ],
+  "punti": [
+   "Ristorante per gli ospiti",
+   "30 ettari",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "ecc2c1ac",
+    "La sala del ristorante"
+   ],
+   [
+    "a156d8c0",
+    "La fattoria dall’alto"
+   ]
+  ],
+  "cta": [
+   "Gli appartamenti",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "d1d5325a",
+   "Il sole tramonta sulle colline di Montaione"
+  ],
+  "t": "Il tartufo bianco *si cerca in autunno*",
+  "p": "Dal 15 settembre al 15 dicembre, circa due ore nel bosco."
+ },
+ "esperienza": {
+  "k": "La fattoria",
+  "t": "Asini, pony, capre *e api*",
+  "p": [
+   "Il Torrino è anche una fattoria didattica: i bambini imparano da dove viene il miele e danno da mangiare agli animali.",
+   "La cerca del tartufo si fa in gruppi di otto persone al massimo."
+  ],
+  "foto": [
+   [
+    "eddc4547",
+    "Gli animali della fattoria"
+   ],
+   [
+    "video/miele",
+    "Il miele"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Quattro nomi *presi dal giardino*",
+  "lead": "Tutti con cucina, da quattro a sei posti letto. Le foto mostrano gli ambienti della casa.",
+  "items": [
+   {
+    "nome": "Edera",
+    "foto": "12917a49",
+    "specs": "55 m² · 4 ospiti",
+    "p": "Il soggiorno con la cucina e la tavola pronta."
+   },
+   {
+    "nome": "Lavanda",
+    "foto": "840f2f2c",
+    "specs": "60 m² · 4 ospiti",
+    "p": "Con il giardino."
+   },
+   {
+    "nome": "Gelsomino",
+    "foto": "2942d080",
+    "specs": "65 m² · 3 ospiti più 1",
+    "p": "Comodo per una famiglia."
+   },
+   {
+    "nome": "Rosa",
+    "foto": "8536ed7b",
+    "specs": "80 m² · 6 ospiti",
+    "p": "Il più grande dei quattro."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Intorno a casa",
+  "t": "Piscina, bosco, *tavola*",
+  "items": [
+   [
+    "Piscina",
+    "12 x 6 metri",
+    "In mezzo al verde della fattoria."
+   ],
+   [
+    "Tartufo",
+    "35 € a persona",
+    "20 € per chi soggiorna almeno quattro notti."
+   ],
+   [
+    "Da comprare",
+    "Olio e miele",
+    "Prodotti da noi."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "d1d5325a",
+   "Il tramonto"
+  ],
+  [
+   "ecc2c1ac",
+   "Il ristorante"
+  ],
+  [
+   "a156d8c0",
+   "La piscina e le case dall’alto"
+  ],
+  [
+   "dc6793f9",
+   "Una camera"
+  ],
+  [
+   "eddc4547",
+   "Le capre e l’asino"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/certaldo-vigne",
+   "Le colline della Valdelsa"
+  ],
+  "t": "Montaione, *terra di tartufi*"
+ },
+ "chiusura": {
+  "foto": "video/fuoco",
+  "t": "Aggiungiamo *un posto a tavola*",
+  "p": "Chiamate Mauro, Tania o Giulia."
+ },
+ "contatti": {
+  "tel": "+393479544268",
+  "tel_testo": "+39 347 9544268",
+  "email": "info@agriturismoiltorrino.it",
+  "indirizzo": [
+   "Via Santo Stefano 118",
+   "50050 Montaione (FI)"
+  ]
+ }
+}
