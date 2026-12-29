@@ -1,0 +1,96 @@
+{
+ "nome": "Boccaccio",
+ "sigla": "B",
+ "comune": "Certaldo",
+ "palette": "ocra",
+ "font": "newsreader",
+ "lat": 43.54771,
+ "lng": 11.041595,
+ "tipo": "Casa per ferie",
+ "hero": {
+  "foto": [
+   "repertorio/certaldo-vigne",
+   "Le vigne e il borgo di Certaldo"
+  ],
+  "t": "Certaldo Alto, *dalla terrazza*",
+  "p": "Nove posti letto in Piazza Boccaccio: un letto, una camera o tutto l’appartamento. Aperti tutto l’anno."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Si prenota *come serve a voi*",
+  "p": [
+   "Chi cammina da solo può prenotare un letto, una famiglia può prendere una camera, un gruppo tutta la casa. Le camere sono due, ognuna con il suo bagno.",
+   "La sera ci si ritrova nella cucina con soggiorno, oppure in terrazza: davanti c’è Certaldo Alto."
+  ],
+  "punti": [
+   "Terrazza su Certaldo Alto",
+   "Cucina a disposizione",
+   "Aperta tutto l’anno"
+  ],
+  "foto": [
+   [
+    "luoghi/san-gimignano-g",
+    "San Gimignano, a pochi chilometri"
+   ]
+  ],
+  "cta": [
+   "Come si dorme",
+   "#servizi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/brindisi",
+   "Un brindisi al tramonto"
+  ],
+  "t": "Cento novelle, *una terrazza*",
+  "p": "Il paese di Boccaccio si guarda meglio con un bicchiere in mano."
+ },
+ "servizi": {
+  "k": "Soggiorno",
+  "t": "Nove posti, *due camere*",
+  "items": [
+   [
+    "Prima camera",
+    "Cinque letti singoli",
+    "Bagno privato. Per gruppi di amici, pellegrini, squadre."
+   ],
+   [
+    "Seconda camera",
+    "Matrimoniale e castello",
+    "Bagno privato. La misura giusta per una famiglia."
+   ],
+   [
+    "In comune",
+    "Cucina e soggiorno",
+    "Completamente attrezzata, per tutti gli ospiti."
+   ],
+   [
+    "Compreso",
+    "Pulizie e biancheria",
+    "La biancheria si cambia ogni settimana."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/colline",
+   "Colline della Valdelsa"
+  ],
+  "t": "Nel mezzo *della Valdelsa*"
+ },
+ "chiusura": {
+  "foto": "repertorio/chianti-oro",
+  "t": "Un letto *o tutta la casa*",
+  "p": "Diteci quanti siete e quando arrivate."
+ },
+ "contatti": {
+  "tel": "+390571667502",
+  "tel_testo": "0571 667502",
+  "email": "centrogiglioli@libero.it",
+  "indirizzo": [
+   "Piazza Boccaccio 52",
+   "50052 Certaldo (FI)"
+  ]
+ }
+}

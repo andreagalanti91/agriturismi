@@ -1,0 +1,119 @@
+{
+ "nome": "FirstHouse",
+ "sigla": "F",
+ "comune": "Siena",
+ "palette": "bosco",
+ "font": "newsreader",
+ "lat": 43.323359,
+ "lng": 11.33219,
+ "tipo": "Appartamento",
+ "cin": "IT052032B4XMOSAXIF",
+ "hero": {
+  "foto": [
+   "repertorio/siena-torre",
+   "La Torre del Mangia a Siena"
+  ],
+  "t": "In centro, *con il posto auto*",
+  "p": "Due camere a 700 metri da Piazza del Campo e un parcheggio privato gratuito. A Siena è quasi un miracolo."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Nuova, chiara, *comoda*",
+  "p": [
+   "Un appartamento di 60 metri quadrati nel centro storico, arredato con colori chiari e una parete verde petrolio. Piazza Salimbeni è a 300 metri.",
+   "La macchina resta nel parcheggio riservato. Tutto il resto si fa a piedi."
+  ],
+  "punti": [
+   "Piazza del Campo a 700 metri",
+   "Parcheggio privato gratuito",
+   "Aria condizionata"
+  ],
+  "foto": [
+   [
+    "10",
+    "Il soggiorno con la mappa del mondo"
+   ],
+   [
+    "04",
+    "La camera verde"
+   ]
+  ],
+  "cta": [
+   "Gli spazi",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-duomo",
+   "Il Duomo di Siena"
+  ],
+  "t": "Tutta Siena, *a piedi*",
+  "p": "Il Campo, il Duomo, Santa Caterina: si esce e ci si arriva."
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "60 metri *ben usati*",
+  "items": [
+   {
+    "nome": "La matrimoniale",
+    "foto": "02",
+    "specs": "Letto grande",
+    "p": "La parete verde, il copriletto a quadri, la TV."
+   },
+   {
+    "nome": "La seconda camera",
+    "foto": "06",
+    "specs": "Letti singoli",
+    "p": "Raccolta e luminosa."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "11",
+    "specs": "Frigo e macchina del caffè",
+    "p": "Bianca, aperta sul soggiorno."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Il necessario, *fatto bene*",
+  "items": [
+   [
+    "Auto",
+    "Posto riservato",
+    "Privato e compreso nel prezzo."
+   ],
+   [
+    "In casa",
+    "Wi-Fi e biancheria",
+    "Lenzuola e asciugamani li trovate pronti."
+   ],
+   [
+    "Bagno",
+    "Doccia e bidet",
+    "Con una finestra, che non guasta."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-largo",
+   "Panorama di Siena"
+  ],
+  "t": "Settecento metri *al Campo*"
+ },
+ "chiusura": {
+  "foto": "repertorio/siena-sera",
+  "t": "Parcheggiate *e uscite*",
+  "p": "Chiamateci per le date libere."
+ },
+ "contatti": {
+  "tel": "+393498620993",
+  "tel_testo": "+39 349 8620993",
+  "indirizzo": [
+   "Centro storico",
+   "53100 Siena"
+  ]
+ }
+}

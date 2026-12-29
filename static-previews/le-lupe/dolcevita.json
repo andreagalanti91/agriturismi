@@ -1,0 +1,156 @@
+{
+ "nome": "Le Lupe",
+ "sigla": "L",
+ "comune": "Siena",
+ "palette": "terra",
+ "font": "fraunces",
+ "lat": 43.32464,
+ "lng": 11.33165,
+ "tipo": "B&B",
+ "cin": "IT052032B4GCZYZW7B",
+ "hero": {
+  "foto": [
+   "19",
+   "La camera con balcone e vista su Siena"
+  ],
+  "t": "Siena *a colori*",
+  "p": "Cinque camere dipinte una diversa dall’altra, a 500 metri dalla stazione e alle porte del centro storico."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Il vero viaggio *comincia dalle pareti*",
+  "p": [
+   "Arancio, verde, azzurro: a Le Lupe nessuna camera assomiglia all’altra. Su un muro abbiamo scritto quello che pensiamo dei viaggi, sugli altri abbiamo appeso il Palio.",
+   "Il centro si raggiunge a piedi, la stazione è a 500 metri e gli autobus per le città d’arte partono da Piazza Gramsci, qui vicino."
+  ],
+  "punti": [
+   "Bagno privato in ogni camera",
+   "Si entra da soli, a qualsiasi ora",
+   "Stazione a 500 metri"
+  ],
+  "foto": [
+   [
+    "01",
+    "L’ingresso del B&B"
+   ],
+   [
+    "03",
+    "Il balcone su Siena"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-tetti",
+   "I tetti di Siena"
+  ],
+  "t": "Il centro *è in fondo alla strada*",
+  "p": "Piazza del Campo si raggiunge a piedi da via Garibaldi."
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Cinque camere, *cinque umori*",
+  "lead": "Tutte con bagno privato, TV, frigobar, Wi-Fi e asciugacapelli.",
+  "items": [
+   {
+    "nome": "Matrimoniale con balcone",
+    "foto": "32",
+    "specs": "2 ospiti · Balcone",
+    "p": "Il balcone guarda il centro storico."
+   },
+   {
+    "nome": "Matrimoniale",
+    "foto": "31",
+    "specs": "2 ospiti · Anche due letti",
+    "p": "Su richiesta diventa una doppia con letti singoli."
+   },
+   {
+    "nome": "Matrimoniale piccola",
+    "foto": "29",
+    "specs": "Letto alla francese",
+    "p": "Raccolta, verde, luminosa."
+   },
+   {
+    "nome": "Singola",
+    "foto": "27",
+    "specs": "1 ospite · Balcone",
+    "p": "Anche per chi viaggia da solo c’è la vista."
+   },
+   {
+    "nome": "Familiare",
+    "foto": "37",
+    "specs": "Da 3 a 5 ospiti",
+    "p": "Una tripla a cui si possono aggiungere due letti."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Semplice, *come piace a noi*",
+  "items": [
+   [
+    "Colazione",
+    "In camera o insieme",
+    "Si chiede al momento della prenotazione, 5 € a persona."
+   ],
+   [
+    "Chiavi",
+    "Self check-in",
+    "Arrivate quando volete, senza orari da rispettare."
+   ],
+   [
+    "Pulizie",
+    "Ogni due notti",
+    "Ci pensiamo noi mentre siete fuori."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "04",
+   "Le chiavi delle camere"
+  ],
+  [
+   "02",
+   "La sala comune"
+  ],
+  [
+   "40",
+   "La camera familiare"
+  ],
+  [
+   "34",
+   "La camera arancio"
+  ],
+  [
+   "12",
+   "La finestra della singola"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-largo",
+   "Panorama di Siena"
+  ],
+  "t": "Da Porta Camollia *al Campo*"
+ },
+ "chiusura": {
+  "foto": "repertorio/siena-sera",
+  "t": "La vostra chiave *è già appesa*",
+  "p": "Scrivete a Costanza e scegliete il colore."
+ },
+ "contatti": {
+  "tel": "+393347412126",
+  "tel_testo": "+39 334 7412126",
+  "wa": "393347412126",
+  "email": "bblelupesiena@gmail.com",
+  "indirizzo": [
+   "Via Garibaldi 70",
+   "53100 Siena"
+  ]
+ }
+}

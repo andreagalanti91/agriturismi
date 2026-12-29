@@ -1,0 +1,96 @@
+{
+ "nome": "Le Conia",
+ "sigla": "C",
+ "comune": "Colle di Val d’Elsa",
+ "palette": "bosco",
+ "font": "fraunces",
+ "lat": 43.38481,
+ "lng": 11.093808,
+ "tipo": "Agriturismo",
+ "hero": {
+  "foto": [
+   "video/vigna",
+   "Una vigna in Toscana"
+  ],
+  "t": "Colle, *dalla parte della campagna*",
+  "p": "Appartamenti e camere in un antico casale a Coneo, tra uliveti e vigneti, con piscina sulle colline."
+ },
+ "casa": {
+  "k": "Il casale",
+  "t": "Rustico, *ma restaurato bene*",
+  "p": [
+   "Le Conia è un vecchio casale ristrutturato nel rispetto di com’era. Intorno ulivi, vigne e le strade che piacciono a chi va in bicicletta.",
+   "Colle di Val d’Elsa è a pochi minuti. San Gimignano, Siena e Monteriggioni si raggiungono tutte in giornata, tornando in tempo per un bagno."
+  ],
+  "punti": [
+   "Piscina affacciata sulle colline",
+   "Animali ammessi",
+   "Trekking e mountain bike"
+  ],
+  "foto": [
+   [
+    "luoghi/colle-val-delsa-g",
+    "Colle di Val d’Elsa"
+   ]
+  ],
+  "cta": [
+   "Il soggiorno",
+   "#servizi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/olive-piatto",
+   "Olive toscane"
+  ],
+  "t": "Tra gli ulivi *di Coneo*",
+  "p": "Il tempo qui lo decidono le olive e la vendemmia."
+ },
+ "servizi": {
+  "k": "Soggiorno",
+  "t": "Appartamenti *e camere*",
+  "items": [
+   [
+    "Dormire",
+    "Indipendenti",
+    "Camere e appartamenti con bagno privato, cucina attrezzata, Wi-Fi e riscaldamento."
+   ],
+   [
+    "Piscina",
+    "All’aperto",
+    "In giardino, affacciata sulle colline."
+   ],
+   [
+    "Fuori",
+    "Barbecue e relax",
+    "Un’area per grigliare e angoli per leggere."
+   ],
+   [
+    "Due ruote",
+    "Mountain bike",
+    "Percorsi e sentieri tra le colline dei dintorni."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/elsa",
+   "La Val d’Elsa"
+  ],
+  "t": "Al centro *della Val d’Elsa*"
+ },
+ "chiusura": {
+  "foto": "repertorio/ulivi-luce",
+  "t": "Il casale *è aperto*",
+  "p": "Scriveteci le date e in quanti siete."
+ },
+ "contatti": {
+  "tel": "+393289517256",
+  "tel_testo": "+39 328 9517256",
+  "email": "leconia@libero.it",
+  "indirizzo": [
+   "Le Conia 42, località Coneo",
+   "53034 Colle di Val d’Elsa (SI)"
+  ]
+ }
+}

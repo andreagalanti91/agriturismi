@@ -1,0 +1,136 @@
+{
+ "nome": "Casa Grazia",
+ "sigla": "G",
+ "comune": "Greve in Chianti",
+ "palette": "rosa",
+ "font": "fraunces",
+ "lat": 43.577027,
+ "lng": 11.319999,
+ "tipo": "B&B",
+ "cin": "IT048021C2TFRVEVTX",
+ "hero": {
+  "foto": [
+   "01",
+   "Il giardino fiorito di Casa Grazia"
+  ],
+  "t": "La casa *di una pittrice*",
+  "p": "Un appartamento con giardino a Greve in Chianti, a dieci minuti a piedi dalla piazza."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "I quadri *li ha fatti lei*",
+  "p": [
+   "Le decorazioni alle pareti sono di Maria Grazia, che questa casa l’ha arredata e dipinta. È al piano terra di una piccola palazzina, in una zona tranquilla del paese.",
+   "La cucina si apre su un terrazzino che guarda la campagna, la camera su un giardino. In mezzo ci state voi."
+  ],
+  "punti": [
+   "Giardino e terrazzino",
+   "Posti per tre persone",
+   "Parcheggio libero davanti"
+  ],
+  "foto": [
+   [
+    "03",
+    "Il terrazzino"
+   ],
+   [
+    "13",
+    "La cucina con la porta sul verde"
+   ]
+  ],
+  "cta": [
+   "Gli spazi",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/caffe",
+   "Un caffè la mattina"
+  ],
+  "t": "Il caffè *si prende fuori*",
+  "p": "E nel pomeriggio, allo stesso tavolino, un bicchiere di Chianti."
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "Tutto l’appartamento *è vostro*",
+  "items": [
+   {
+    "nome": "La camera",
+    "foto": "21",
+    "specs": "Matrimoniale e singolo",
+    "p": "Letto in ferro battuto, armadio antico e porta sul giardino."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "14",
+    "specs": "Attrezzata",
+    "p": "Con il divano, la tavola e il terrazzino sulla campagna."
+   },
+   {
+    "nome": "Il giardino",
+    "foto": "10",
+    "specs": "All’aperto",
+    "p": "Fiori, pietra e un tavolo all’ombra."
+   }
+  ]
+ },
+ "esperienza": {
+  "k": "La bottega",
+  "t": "Provate *a dipingere*",
+  "p": [
+   "Maria Grazia fa anche corsi creativi alla Bottega d’Arte, in paese. Si impara una tecnica, si torna a casa con qualcosa fatto con le proprie mani.",
+   "Se vi interessa, ditelo quando prenotate."
+  ],
+  "foto": [
+   [
+    "17",
+    "La camera con i quadri di casa"
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "08",
+   "Il mercato in piazza a Greve"
+  ],
+  [
+   "15",
+   "I gerani sul terrazzino"
+  ],
+  [
+   "12",
+   "Il divano patchwork"
+  ],
+  [
+   "09",
+   "Le biciclette sulle strade bianche"
+  ],
+  [
+   "22",
+   "La camera"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-colline",
+   "Colline del Chianti"
+  ],
+  "t": "Greve, Montefioralle, *le vigne*"
+ },
+ "chiusura": {
+  "foto": "repertorio/chianti-alba",
+  "t": "Il giardino *è già fiorito*",
+  "p": "Scrivete a Maria Grazia, risponde lei."
+ },
+ "contatti": {
+  "tel": "+393382794796",
+  "tel_testo": "+39 338 2794796",
+  "wa": "393382794796",
+  "email": "mg.bartali@hotmail.it",
+  "indirizzo": [
+   "Via Danimarca 82",
+   "50022 Greve in Chianti (FI)"
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "nome": "Totti",
+ "sigla": "T",
+ "comune": "San Gimignano",
+ "palette": "rosa",
+ "font": "cormorant",
+ "lat": 43.469293,
+ "lng": 11.041286,
+ "tipo": "Affittacamere",
+ "cin": "IT052028C2XNLMM23A",
+ "hero": {
+  "foto": [
+   "repertorio/sg-cisterna",
+   "Piazza della Cisterna a San Gimignano"
+  ],
+  "t": "In un collegio *del Quattrocento*",
+  "p": "Due camere in via Mainardi, dentro le mura di San Gimignano, a 300 metri da Piazza della Cisterna."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Il Collegio *Mainardi*",
+  "p": [
+   "Nel 1400 qui c’era il Collegio Mainardi. Le nostre camere sono ricavate da uno dei suoi saloni e ne conservano le vecchie mura: travi con i capitelli, pavimenti in cotto, pareti in pietra.",
+   "Ci affacciamo su via San Matteo, la strada che porta dritta in Piazza del Duomo. La Rocca di Montestaffoli e il percorso della Francigena sono qui accanto."
+  ],
+  "punti": [
+   "Dentro le mura",
+   "Animali ammessi",
+   "Bagno privato"
+  ],
+  "foto": [
+   [
+    "28",
+    "La cucina rosa con il lavello in pietra"
+   ],
+   [
+    "32",
+    "I soffitti con le travi"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/sg-notte",
+   "San Gimignano di notte"
+  ],
+  "t": "Quando i pullman *se ne vanno*",
+  "p": "San Gimignano la sera è un’altra città. Voi ci dormite dentro."
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Due camere, *o tutta la casa*",
+  "lead": "Si prendono separate oppure insieme, come un appartamento per famiglie e gruppi.",
+  "items": [
+   {
+    "nome": "Doppia Standard",
+    "foto": "07",
+    "specs": "15 m² · 2 ospiti",
+    "p": "Verde, con il lampadario e le travi. Frigo, microonde e bollitore."
+   },
+   {
+    "nome": "Doppia Superiore",
+    "foto": "10",
+    "specs": "30 m² · 3 ospiti",
+    "p": "Blu e più grande, con il divano letto e un angolo per mangiare."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Quello che *serve*",
+  "items": [
+   [
+    "Arrivo",
+    "Dalle 16 alle 19",
+    "Si riparte entro le 10. I bagagli possono restare da noi."
+   ],
+   [
+    "In camera",
+    "Frigo e bollitore",
+    "Anche microonde, ventilatore e asciugacapelli."
+   ],
+   [
+    "Wi-Fi",
+    "Gratuito",
+    "In tutta la casa."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "26",
+   "La camera con il tavolino"
+  ],
+  [
+   "36",
+   "Travi e capitelli"
+  ],
+  [
+   "31",
+   "La nicchia in mattoni"
+  ],
+  [
+   "27",
+   "La cucina"
+  ],
+  [
+   "42",
+   "Il soggiorno rosa"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-largo",
+   "Le torri di San Gimignano"
+  ],
+  "t": "Quattordici torri *fuori dalla porta*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-tramonto",
+  "t": "Restate *per la sera*",
+  "p": "Scriveteci le date e quale camera preferite."
+ },
+ "contatti": {
+  "tel": "+393294790375",
+  "tel_testo": "+39 329 4790375",
+  "email": "tottipalazzomainardi@outlook.it",
+  "indirizzo": [
+   "Via Mainardi 6",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

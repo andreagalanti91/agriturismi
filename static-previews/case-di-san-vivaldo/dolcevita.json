@@ -1,0 +1,167 @@
+{
+ "nome": "Le Case di San Vivaldo",
+ "sigla": "V",
+ "comune": "Montaione",
+ "palette": "bosco",
+ "font": "fraunces",
+ "lat": 43.523355,
+ "lng": 10.894074,
+ "tipo": "Agriturismo",
+ "cin": "IT048027B5E8F968IQ",
+ "hero": {
+  "foto": [
+   "00",
+   "Una tavola in terrazza con vista sulle colline"
+  ],
+  "t": "Cena in terrazza, *colline davanti*",
+  "p": "Appartamenti in un borgo di pietra accanto al Sacro Monte di San Vivaldo, con piscina, tennis e boschi."
+ },
+ "casa": {
+  "k": "Il borgo",
+  "t": "Pietra calda, *aria di bosco*",
+  "p": [
+   "A seicento metri dal monastero di San Vivaldo c’è un piccolo borgo in pietra, con i pini, le rampicanti e i portoni di legno. Le nostre case sono qui.",
+   "Dalle terrazze si vedono le colline una dietro l’altra. Dietro casa partono i sentieri, e poco lontano c’è un laghetto."
+  ],
+  "punti": [
+   "Piscina con solarium",
+   "Campo da tennis",
+   "Ricarica per auto elettriche"
+  ],
+  "foto": [
+   [
+    "09",
+    "Il borgo al tramonto"
+   ],
+   [
+    "12",
+    "Un portone con i rampicanti"
+   ]
+  ],
+  "cta": [
+   "Gli appartamenti",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "33",
+   "Le colline intorno a San Vivaldo"
+  ],
+  "t": "Una collina *dietro l’altra*",
+  "p": "Nelle giornate limpide lo sguardo arriva lontano."
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Da due persone *a una famiglia intera*",
+  "lead": "Tutti con cucina e bagno, da 41 a 107 m². Molti hanno una terrazza panoramica.",
+  "items": [
+   {
+    "nome": "Una camera",
+    "foto": "66",
+    "specs": "Da 41 a 47 m²",
+    "p": "Per una coppia, con terrazza."
+   },
+   {
+    "nome": "Due camere",
+    "foto": "65",
+    "specs": "Da 55 a 78 m²",
+    "p": "La misura più richiesta, alcuni con aria condizionata."
+   },
+   {
+    "nome": "Tre camere",
+    "foto": "48",
+    "specs": "Da 92 a 96 m²",
+    "p": "Per famiglie grandi o due coppie di amici."
+   },
+   {
+    "nome": "La maisonette",
+    "foto": "64",
+    "specs": "107 m² · 2 camere",
+    "p": "Su due piani, con il camino e l’ingresso indipendente."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Il trampolino, *poi il bosco*",
+  "p": "Ombrelloni, solarium e pini tutt’intorno. Aperta in stagione.",
+  "foto": [
+   "14",
+   "La piscina del borgo"
+  ],
+  "inset": [
+   "18",
+   "La piscina vista dal giardino"
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Qui non *ci si annoia*",
+  "items": [
+   [
+    "Sport",
+    "Tennis e ping-pong",
+    "E biciclette, con un posto dove lasciarle."
+   ],
+   [
+    "Bambini",
+    "Area giochi",
+    "Altalene, scivolo e un prato grande."
+   ],
+   [
+    "Spesa",
+    "Bar e minimarket",
+    "Per le cose dimenticate."
+   ],
+   [
+    "Fattoria",
+    "Olio e marmellate",
+    "Fatti da noi, da portare a casa."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "25",
+   "La terrazza con i tavoli"
+  ],
+  [
+   "31",
+   "Il laghetto"
+  ],
+  [
+   "44",
+   "Una camera"
+  ],
+  [
+   "13",
+   "L’olio della casa"
+  ],
+  [
+   "16",
+   "La piscina di sera"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "03",
+   "Le colline viste dal borgo"
+  ],
+  "t": "Tra San Gimignano *e Volterra*"
+ },
+ "chiusura": {
+  "foto": "22",
+  "t": "Il sole scende *dietro i cipressi*",
+  "p": "Diteci in quanti siete: troviamo la casa giusta."
+ },
+ "contatti": {
+  "tel": "+393338453402",
+  "tel_testo": "+39 333 8453402",
+  "email": "almamater.sanvivaldo@outlook.it",
+  "indirizzo": [
+   "Via San Vivaldo 62",
+   "50050 Montaione (FI)"
+  ]
+ }
+}

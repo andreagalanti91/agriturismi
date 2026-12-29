@@ -1,0 +1,148 @@
+{
+ "nome": "Casa Cecchi",
+ "sigla": "CC",
+ "comune": "Siena",
+ "palette": "terra",
+ "font": "playfair",
+ "lat": 43.296016,
+ "lng": 11.357866,
+ "tipo": "B&B",
+ "hero": {
+  "foto": [
+   "47",
+   "La casa colonica di Casa Cecchi al tramonto"
+  ],
+  "t": "Mattoni, cipressi *e Siena là in fondo*",
+  "p": "Quattro camere in una casa colonica in Strada d’Istieto, a dieci minuti d’auto da Piazza del Campo."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Il numero *71*",
+  "p": [
+   "Un viale, i cipressi, una casa di mattoni con le persiane. Casa Cecchi è campagna vera, ma dal prato si vede lo skyline di Siena.",
+   "Le camere hanno travi e cotto. Fuori ci sono i tavoli sotto il pergolato, dove la sera si accende una luce e si resta a parlare."
+  ],
+  "punti": [
+   "Parcheggio gratuito",
+   "Giardino con tavoli",
+   "Aria condizionata"
+  ],
+  "foto": [
+   [
+    "44",
+    "I tavoli la sera"
+   ],
+   [
+    "43",
+    "Le rose davanti alla casa"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "50",
+   "La casetta di mattoni tra i cipressi, la sera"
+  ],
+  "t": "Quando si accende *la luce fuori*",
+  "p": "Un bicchiere, il pergolato, nessuna fretta di rientrare."
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Quattro camere *sotto le travi*",
+  "lead": "Tutte con bagno privato, TV satellitare, Wi-Fi e scrivania.",
+  "items": [
+   {
+    "nome": "La camera a righe",
+    "foto": "18",
+    "specs": "Matrimoniale",
+    "p": "La parete bianca e rossa si ricorda."
+   },
+   {
+    "nome": "La camera in ferro battuto",
+    "foto": "16",
+    "specs": "Matrimoniale",
+    "p": "Mobili di famiglia e il soffitto a travi."
+   },
+   {
+    "nome": "La camera chiara",
+    "foto": "26",
+    "specs": "Matrimoniale",
+    "p": "Lampada da lettura e finestra sul verde."
+   },
+   {
+    "nome": "La doppia",
+    "foto": "04",
+    "specs": "Due letti",
+    "p": "Per amici o colleghi di viaggio."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Le cose *che contano*",
+  "items": [
+   [
+    "Auto",
+    "Si parcheggia qui",
+    "Gratis, davanti alla casa. Il centro è a 10 minuti."
+   ],
+   [
+    "Pausa",
+    "Tè e caffè",
+    "Bollitore, microonde e frigo a disposizione."
+   ],
+   [
+    "Fuori",
+    "Area picnic",
+    "Portatevi qualcosa di buono dal mercato."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "39",
+   "La casa tra i pini"
+  ],
+  [
+   "35",
+   "La saletta con il camino"
+  ],
+  [
+   "58",
+   "Le mongolfiere su Siena"
+  ],
+  [
+   "13",
+   "La camera in ferro battuto"
+  ],
+  [
+   "53",
+   "Il giardino dall’alto"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/crete-rosa",
+   "Le Crete Senesi al tramonto"
+  ],
+  "t": "Siena da una parte, *le Crete dall’altra*"
+ },
+ "chiusura": {
+  "foto": "repertorio/cipressi",
+  "t": "In fondo *al viale*",
+  "p": "Scriveteci: vi diciamo quale camera è libera."
+ },
+ "contatti": {
+  "tel": "+393393723598",
+  "tel_testo": "+39 339 3723598",
+  "email": "casacecchisiena@gmail.com",
+  "indirizzo": [
+   "Strada d’Istieto 71",
+   "53100 Siena"
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "nome": "L’Apicorno",
+ "sigla": "A",
+ "comune": "Barberino Tavarnelle",
+ "palette": "olivo",
+ "font": "fraunces",
+ "lat": 43.53181,
+ "lng": 11.26061,
+ "tipo": "Agricampeggio",
+ "hero": {
+  "foto": [
+   "04",
+   "L’uliveto dell’agricampeggio con le colline del Chianti"
+  ],
+  "t": "Una tenda *tra ulivi e capre*",
+  "p": "Otto piazzole in una piccola fattoria del Chianti, con il formaggio fresco e il miele fatti qui."
+ },
+ "casa": {
+  "k": "La fattoria",
+  "t": "Un Chianti *che non vi aspettate*",
+  "p": [
+   "L’Apicorno è l’agricampeggio di Marta e Pietro: un uliveto, un boschetto, le capre, le api. Si pianta la tenda o si parcheggia il camper, e la giornata prende il passo degli animali.",
+   "Se vi incuriosisce sapere come nascono il miele e il formaggio di capra, vi facciamo vedere volentieri il nostro lavoro di ogni giorno."
+  ],
+  "punti": [
+   "Otto piazzole con luce e corrente",
+   "Cani benvenuti, al guinzaglio",
+   "Adatto ai bambini"
+  ],
+  "foto": [
+   [
+    "27",
+    "Le capre della fattoria"
+   ],
+   [
+    "10",
+    "Un’amaca tra gli ulivi"
+   ]
+  ],
+  "cta": [
+   "Le piazzole",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/api",
+   "Api al lavoro"
+  ],
+  "t": "Il miele *nasce qui accanto*",
+  "p": "Le arnie, la mungitura, il caglio: chi vuole può venire a vedere."
+ },
+ "alloggi": {
+  "k": "Piazzole",
+  "t": "Scegliete *la vostra ombra*",
+  "lead": "Otto piazzole per tende, van, roulotte e camper fino a 6 metri, tutte con punto luce e allaccio elettrico. Fino a 4 ospiti ciascuna.",
+  "items": [
+   {
+    "nome": "In tenda",
+    "foto": "03",
+    "specs": "Punto luce e corrente",
+    "p": "Prato, ulivi e un’amaca da appendere tra due tronchi."
+   },
+   {
+    "nome": "Van e camper",
+    "foto": "01",
+    "specs": "Fino a 6 metri",
+    "p": "Allaccio elettrico compreso. Non c’è scarico per le acque grigie."
+   },
+   {
+    "nome": "Roulotte",
+    "foto": "14",
+    "specs": "Ai margini del bosco",
+    "p": "Più ombra, e la fattoria a due passi."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Poche cose, *fatte bene*",
+  "items": [
+   [
+    "Bagni",
+    "A pochi metri",
+    "Tre bagni, docce interne ed esterne e una toilette attrezzata per disabili."
+   ],
+   [
+    "Acqua",
+    "Zona lavaggio",
+    "Lavelli per le stoviglie e vasche per il bucato."
+   ],
+   [
+    "Tavola",
+    "I prodotti della fattoria",
+    "Formaggio di capra e miele, in certi periodi dell’anno si possono comprare qui."
+   ],
+   [
+    "Arrivo",
+    "Dalle 13 alle 23",
+    "Si può arrivare in autonomia. Si riparte entro le 15."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "29",
+   "Le biciclette al tramonto"
+  ],
+  [
+   "23",
+   "L’uliveto"
+  ],
+  [
+   "06",
+   "Il tavolo sotto la pergola"
+  ],
+  [
+   "08",
+   "La strada bianca verso la fattoria"
+  ],
+  [
+   "21",
+   "Una bottiglia di rosso"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/chianti-volpaia",
+   "Colline del Chianti"
+  ],
+  "t": "Firenze e Siena, *con la tenda montata*"
+ },
+ "chiusura": {
+  "foto": "13",
+  "t": "Una notte *sotto gli ulivi*",
+  "p": "Scrivete a Marta: vi dice se c’è posto."
+ },
+ "contatti": {
+  "tel": "+393381195275",
+  "tel_testo": "+39 338 1195275",
+  "email": "martabuon@gmail.com",
+  "indirizzo": [
+   "Strada Sicelle 2",
+   "50028 Barberino Tavarnelle (FI)"
+  ]
+ }
+}

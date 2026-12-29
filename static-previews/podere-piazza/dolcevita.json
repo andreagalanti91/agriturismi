@@ -1,0 +1,147 @@
+{
+ "nome": "Podere Piazza",
+ "sigla": "P",
+ "comune": "Siena",
+ "palette": "olivo",
+ "font": "playfair",
+ "lat": 43.30433,
+ "lng": 11.34301,
+ "tipo": "Casa vacanze",
+ "cin": "IT052032C2YWCSAERZ",
+ "hero": {
+  "foto": [
+   "05",
+   "Il giardino di Podere Piazza con i cipressi"
+  ],
+  "t": "Tre cipressi *e la valle*",
+  "p": "Una casa colonica tutta per voi, a 4 km da Piazza del Campo: tre camere, giardino, terrazza."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Campagna, *ma a Siena*",
+  "p": [
+   "Mattoni, travi, un arco che divide la cucina dal soggiorno. Podere Piazza è una casa intera di 120 metri quadrati, con l’ingresso indipendente e il camino.",
+   "In giardino si apparecchia sotto gli alberi, con il barbecue accanto. Siena è a pochi minuti d’auto."
+  ],
+  "punti": [
+   "Sei ospiti, tre camere",
+   "Giardino e barbecue",
+   "Animali su richiesta"
+  ],
+  "foto": [
+   [
+    "00",
+    "Il giardino visto dalla porta"
+   ],
+   [
+    "38",
+    "La casa e i cipressi"
+   ]
+  ],
+  "cta": [
+   "Gli spazi",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "37",
+   "La vista dal podere sulle colline senesi"
+  ],
+  "t": "Questa *è la finestra*",
+  "p": "Colline, filari, qualche casa. Basta così."
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "120 metri *di casa*",
+  "items": [
+   {
+    "nome": "Le matrimoniali",
+    "foto": "20",
+    "specs": "Due camere",
+    "p": "Letti in ferro battuto e soffitti di legno."
+   },
+   {
+    "nome": "La camera doppia",
+    "foto": "34",
+    "specs": "Due letti singoli",
+    "p": "Per i ragazzi o per gli amici."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "08",
+    "specs": "Attrezzata",
+    "p": "Azzurra, con lavastoviglie, forno e un tavolo grande."
+   },
+   {
+    "nome": "Il soggiorno",
+    "foto": "15",
+    "specs": "Camino e divano letto",
+    "p": "Sotto l’arco, per le sere fresche."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Da *sapere*",
+  "items": [
+   [
+    "Arrivo",
+    "Dalle 15 alle 19",
+    "Si riparte entro le 10."
+   ],
+   [
+    "Bambini",
+    "Giochi all’aperto",
+    "Culla e babysitter su richiesta."
+   ],
+   [
+    "Auto",
+    "Parcheggio privato",
+    "Gratuito, davanti a casa."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "06",
+   "La terrazza"
+  ],
+  [
+   "14",
+   "L’arco del soggiorno"
+  ],
+  [
+   "07",
+   "Il tavolo in giardino"
+  ],
+  [
+   "23",
+   "La vasca"
+  ],
+  [
+   "01",
+   "I gerani alle finestre"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/siena-vigne",
+   "Siena oltre le vigne"
+  ],
+  "t": "Il Campo *a quattro chilometri*"
+ },
+ "chiusura": {
+  "foto": "04",
+  "t": "Si apparecchia *in giardino*",
+  "p": "Chiamateci e dite in quanti siete."
+ },
+ "contatti": {
+  "tel": "+393356455085",
+  "tel_testo": "+39 335 6455085",
+  "indirizzo": [
+   "Via delle Luglie 49",
+   "53100 Siena"
+  ]
+ }
+}

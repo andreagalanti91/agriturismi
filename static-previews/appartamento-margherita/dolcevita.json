@@ -1,0 +1,147 @@
+{
+ "nome": "Margherita",
+ "sigla": "M",
+ "comune": "San Gimignano",
+ "palette": "terra",
+ "font": "cormorant",
+ "lat": 43.46794,
+ "lng": 11.04455,
+ "tipo": "Appartamento",
+ "hero": {
+  "foto": [
+   "08",
+   "La terrazza in pietra con vista sui tetti"
+  ],
+  "t": "Un balcone di pietra *sulle colline*",
+  "p": "Due camere nel centro storico di San Gimignano, a due passi da Piazza della Cisterna."
+ },
+ "casa": {
+  "k": "La casa",
+  "t": "Antica dimora, *in stile toscano*",
+  "p": [
+   "Siamo Stefania e Margherita, e questa è la nostra casa in via Santo Stefano, accanto al vecchio carcere di San Domenico. Travi, letti in ferro, la credenza di famiglia.",
+   "Una delle due camere si affaccia su un balcone in pietra. Da lì si vedono le colline del Chianti."
+  ],
+  "punti": [
+   "Fino a cinque ospiti",
+   "Biancheria compresa",
+   "Un dono di benvenuto"
+  ],
+  "foto": [
+   [
+    "13",
+    "Il balcone in pietra"
+   ],
+   [
+    "20",
+    "Il portone"
+   ]
+  ],
+  "cta": [
+   "Gli spazi",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "27",
+   "Il tramonto da San Gimignano"
+  ],
+  "t": "Il tramonto *si vede da casa*",
+  "p": "E poi la città con le luci basse e i suoi pochi rumori."
+ },
+ "alloggi": {
+  "k": "Spazi",
+  "t": "Quattro stanze *e una vista*",
+  "items": [
+   {
+    "nome": "La camera grande",
+    "foto": "05",
+    "specs": "Letto matrimoniale",
+    "p": "Un tappeto rosso, la finestra spessa delle case antiche."
+   },
+   {
+    "nome": "La seconda camera",
+    "foto": "12",
+    "specs": "Letto in ferro battuto",
+    "p": "L’armadio di legno chiaro e la luce della mattina."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "11",
+    "specs": "Attrezzata",
+    "p": "Il tavolo di marmo, le tende a quadri, i piatti appesi."
+   },
+   {
+    "nome": "Il soggiorno",
+    "foto": "04",
+    "specs": "Con divano",
+    "p": "Per il quinto ospite, o per la pennica."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Da sapere",
+  "t": "Facile *anche in centro*",
+  "items": [
+   [
+    "Bagagli",
+    "Davanti alla porta",
+    "Si arriva in auto per scaricare, poi si parcheggia fuori."
+   ],
+   [
+    "Bucato",
+    "Su richiesta",
+    "Laviamo e asciughiamo noi, a un prezzo da concordare."
+   ],
+   [
+    "Clima",
+    "Riscaldamento",
+    "Compreso nel prezzo. Le camere hanno l’aria condizionata."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "01",
+   "Il tavolo in terrazza"
+  ],
+  [
+   "06",
+   "La cucina"
+  ],
+  [
+   "02",
+   "L’armadio intarsiato"
+  ],
+  [
+   "10",
+   "La credenza"
+  ],
+  [
+   "18",
+   "La vecchia bilancia"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-torri",
+   "Le torri di San Gimignano"
+  ],
+  "t": "Le mura, i musei, *la piazza*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-alba",
+  "t": "Vi aspettiamo *in due*",
+  "p": "Scrivete a Stefania: il dono di benvenuto è già pronto."
+ },
+ "contatti": {
+  "tel": "+393388500864",
+  "tel_testo": "+39 338 8500864",
+  "email": "stefyb67@hotmail.com",
+  "indirizzo": [
+   "Via Santo Stefano 29",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

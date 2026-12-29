@@ -1,0 +1,174 @@
+{
+ "nome": "Il Monchino",
+ "sigla": "M",
+ "comune": "San Gimignano",
+ "palette": "vino",
+ "font": "playfair",
+ "lat": 43.476566,
+ "lng": 11.060101,
+ "tipo": "Agriturismo",
+ "cin": "IT052028B5Q5G5ZW3B",
+ "hero": {
+  "foto": [
+   "02",
+   "La casa colonica del Monchino"
+  ],
+  "t": "Tra i primi *a crederci*",
+  "p": "Dagli anni Ottanta ospitiamo in mezzo alle nostre vigne, su una collina a 2 km da San Gimignano."
+ },
+ "casa": {
+  "k": "La storia",
+  "t": "Martina, *poi Fiammetta*",
+  "p": [
+   "Negli anni Ottanta l’agriturismo era una scommessa e Martina la fece. Oggi ad accogliere gli ospiti c’è sua figlia Fiammetta, con la stessa idea di allora: qui ci si deve sentire amici.",
+   "Le case coloniche fanno parte di un nucleo che risale al 1200. Dalla cima della collina, nelle giornate limpide, si vedono le Alpi Apuane da una parte e Castellina dall’altra."
+  ],
+  "punti": [
+   "A 2 km da San Gimignano",
+   "Colazione compresa",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "31",
+    "Il glicine sulla pergola"
+   ],
+   [
+    "10",
+    "La sala della colazione"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/uva-bianca",
+   "Uva bianca in vigna"
+  ],
+  "t": "La Vernaccia *la facciamo noi*",
+  "p": "E il Chianti Colli Senesi, la grappa, l’olio extravergine."
+ },
+ "esperienza": {
+  "k": "La cantina",
+  "t": "Vino, olio *e una fetta di torta*",
+  "p": [
+   "Il borgo è dentro la nostra azienda agricola: le vigne e gli ulivi che vedete dalla finestra sono quelli che lavoriamo. In fattoria si comprano Vernaccia di San Gimignano DOCG, Chianti Colli Senesi DOCG, grappa e olio.",
+   "I gruppi, su prenotazione, visitano le cantine e assaggiano."
+  ],
+  "foto": [
+   [
+    "40",
+    "La crostata fatta in casa"
+   ],
+   [
+    "07",
+    "La colazione"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "La casa colonica *e l’ex fienile*",
+  "lead": "Doppie e triple tra 15 e 19 m², tutte con bagno privato, aria condizionata, minifrigo e arredi toscani.",
+  "items": [
+   {
+    "nome": "Camere doppie",
+    "foto": "04",
+    "specs": "Da 15 a 19 m² · 2 ospiti",
+    "p": "Cotto e travi, con la vista sul giardino e sulla campagna."
+   },
+   {
+    "nome": "Camere triple",
+    "foto": "46",
+    "specs": "19 m² · 3 ospiti",
+    "p": "Una doppia con un letto in più, per chi viaggia con un figlio o un amico."
+   },
+   {
+    "nome": "La veranda",
+    "foto": "37",
+    "specs": "Per tutti",
+    "p": "Grandi archi vetrati, il camino, le poltrone di vimini."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Un bordo *pieno di cielo*",
+  "p": "La terrazza guarda il Chianti. È riservata a chi dorme da noi.",
+  "foto": [
+   "16",
+   "La piscina al tramonto"
+  ],
+  "inset": [
+   "55",
+   "La piscina e la valle"
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Le giornate *al Monchino*",
+  "items": [
+   [
+    "Bici",
+    "Anche elettriche",
+    "Si noleggiano qui. Organizziamo giri con la guida."
+   ],
+   [
+    "Pulizie",
+    "Ogni giorno",
+    "La biancheria si cambia ogni tre."
+   ],
+   [
+    "Lingue",
+    "Tre",
+    "Italiano, inglese e francese."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "22",
+   "La veranda la sera"
+  ],
+  [
+   "19",
+   "La piscina tra le colline"
+  ],
+  [
+   "13",
+   "Le tende a bordo vasca"
+  ],
+  [
+   "65",
+   "Una camera"
+  ],
+  [
+   "52",
+   "Il podere dall’alto"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-vigna",
+   "San Gimignano oltre le vigne"
+  ],
+  "t": "Le torri *oltre i filari*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-autunno",
+  "t": "Passate *a trovarci*",
+  "p": "Scrivete a Fiammetta: noi siamo qui."
+ },
+ "contatti": {
+  "tel": "+393333965343",
+  "tel_testo": "+39 333 3965343",
+  "email": "az.agr.monchino@libero.it",
+  "indirizzo": [
+   "Località Casale 12",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

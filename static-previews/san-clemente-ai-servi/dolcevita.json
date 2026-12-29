@@ -1,0 +1,96 @@
+{
+ "nome": "San Clemente ai Servi",
+ "sigla": "S",
+ "comune": "Siena",
+ "palette": "notte",
+ "font": "cormorant",
+ "lat": 43.31572,
+ "lng": 11.33795,
+ "tipo": "Foresteria",
+ "hero": {
+  "foto": [
+   "00",
+   "La basilica di San Clemente in Santa Maria dei Servi"
+  ],
+  "t": "Un letto *per chi cammina*",
+  "p": "L’ospitalità dei Servi di Maria per i pellegrini della Via Francigena, dentro Siena."
+ },
+ "casa": {
+  "k": "La foresteria",
+  "t": "Aperta *dal 2017*",
+  "p": [
+   "Nell’ottobre del 2017 la comunità ha liberato alcune stanze del monastero per accogliere i pellegrini, secondo la tradizione dell’Ordine.",
+   "La Francigena passa davanti alla porta. Chi vuole può unirsi alla preghiera della comunità, alle 7 del mattino e alle 18:30."
+  ],
+  "punti": [
+   "A offerta libera",
+   "Aperta tutto l’anno",
+   "Sulla Via Francigena"
+  ],
+  "foto": [
+   [
+    "luoghi/siena-g",
+    "Siena"
+   ]
+  ],
+  "cta": [
+   "L’accoglienza",
+   "#servizi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/siena-alba",
+   "Siena all’alba"
+  ],
+  "t": "Si riparte *con la luce*",
+  "p": "Prima la preghiera, poi Porta Romana e di nuovo la strada."
+ },
+ "servizi": {
+  "k": "Accoglienza",
+  "t": "Dodici posti, *quattro stanze*",
+  "items": [
+   [
+    "Dormire",
+    "Quattro triple",
+    "Quattro bagni con doccia e acqua calda."
+   ],
+   [
+    "Arrivo",
+    "Dalle 17",
+    "I gruppi è meglio che prenotino. La credenziale non è obbligatoria."
+   ],
+   [
+    "Letto",
+    "Portate il sacco a pelo",
+    "Coperte, coprimaterassi e federe ci sono."
+   ],
+   [
+    "A disposizione",
+    "Cucina, bucato, Wi-Fi",
+    "E un posto per le biciclette."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/siena-largo",
+   "Panorama di Siena"
+  ],
+  "t": "Dai Servi *si vede tutta Siena*"
+ },
+ "chiusura": {
+  "foto": "repertorio/siena-stelle",
+  "t": "Bussate, *vi apriamo*",
+  "p": "Fra Enrico e fra Stefano vi rispondono al telefono."
+ },
+ "contatti": {
+  "tel": "+390577222633",
+  "tel_testo": "0577 222633",
+  "email": "weabis1233@gmail.com",
+  "indirizzo": [
+   "Piazza Manzoni 5",
+   "53100 Siena"
+  ]
+ }
+}

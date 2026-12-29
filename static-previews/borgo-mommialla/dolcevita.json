@@ -1,0 +1,140 @@
+{
+ "nome": "Borgo Mommialla",
+ "sigla": "M",
+ "comune": "Gambassi Terme",
+ "palette": "terra",
+ "font": "playfair",
+ "lat": 43.474119,
+ "lng": 10.923629,
+ "tipo": "Case vacanze",
+ "hero": {
+  "foto": [
+   "a00",
+   "La piscina a sfioro di Borgo Mommialla"
+  ],
+  "t": "L’acqua finisce *dove comincia la valle*",
+  "p": "Tre case in un borgo restaurato vicino a Gambassi Terme, con un parco e una piscina a sfioro."
+ },
+ "casa": {
+  "k": "Il borgo",
+  "t": "Persiane rosse, *pietra, colore*",
+  "p": [
+   "Borgo Mommialla è stato ristrutturato da cima a fondo e diviso in più case. Dentro è una sorpresa: cucine viola, maioliche rosse, scale dipinte, baldacchini di pizzo.",
+   "Fuori c’è un parco grande, da dividere con pochi."
+  ],
+  "punti": [
+   "Piscina a sfioro con idromassaggio",
+   "Aria condizionata e Wi-Fi",
+   "Parcheggio gratuito"
+  ],
+  "foto": [
+   [
+    "a40",
+    "La casa in pietra"
+   ],
+   [
+    "a38",
+    "Il prato"
+   ]
+  ],
+  "cta": [
+   "Le case",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "a11",
+   "La scala dipinta della Casa dell’artista"
+  ],
+  "t": "Si sale *dentro un dipinto*",
+  "p": "Nella Casa dell’artista anche la scala racconta la Toscana."
+ },
+ "alloggi": {
+  "k": "Case",
+  "t": "Una per *ogni compagnia*",
+  "items": [
+   {
+    "nome": "Casa dell’artista",
+    "foto": "a05",
+    "specs": "150 m² · 6 ospiti · 4 camere",
+    "p": "Due piani, quattro bagni, giardino privato e terrazza coperta."
+   },
+   {
+    "nome": "Casa Alessandra",
+    "foto": "c01",
+    "specs": "100 m² · 4 ospiti · 3 camere",
+    "p": "Al primo piano, con tre bagni e il camino."
+   },
+   {
+    "nome": "La Casina",
+    "foto": "b03",
+    "specs": "45 m² · 2 ospiti · 1 camera",
+    "p": "Per una coppia, a due passi dalla piscina."
+   }
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Pronte *da abitare*",
+  "items": [
+   [
+    "Piscina",
+    "A sfioro",
+    "Recintata, con angolo idromassaggio e doccia esterna."
+   ],
+   [
+    "Tavola",
+    "Barbecue",
+    "E tavoli all’aperto per ogni casa."
+   ],
+   [
+    "Arrivo",
+    "In autonomia",
+    "Self check-in, senza orari stretti."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "a02",
+   "Il camino"
+  ],
+  [
+   "a14",
+   "Il soggiorno giallo"
+  ],
+  [
+   "a18",
+   "Il bagno rosso"
+  ],
+  [
+   "c07",
+   "Il letto in ferro battuto"
+  ],
+  [
+   "a32",
+   "La finestra sulla valle"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/papaveri",
+   "Papaveri nella campagna toscana"
+  ],
+  "t": "Tra Gambassi, San Gimignano *e Volterra*"
+ },
+ "chiusura": {
+  "foto": "repertorio/crete-alba",
+  "t": "Il borgo *è vostro*",
+  "p": "Diteci in quanti siete e quando arrivate."
+ },
+ "contatti": {
+  "tel": "+393356647170",
+  "tel_testo": "+39 335 6647170",
+  "indirizzo": [
+   "Borgo Mommialla",
+   "50050 Gambassi Terme (FI)"
+  ]
+ }
+}

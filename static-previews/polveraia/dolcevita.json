@@ -1,0 +1,129 @@
+{
+ "nome": "Polveraia",
+ "sigla": "P",
+ "comune": "San Gimignano",
+ "palette": "olivo",
+ "font": "newsreader",
+ "lat": 43.44461,
+ "lng": 11.04817,
+ "tipo": "Agriturismo",
+ "cin": "IT052028B56I36J2EJ",
+ "hero": {
+  "foto": [
+   "repertorio/sg-fiori",
+   "San Gimignano tra i fiori di campo"
+  ],
+  "t": "La casa *degli avi*",
+  "p": "Tre camere in un’azienda agricola biologica a 2 km da San Gimignano, con Daniela e Maurizio."
+ },
+ "casa": {
+  "k": "L’azienda",
+  "t": "Biologici *dal 2002*",
+  "p": [
+   "Alla Polveraia si fanno vino, olio e cereali. Ci sono anche il Vin Santo, le verdure dell’orto, la frutta quando è il momento, e poi i maiali, i cavalli, gli animali da cortile.",
+   "Daniela e Maurizio vi accolgono nella casa dei loro avi, ristrutturata senza toglierle il carattere. Ci abitano anche loro."
+  ],
+  "punti": [
+   "Azienda biologica",
+   "Animali ammessi",
+   "Sentieri a due passi"
+  ],
+  "foto": [
+   [
+    "00",
+    "La casa e i tulipani"
+   ],
+   [
+    "04",
+    "Il giardino tra gli ulivi"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "video/impasto",
+   "Un impasto lavorato a mano"
+  ],
+  "t": "Le torte *sono fatte in casa*",
+  "p": "Con brioche, affettati, pane, marmellata, frutta fresca. La colazione qui è una cosa seria."
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Tre camere, *tre ingressi*",
+  "lead": "Tutte matrimoniali, con ingresso indipendente. Si può affittare anche tutto l’appartamento, da 6 a 8 posti.",
+  "items": [
+   {
+    "nome": "La camera",
+    "foto": "01",
+    "specs": "Matrimoniale",
+    "p": "Letto in ferro, frigo, TV e riscaldamento autonomo."
+   },
+   {
+    "nome": "Il bagno",
+    "foto": "02",
+    "specs": "Privato in ogni camera",
+    "p": "Cotto, legno e una bella luce."
+   }
+  ]
+ },
+ "esperienza": {
+  "k": "La tavola",
+  "t": "A cena *con loro*",
+  "p": [
+   "Su richiesta si cena alla tavola dei proprietari: piatti semplici, toscani, con quello che dà la terra intorno.",
+   "È il modo migliore per farsi raccontare come si vive qui."
+  ],
+  "foto": [
+   [
+    "video/cena",
+    "Una tavola apparecchiata"
+   ]
+  ]
+ },
+ "servizi": {
+  "k": "Da sapere",
+  "t": "Arrivare *e restare*",
+  "items": [
+   [
+    "Arrivo",
+    "Dalle 16",
+    "Si riparte entro le 10."
+   ],
+   [
+    "Fattoria",
+    "Vendita diretta",
+    "Vino, olio e prodotti dell’orto."
+   ],
+   [
+    "Camminare",
+    "Sentieri di trekking",
+    "Alcuni passano vicino all’azienda."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/sg-campagna",
+   "La campagna di San Gimignano"
+  ],
+  "t": "Vigne, ulivi, *boschi*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-ulivi",
+  "t": "Un posto *a tavola*",
+  "p": "Scrivete a Daniela e Maurizio."
+ },
+ "contatti": {
+  "tel": "+390577941114",
+  "tel_testo": "0577 941114",
+  "email": "polveraia@tiscali.it",
+  "indirizzo": [
+   "Località Montauto 54",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "nome": "Il Colle",
+ "sigla": "C",
+ "comune": "Siena",
+ "palette": "ocra",
+ "font": "fraunces",
+ "lat": 43.308765,
+ "lng": 11.377752,
+ "tipo": "Agriturismo",
+ "cin": "IT052032B56VQ5CJDR",
+ "hero": {
+  "foto": [
+   "00",
+   "La piscina del Colle affacciata sulla campagna senese"
+  ],
+  "t": "Siena *all’orizzonte*",
+  "p": "Tre appartamenti su una collina a pochi chilometri dal centro, con una piscina da cui si vede la città."
+ },
+ "casa": {
+  "k": "Il podere",
+  "t": "Il colle *dà il nome*",
+  "p": [
+   "Il podere sta in cima a un colle, con Siena davanti e la campagna intorno. Ci si arriva per un viale di cipressi.",
+   "I proprietari abitano qui e sono sempre a disposizione, per un consiglio o per un problema da risolvere."
+  ],
+  "punti": [
+   "Piscina con vista su Siena",
+   "Animali ammessi",
+   "Parcheggio coperto"
+  ],
+  "foto": [
+   [
+    "09",
+    "L’ingresso con gli archi"
+   ],
+   [
+    "20",
+    "Il viale di cipressi"
+   ]
+  ],
+  "cta": [
+   "Gli appartamenti",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "51",
+   "Lo skyline di Siena visto dal podere"
+  ],
+  "t": "La città *è quella riga di torri*",
+  "p": "Pochi chilometri, ma da qui sembra un quadro."
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Tre case, *tre logge*",
+  "lead": "Al piano terra e al primo, da 50 a 85 m². Soggiorno, cucina, una o due camere con bagno e una loggia sul giardino.",
+  "items": [
+   {
+    "nome": "Una camera",
+    "foto": "30",
+    "specs": "50 m² · 2 ospiti",
+    "p": "Cucina bianca, travi e la loggia per la colazione."
+   },
+   {
+    "nome": "Due camere",
+    "foto": "36",
+    "specs": "85 m² · 4 ospiti",
+    "p": "Un arco vetrato grande e due bagni."
+   },
+   {
+    "nome": "Le camere",
+    "foto": "38",
+    "specs": "Biancheria compresa",
+    "p": "Letti in ferro battuto e tende leggere."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Un bagno *con vista*",
+  "p": "Lettini, ombrelloni e lo skyline di Siena oltre la siepe.",
+  "foto": [
+   "01",
+   "La piscina e le sdraio"
+  ],
+  "inset": [
+   "04",
+   "La piscina dall’alto"
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Tutto *quello che c’è fuori*",
+  "items": [
+   [
+    "Bici",
+    "Mountain bike",
+    "In dotazione, per le strade bianche dei dintorni."
+   ],
+   [
+    "Giardino",
+    "Barbecue e giochi",
+    "Tavoli all’ombra e spazio per i bambini."
+   ],
+   [
+    "In casa",
+    "TV e riscaldamento",
+    "Autonomo in ogni appartamento. Lavatrice a disposizione."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "10",
+   "La loggia"
+  ],
+  [
+   "22",
+   "Le biciclette"
+  ],
+  [
+   "25",
+   "I gerani"
+  ],
+  [
+   "54",
+   "Il tavolo sotto il pergolato"
+  ],
+  [
+   "05",
+   "L’ombrellone la sera"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/crete-blu",
+   "Le Crete Senesi"
+  ],
+  "t": "Siena, le Crete, *Montalcino*"
+ },
+ "chiusura": {
+  "foto": "repertorio/siena-vigne",
+  "t": "In cima *al colle*",
+  "p": "Scriveteci le date e in quanti siete."
+ },
+ "contatti": {
+  "tel": "+390577364795",
+  "tel_testo": "0577 364795",
+  "email": "ilcolle@interfree.it",
+  "indirizzo": [
+   "Strada del Tinaio 13, Ruffolo",
+   "53100 Siena"
+  ]
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "nome": "Villa L’Oliveta",
+ "sigla": "O",
+ "comune": "San Gimignano",
+ "palette": "olivo",
+ "font": "cormorant",
+ "lat": 43.461782,
+ "lng": 11.036357,
+ "tipo": "Camere con piscina",
+ "cin": "IT052028B4SOLIITDT",
+ "hero": {
+  "foto": [
+   "08",
+   "La piscina di Villa L’Oliveta"
+  ],
+  "t": "La piscina *tra gli olivi*",
+  "p": "Quattro camere con ingresso privato, a 500 metri dal centro storico di San Gimignano."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Frantoio, Leccino, *Moraiolo, Pendolino*",
+  "p": [
+   "Le camere hanno i nomi degli olivi toscani, scritti a mano su un cuore di ceramica. Sono al piano terra, ognuna con il suo ingresso.",
+   "Il centro si raggiunge a piedi. Al ritorno ci sono il giardino, l’ombra e una piscina nascosta dal verde."
+  ],
+  "punti": [
+   "Piscina in giardino",
+   "Parcheggio privato gratuito",
+   "Ingresso indipendente"
+  ],
+  "foto": [
+   [
+    "01",
+    "L’ingresso della villa"
+   ],
+   [
+    "14",
+    "Il giardino e la piscina"
+   ]
+  ],
+  "cta": [
+   "Le camere",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/sg-ulivi",
+   "Gli ulivi di San Gimignano"
+  ],
+  "t": "Cinquecento metri *dalle torri*",
+  "p": "Abbastanza vicini per andarci a piedi, abbastanza lontani per dormire."
+ },
+ "alloggi": {
+  "k": "Camere",
+  "t": "Quattro nomi *di olivo*",
+  "lead": "Tutte con bagno privato, aria condizionata, frigo, bollitore e TV satellitare. Pulizie ogni giorno.",
+  "items": [
+   {
+    "nome": "Matrimoniale Deluxe",
+    "foto": "16",
+    "specs": "22 m² · Vista piscina",
+    "p": "Letto in ferro battuto e scrivania."
+   },
+   {
+    "nome": "Tripla Deluxe",
+    "foto": "18",
+    "specs": "25 m² · Vista piscina",
+    "p": "Un matrimoniale e un singolo, spazio per tre."
+   },
+   {
+    "nome": "Matrimoniale",
+    "foto": "67",
+    "specs": "18 m² · Vista giardino",
+    "p": "Raccolta, con la toeletta bianca."
+   },
+   {
+    "nome": "Tripla",
+    "foto": "62",
+    "specs": "22 m² · Vista giardino",
+    "p": "Luminosa, con i lampadari di stoffa."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "L’ultimo bagno *di notte*",
+  "p": "Lettini, ombrelloni e luci accese la sera. Aperta da maggio a metà ottobre.",
+  "foto": [
+   "45",
+   "La piscina illuminata di notte"
+  ],
+  "inset": [
+   "11",
+   "La piscina dall’alto"
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Un soggiorno *facile*",
+  "items": [
+   [
+    "Arrivo",
+    "Dalle 14 alle 20",
+    "Si riparte entro le 10:30. I bagagli possono restare."
+   ],
+   [
+    "Fuori",
+    "Barbecue e picnic",
+    "In giardino, per una cena senza ristorante."
+   ],
+   [
+    "Lingue",
+    "Tre",
+    "Italiano, inglese e francese."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "36",
+   "Il salone"
+  ],
+  [
+   "29",
+   "Il nome di una camera"
+  ],
+  [
+   "25",
+   "Il bollitore e le tazze"
+  ],
+  [
+   "10",
+   "Il prato e i lampioni"
+  ],
+  [
+   "26",
+   "La toeletta"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-torri",
+   "Le torri di San Gimignano"
+  ],
+  "t": "La città delle torri, *a piedi*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-tramonto",
+  "t": "Scegliete *il vostro olivo*",
+  "p": "Scriveteci le date e in quanti siete."
+ },
+ "contatti": {
+  "tel": "+393488700876",
+  "tel_testo": "+39 348 8700876",
+  "email": "villaoliveta@libero.it",
+  "indirizzo": [
+   "Via G. Matteotti 45",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}
