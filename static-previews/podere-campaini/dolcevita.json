@@ -1,0 +1,192 @@
+{
+ "nome": "Podere Campaini",
+ "sigla": "C",
+ "comune": "Volterra",
+ "palette": "ocra",
+ "font": "playfair",
+ "lat": 43.46023,
+ "lng": 10.864872,
+ "tipo": "Agriturismo",
+ "hero": {
+  "foto": [
+   "fbc2f674",
+   "Volterra vista dal podere",
+   "70% 40%"
+  ],
+  "t": "Volterra, *tutta davanti*",
+  "p": "In cima a un viale di cipressi, tra 1200 ulivi, con la città etrusca di fronte."
+ },
+ "casa": {
+  "k": "La storia",
+  "t": "Dalla moda *agli ulivi*",
+  "p": [
+   "Dal 1976 la famiglia Campaini cuciva capi per le grandi firme italiane. L’olio era una passione, poi è diventato un mestiere.",
+   "Il podere compare già nel Catasto Leopoldino del 1820. Galliano, Stefania, Daiana e Cassandra lo hanno recuperato e dal 2010 aprono la porta agli ospiti."
+  ],
+  "punti": [
+   "Olio biologico IGP",
+   "Piscina di acqua salata",
+   "Animali ammessi"
+  ],
+  "foto": [
+   [
+    "480c3f56",
+    "Il viale di cipressi"
+   ],
+   [
+    "897c57fd",
+    "I tavoli all’aperto"
+   ]
+  ],
+  "cta": [
+   "Gli appartamenti",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "78438d1d",
+   "La campagna di Volterra d’estate"
+  ],
+  "t": "D’estate è oro, *a primavera è verde*",
+  "p": "La campagna cambia colore, Volterra resta lì."
+ },
+ "esperienza": {
+  "k": "L’oliveta",
+  "t": "Milleduecento alberi *piantati da noi*",
+  "p": [
+   "L’oliveta è nata da zero, insieme al podere. Oggi dà un extravergine biologico e IGP che si compra in casa.",
+   "C’è anche un gin alla melagrana, e un bar tutto nostro, il Moon Bar."
+  ],
+  "foto": [
+   [
+    "22d95a4e",
+    "Le olive e la casa in pietra"
+   ],
+   [
+    "acd1f4fb",
+    "L’aperitivo sotto il gazebo"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Ognuno *con il suo nome*",
+  "lead": "Cucina in muratura, travi, Wi-Fi e uno spazio all’aperto. A Lajatico c’è anche una casa intera, La Bella.",
+  "items": [
+   {
+    "nome": "Edera",
+    "foto": "36f9406c",
+    "specs": "Nella casa antica · Camino",
+    "p": "Volte a botte originali, pietra a vista e pavimenti in travertino."
+   },
+   {
+    "nome": "Alchechengi",
+    "foto": "3a7b539a",
+    "specs": "2 camere · 2 bagni · Primo piano",
+    "p": "Vista sulla piscina e su Volterra, con gazebo privato in giardino."
+   },
+   {
+    "nome": "Biancospino",
+    "foto": "b8642c20",
+    "specs": "2 camere · 2 bagni · Primo piano",
+    "p": "Il gemello di Alchechengi, con la stessa vista."
+   },
+   {
+    "nome": "Tulipano",
+    "foto": "6228f77f",
+    "specs": "2 camere · Piano terra",
+    "p": "Senza barriere architettoniche, con accesso diretto alla piscina."
+   },
+   {
+    "nome": "Rosa",
+    "foto": "72050578",
+    "specs": "2 camere · Piano terra",
+    "p": "Una matrimoniale e una cameretta, con il giardino privato."
+   },
+   {
+    "nome": "Narciso",
+    "foto": "af6c6c31",
+    "specs": "1 camera · Piano terra",
+    "p": "Per due, con ingresso indipendente e giardino."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Acqua salata, *senza andare al mare*",
+  "p": "Lettini, ombrelloni e colline fino a dove arriva lo sguardo.",
+  "foto": [
+   "4c6c0d8c",
+   "La piscina di acqua salata"
+  ],
+  "inset": [
+   "7760eb60",
+   "Le rose e la piscina"
+  ]
+ },
+ "servizi": {
+  "k": "Al podere",
+  "t": "Qualcosa *da raccontare*",
+  "items": [
+   [
+    "Tartufo",
+    "La cerca",
+    "Si va nel bosco con chi lo conosce."
+   ],
+   [
+    "Biancane",
+    "Visita guidata",
+    "Il parco naturalistico delle Biancane, tra i soffioni."
+   ],
+   [
+    "E-bike",
+    "Noleggio e tour",
+    "Le salite di Volterra diventano facili."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "62fe2cfe",
+   "La luce tra gli alberi"
+  ],
+  [
+   "184eef0f",
+   "La colazione in camera"
+  ],
+  [
+   "a2e4cc2a",
+   "Un soggiorno"
+  ],
+  [
+   "6397eb57",
+   "La cameretta dell’appartamento Rosa"
+  ],
+  [
+   "f2a1ef40",
+   "La camera con la porta sul verde"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "3b01ad10",
+   "Il podere in cima alla collina"
+  ],
+  "t": "Da quassù, *la Toscana intera*"
+ },
+ "chiusura": {
+  "foto": "repertorio/crete-rosa",
+  "t": "Salite *il viale*",
+  "p": "In fondo ai cipressi ci siamo noi."
+ },
+ "contatti": {
+  "tel": "+393477448369",
+  "tel_testo": "+39 347 7448369",
+  "email": "info@poderecampaini.com",
+  "indirizzo": [
+   "Vicinale Capriggine",
+   "56048 Volterra (PI)"
+  ]
+ }
+}

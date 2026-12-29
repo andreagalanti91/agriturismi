@@ -1,0 +1,140 @@
+{
+ "nome": "Villa Ostignano",
+ "sigla": "O",
+ "comune": "Montaione",
+ "palette": "bosco",
+ "font": "playfair",
+ "lat": 43.55562,
+ "lng": 10.929781,
+ "tipo": "Villa",
+ "hero": {
+  "foto": [
+   "b6896d57",
+   "La piscina e la villa la sera",
+   "60% 60%"
+  ],
+  "t": "Dodici amici, *una villa*",
+  "p": "Sei camere, un grande giardino e la piscina sulle colline di Montaione. Tutto solo per voi."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Si entra in dodici, *si cena in dodici*",
+  "p": [
+   "Villa Ostignano è una casa indipendente nella campagna di Montaione. Si affitta intera, con oltre tremila metri quadrati di giardino.",
+   "Tre soggiorni, uno al piano terra e due al primo: c’è chi legge davanti al camino e chi gioca a biliardo."
+  ],
+  "punti": [
+   "12 posti letto",
+   "5 bagni",
+   "Wi-Fi e aria condizionata"
+  ],
+  "foto": [
+   [
+    "46dcb50f",
+    "Il tavolo lungo della veranda"
+   ],
+   [
+    "40534dc1",
+    "Il soggiorno con il camino"
+   ]
+  ],
+  "cta": [
+   "Gli interni",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "dbf2a783",
+   "La tavola apparecchiata in giardino"
+  ],
+  "t": "La tavola è lunga *per un motivo*",
+  "p": "Sotto la vela, con le colline davanti."
+ },
+ "alloggi": {
+  "k": "Gli interni",
+  "t": "Sei camere, *tre soggiorni*",
+  "lead": "Quattro camere hanno il bagno privato.",
+  "items": [
+   {
+    "nome": "La camera verde",
+    "foto": "a284cfdf",
+    "specs": "Matrimoniale",
+    "p": "Una parete color smeraldo e il lampadario di vetro."
+   },
+   {
+    "nome": "La camera fiorita",
+    "foto": "f54a6579",
+    "specs": "Matrimoniale",
+    "p": "Ferro battuto bianco, legno antico e tanta luce."
+   },
+   {
+    "nome": "La cucina",
+    "foto": "612b5571",
+    "specs": "Attrezzata",
+    "p": "Grande abbastanza per cucinare in quattro."
+   },
+   {
+    "nome": "La sala del biliardo",
+    "foto": "f4ba8133",
+    "specs": "Primo piano",
+    "p": "Pietra a vista, travi e una fila di finestre."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "Il giardino",
+  "t": "Tremila metri *di fuori*",
+  "p": "Piscina con grande solarium, barbecue, tavolo da ping pong e un’amaca.",
+  "foto": [
+   "b6896d57",
+   "La piscina di sera"
+  ],
+  "inset": [
+   "dbf2a783",
+   "La cena in giardino"
+  ]
+ },
+ "servizi": {
+  "k": "In pratica",
+  "t": "Tutto *già compreso*",
+  "items": [
+   [
+    "Fresco",
+    "Aria condizionata",
+    "Gratuita, come il Wi-Fi."
+   ],
+   [
+    "Casa",
+    "Lavatrice",
+    "Comoda per le settimane lunghe."
+   ],
+   [
+    "Auto",
+    "Parcheggio",
+    "Accanto alla villa."
+   ]
+  ]
+ },
+ "panorama": {
+  "foto": [
+   "repertorio/colline",
+   "Colline toscane"
+  ],
+  "t": "Montaione, *tra Firenze e Volterra*"
+ },
+ "chiusura": {
+  "foto": "repertorio/papaveri",
+  "t": "Chi *portate?*",
+  "p": "Diteci le date e in quanti siete."
+ },
+ "contatti": {
+  "tel": "+39057172235",
+  "tel_testo": "+39 0571 72235",
+  "email": "info@villaostignano.com",
+  "indirizzo": [
+   "Via delle Colline 23",
+   "50050 Montaione (FI)"
+  ]
+ }
+}

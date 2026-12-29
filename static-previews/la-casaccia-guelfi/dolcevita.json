@@ -1,0 +1,175 @@
+{
+ "nome": "La Casaccia Guelfi",
+ "sigla": "G",
+ "comune": "Castelnuovo Berardenga",
+ "palette": "terra",
+ "font": "newsreader",
+ "lat": 43.3879,
+ "lng": 11.4983,
+ "tipo": "Agriturismo",
+ "cin": "IT052006B5SUPVFD7Y",
+ "piva": "00946490521",
+ "hero": {
+  "foto": [
+   "1dc54297",
+   "La villa della Casaccia dal giardino"
+  ],
+  "t": "Per noi *e per voi*",
+  "p": "È il motto scritto sulla facciata della nostra villa. Un antenato garibaldino lo ha messo lì, noi lo prendiamo alla lettera."
+ },
+ "casa": {
+  "k": "La famiglia",
+  "t": "Guelfi Guelfi *e la sua facciata*",
+  "p": [
+   "La Casaccia è dei Socini Guelfi da generazioni. Guelfi Guelfi, figlio di Angiolo, combatté a fianco di Garibaldi e fece apporre sulla villa l’effige con il motto “Per noi e per voi”.",
+   "Oggi vi accoglie Laura, nella villa padronale dell’Ottocento vicino al borgo di San Gusmè."
+  ],
+  "punti": [
+   "Villa dell’Ottocento",
+   "Tre appartamenti",
+   "Animali benvenuti"
+  ],
+  "foto": [
+   [
+    "3a6459e4",
+    "Le rose del giardino"
+   ],
+   [
+    "16027388",
+    "La camera con i mobili d’epoca"
+   ]
+  ],
+  "cta": [
+   "Gli appartamenti",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "6dd47c8e",
+   "Le colline viste dalla Casaccia"
+  ],
+  "t": "Il Chianti, *senza nessuno davanti*",
+  "p": "Pochi ospiti, molto silenzio."
+ },
+ "esperienza": {
+  "k": "Il giardino",
+  "t": "Una galleria *di foglie*",
+  "p": [
+   "Il pergolato porta al prato e alla vista. Accanto alla piscina c’è l’aia con il barbecue, più in là le altalene e lo scivolo.",
+   "I vostri animali possono stare con voi, oppure aspettarvi in un’area recintata e ombreggiata tutta per loro."
+  ],
+  "foto": [
+   [
+    "2fe8fb21",
+    "Il pergolato in giardino"
+   ],
+   [
+    "b0a888d7",
+    "Il prato e l’area giochi"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Adamo, Angiolina *e Girolama*",
+  "lead": "Ingresso indipendente, mobili d’epoca, travi e cotto. Cucina completa, TV satellitare e Wi-Fi.",
+  "items": [
+   {
+    "nome": "Girolama",
+    "foto": "f54bf6b7",
+    "specs": "Oltre 100 m² · 2 camere · Camino",
+    "p": "Al secondo piano, con due finestre sulle colline."
+   },
+   {
+    "nome": "Angiolina",
+    "foto": "54556021",
+    "specs": "60 m² · 1 camera · Primo piano",
+    "p": "Soggiorno con cucina e bagno con lucernario."
+   },
+   {
+    "nome": "Adamo",
+    "foto": "9581007a",
+    "specs": "Ingresso indipendente",
+    "p": "Una lunga tavola e il soggiorno sotto le travi."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Dodici metri *tra gli ulivi*",
+  "p": "Aperta dal 1° giugno al 30 settembre. Da qui il panorama arriva lontano.",
+  "foto": [
+   "cfe1a9af",
+   "La piscina con la vista"
+  ],
+  "inset": [
+   "23b344a9",
+   "I lettini accanto agli ulivi"
+  ]
+ },
+ "servizi": {
+  "k": "Per stare bene",
+  "t": "Tre cose *da sapere*",
+  "items": [
+   [
+    "Terme",
+    "A 15 minuti",
+    "Quelle di Rapolano."
+   ],
+   [
+    "Bambini",
+    "Area giochi",
+    "Altalene e scivolo sul prato."
+   ],
+   [
+    "Cani e gatti",
+    "Benvenuti",
+    "In casa, in giardino o nella loro area."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "751ce31a",
+   "Il soggiorno di Girolama"
+  ],
+  [
+   "6100ec92",
+   "Una camera di Girolama"
+  ],
+  [
+   "94a926cd",
+   "La pietra a vista"
+  ],
+  [
+   "4b31cff0",
+   "La camera di Angiolina"
+  ],
+  [
+   "f042dc3d",
+   "La cucina di Angiolina"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/crete-alba",
+   "Le crete senesi all’alba"
+  ],
+  "t": "Dove il Chianti *incontra le Crete*"
+ },
+ "chiusura": {
+  "foto": "repertorio/chianti-volpaia",
+  "t": "La facciata *parla chiaro*",
+  "p": "Scrivete a Laura: la casa è anche vostra."
+ },
+ "contatti": {
+  "tel": "+393386792927",
+  "tel_testo": "+39 338 6792927",
+  "email": "laura@casaccia.com",
+  "indirizzo": [
+   "Via degli Etruschi 6, San Gusmè",
+   "53019 Castelnuovo Berardenga (SI)"
+  ]
+ }
+}

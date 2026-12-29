@@ -1,0 +1,177 @@
+{
+ "nome": "Palazzo Tortoli e Ponte a Nappo",
+ "sigla": "T",
+ "comune": "San Gimignano",
+ "palette": "terra",
+ "font": "playfair",
+ "lat": 43.467416,
+ "lng": 11.044073,
+ "tipo": "Bed & breakfast",
+ "cin": "IT052028B4W5ECMNCN (Palazzo Tortoli), IT052028B4C3YZ7PSH (Ponte a Nappo)",
+ "piva": "01200080529",
+ "hero": {
+  "foto": [
+   "0df2cc13",
+   "Piazza della Cisterna vista dalle bifore di Palazzo Tortoli"
+  ],
+  "t": "Una finestra *sulla Cisterna*",
+  "p": "Dormite in un palazzo del Trecento sulla piazza più bella di San Gimignano, o nel podere con piscina a 900 metri dalle mura."
+ },
+ "casa": {
+  "k": "La famiglia",
+  "t": "Carla, Francesco *e Andrea*",
+  "p": [
+   "Abbiamo cominciato alla fine del 1979, con un solo appartamento e una grande terrazza. Nel 2000 è arrivato Palazzo Tortoli, nel 2002 il Podere Ponte a Nappo.",
+   "Oggi siamo ancora noi ad accogliervi: Carla e i suoi figli. Chi dorme in piazza può passare il pomeriggio in piscina al podere."
+  ],
+  "punti": [
+   "Dal 1979",
+   "Colazione inclusa",
+   "Piscina per tutti gli ospiti"
+  ],
+  "foto": [
+   [
+    "3a1ad374",
+    "Il salotto in giardino, con San Gimignano sullo sfondo"
+   ],
+   [
+    "daa19ebb",
+    "Le bifore dall’interno"
+   ]
+  ],
+  "cta": [
+   "Le due case",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "aeccfe4a",
+   "La campagna dall’arco della finestra"
+  ],
+  "t": "Da una parte la piazza, *dall’altra la campagna*",
+  "p": "A Palazzo Tortoli basta cambiare finestra."
+ },
+ "esperienza": {
+  "k": "Il palazzo",
+  "t": "Il Trecento, *con le lenzuola fresche*",
+  "p": [
+   "Facciata gotica, bifore decorate, pareti in pietra e soffitti in legno. I mobili sono antichi, il bagno è in camera.",
+   "La terrazza è il posto per un bicchiere di Vernaccia: davanti avete le torri."
+  ],
+  "foto": [
+   [
+    "65b25e6d",
+    "La camera con le bifore e la parete in pietra"
+   ],
+   [
+    "25a441e6",
+    "Crostini al pomodoro"
+   ]
+  ]
+ },
+ "alloggi": {
+  "k": "Dove si dorme",
+  "t": "In piazza *o nel podere*",
+  "lead": "Tredici camere in due case della stessa famiglia, a pochi minuti l’una dall’altra.",
+  "items": [
+   {
+    "nome": "Palazzo Tortoli",
+    "foto": "f365690e",
+    "specs": "5 camere · Piazza della Cisterna 22",
+    "p": "Bifore, pietra e cotto nel centro storico, con la terrazza sulle torri."
+   },
+   {
+    "nome": "Ponte a Nappo",
+    "foto": "32ece250",
+    "specs": "8 camere · A 900 m dalle mura",
+    "p": "Un casale tra viti e ulivi, con giardino, piscina e colazione a buffet."
+   },
+   {
+    "nome": "Gli appartamenti",
+    "foto": "0375110c",
+    "specs": "Con cucina",
+    "p": "Travi, camino e finestre ad arco sulla campagna, per chi resta più giorni."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "In acqua, *con le torri davanti*",
+  "p": "È nel giardino di Ponte a Nappo, con lettini e ombrelloni. Accanto ci sono l’orto delle erbe aromatiche e il barbecue.",
+  "foto": [
+   "32c32e3c",
+   "La piscina di Ponte a Nappo"
+  ],
+  "inset": [
+   "c46ef973",
+   "San Gimignano dal bordo della piscina"
+  ]
+ },
+ "servizi": {
+  "k": "Servizi",
+  "t": "Cosa trovate *da noi*",
+  "items": [
+   [
+    "Colazione",
+    "A buffet",
+    "Dolce e salata, compresa nel soggiorno."
+   ],
+   [
+    "Bici",
+    "Mountain bike",
+    "Al podere, insieme a un percorso fitness nel verde."
+   ],
+   [
+    "Auto",
+    "Posto coperto",
+    "Parcheggio al coperto a Ponte a Nappo."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "7d432a62",
+   "La famiglia nel giardino del podere"
+  ],
+  [
+   "ff398259",
+   "Il buffet della colazione"
+  ],
+  [
+   "aced6944",
+   "Una camera di Ponte a Nappo"
+  ],
+  [
+   "cb44e1ce",
+   "La finestra sul giardino"
+  ],
+  [
+   "b064dcd3",
+   "Una camera con il soffitto a travi"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-largo",
+   "San Gimignano e le sue torri"
+  ],
+  "t": "A piedi *dalla porta di casa*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-cisterna",
+  "t": "Quale finestra *preferite?*",
+  "p": "Scriveteci le date: vi diciamo cosa è libero in piazza e cosa al podere."
+ },
+ "contatti": {
+  "tel": "+393498821565",
+  "tel_testo": "+39 349 8821565",
+  "wa": "393498821565",
+  "email": "info@rossicarla.it",
+  "indirizzo": [
+   "Piazza della Cisterna 22",
+   "Via Vecchia 66 (Ponte a Nappo)",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}

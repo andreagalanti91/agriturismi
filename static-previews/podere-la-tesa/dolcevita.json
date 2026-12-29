@@ -1,0 +1,156 @@
+{
+ "nome": "Podere La Tesa",
+ "sigla": "T",
+ "comune": "San Gimignano",
+ "palette": "bosco",
+ "font": "cormorant",
+ "lat": 43.464,
+ "lng": 11.039,
+ "tipo": "Casa vacanze",
+ "piva": "06990200484",
+ "hero": {
+  "foto": [
+   "3939faae",
+   "La tavola apparecchiata sotto la pergola"
+  ],
+  "t": "La tavola *è già in giardino*",
+  "p": "Una villa del Seicento fra gli ulivi, a dieci minuti a piedi da San Gimignano."
+ },
+ "casa": {
+  "k": "La villa",
+  "t": "Quattro ettari di ulivi, *due appartamenti*",
+  "p": [
+   "La Tesa è una casa di campagna del Seicento, restaurata e divisa in due grandi appartamenti. Intorno ci sono lecci, magnolie, melograni e un oliveto di quattro ettari.",
+   "La potete prendere tutta: in quel caso siete gli unici ospiti."
+  ],
+  "punti": [
+   "A 800 m dal centro",
+   "Fino a 8 persone",
+   "Piscina 12 x 6 m"
+  ],
+  "foto": [
+   [
+    "4bd01dab",
+    "La colazione in giardino"
+   ],
+   [
+    "6372608e",
+    "La porta a vetri sul giardino"
+   ]
+  ],
+  "cta": [
+   "Gli appartamenti",
+   "#alloggi"
+  ]
+ },
+ "scena": {
+  "foto": [
+   "repertorio/strada-bianca",
+   "Una strada bianca tra i cipressi"
+  ],
+  "t": "Le chiavi dell’auto *restano sul tavolo*",
+  "p": "Il centro è a 800 metri, i ristoranti ancora più vicini."
+ },
+ "alloggi": {
+  "k": "Appartamenti",
+  "t": "Leccio, Magnolia *o tutta la casa*",
+  "lead": "Due appartamenti da 75 m², ciascuno per quattro persone, con camino, giardino e barbecue.",
+  "items": [
+   {
+    "nome": "Leccio",
+    "foto": "8a360145",
+    "specs": "75 m² · 4 ospiti · Primo piano",
+    "p": "Letto a baldacchino, camino, vasca idromassaggio e una terrazza."
+   },
+   {
+    "nome": "Magnolia",
+    "foto": "0faa1cd7",
+    "specs": "75 m² · 4 ospiti · Piano terra",
+    "p": "La cucina ha due grandi porte ad arco che si aprono sul giardino."
+   },
+   {
+    "nome": "La villa intera",
+    "foto": "cf083636",
+    "specs": "150 m² · 8 ospiti",
+    "p": "I due appartamenti insieme, con il giardino e la piscina tutti per voi."
+   }
+  ]
+ },
+ "evidenza": {
+  "k": "La piscina",
+  "t": "Dodici metri *sopra gli ulivi*",
+  "p": "Prato, sdraio e la vista libera sulla campagna.",
+  "foto": [
+   "56cf1d57",
+   "La piscina affacciata sulle colline"
+  ],
+  "inset": [
+   "75a83172",
+   "La piscina e i cipressi"
+  ]
+ },
+ "servizi": {
+  "k": "Per organizzarsi",
+  "t": "Cose utili *da sapere*",
+  "items": [
+   [
+    "Soggiorno",
+    "Da sabato a sabato",
+    "Una settimana intera per non avere fretta."
+   ],
+   [
+    "Spesa",
+    "A 400 metri",
+    "Un supermercato raggiungibile a piedi."
+   ],
+   [
+    "In casa",
+    "Wi-Fi e lavatrice",
+    "Il posto auto è dentro la proprietà."
+   ]
+  ]
+ },
+ "galleria": [
+  [
+   "5dad7873",
+   "La camera con i letti in ferro"
+  ],
+  [
+   "abf3f19e",
+   "La pergola"
+  ],
+  [
+   "c5bd3b64",
+   "La camera con il baldacchino"
+  ],
+  [
+   "8126bdc3",
+   "L’oliveto"
+  ],
+  [
+   "cb883f99",
+   "I gerani in piscina"
+  ]
+ ],
+ "panorama": {
+  "foto": [
+   "repertorio/sg-ulivi",
+   "San Gimignano oltre gli ulivi"
+  ],
+  "t": "Dieci minuti a piedi *fino alle torri*"
+ },
+ "chiusura": {
+  "foto": "repertorio/sg-tramonto",
+  "t": "Scegliete *la settimana*",
+  "p": "Vittorio, Marina e Nicola vi aspettano al podere."
+ },
+ "contatti": {
+  "tel": "+393487717903",
+  "tel_testo": "+39 348 7717903",
+  "email": "info@poderelatesa.com",
+  "indirizzo": [
+   "Località Guazzatoio",
+   "53037 San Gimignano (SI)"
+  ]
+ }
+}
